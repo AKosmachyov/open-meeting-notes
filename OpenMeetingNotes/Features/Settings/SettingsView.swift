@@ -85,7 +85,7 @@ struct SettingsView: View {
                     if let providers { ProviderSettingsView(model: providers) }
                 case .general:
                     VStack(alignment: .leading, spacing: 12) {
-                        Text("OpenMeetingNotes").font(.title2.bold())
+                        Text("Open Meeting Notes").font(.title2.bold())
                         Text(
                             "Version \(Bundle.main.infoDictionary?["CFBundleShortVersionString"] as? String ?? "1.0")"
                         )

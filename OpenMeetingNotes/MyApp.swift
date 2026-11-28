@@ -65,7 +65,7 @@ import SwiftUI
     }
 
     var body: some Scene {
-        WindowGroup("OpenMeetingNotes", id: "main") {
+        WindowGroup("Open Meeting Notes", id: "main") {
             ContentView(
                 model: composition.makeHistoryModel(),
                 captureModel: captureModel,
@@ -84,12 +84,12 @@ import SwiftUI
             }
         }
         MenuBarExtra(
-            "OpenMeetingNotes",
+            "Open Meeting Notes",
             systemImage: recordingModel.state == .recording
                 ? "record.circle.fill" : "waveform"
         ) {
             Text(recordingModel.menuStatus)
-            Button("Open OpenMeetingNotes") {
+            Button("Open Open Meeting Notes") {
                 openWindow(id: "main")
                 NSApp.activate(ignoringOtherApps: true)
             }
@@ -105,7 +105,7 @@ import SwiftUI
                     .disabled(recordingModel.busy)
             }
         }
-        Window("OpenMeetingNotes — Settings", id: "settings") {
+        Window("Open Meeting Notes — Settings", id: "settings") {
             SettingsView(
                 model: composition.makeLanguagePreferencesModel(),
                 library: composition.makeModelLibraryModel(),

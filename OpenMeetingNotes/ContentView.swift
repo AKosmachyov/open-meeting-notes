@@ -137,7 +137,7 @@ struct ContentView: View {
                     && CommandLine.arguments.contains("--design-home-compact")
                 {
                     NSApp.windows.first(where: {
-                        $0.title == "OpenMeetingNotes"
+                        $0.title == "Open Meeting Notes"
                     })?.setContentSize(NSSize(width: 1300, height: 700))
                 }
             #endif
@@ -263,7 +263,7 @@ struct ContentView: View {
                     Image(systemName: "record.circle")
                     Image(systemName: "record.circle")
                 }.font(.system(size: 23))
-                Text("OpenMeetingNotes").font(.system(size: 15, weight: .bold))
+                Text("Open Meeting Notes").font(.system(size: 15, weight: .bold))
                     .lineLimit(1).minimumScaleFactor(0.8)
                 Text("MEETING RECORDER").font(.system(size: 9, weight: .bold))
                     .tracking(1.5)

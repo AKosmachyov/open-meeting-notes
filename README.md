@@ -4,9 +4,9 @@ Open Meeting Notes is a Mac app for recording meetings, transcribing audio on-de
 
 Use it to capture calls, transcribe an interview from an audio file, or turn a standup transcript into notes using a reusable prompt. Recording works directly on the Mac without inviting a meeting bot.
 
-[Build from source](#build-from-source) · [Record your first meeting](#record-your-first-meeting) · [Privacy and storage](#privacy-and-storage)
+[Build from source](#build-from-source) · [Privacy and storage](#privacy-and-storage)
 
-![OpenMeetingNotes showing microphone and app audio controls, the meeting history, and a timestamped transcript with speaker labels](docs/validation/2026-11-09-quiet-controls/home.png)
+![OpenMeetingNotes showing microphone and app audio controls, the meeting history, and a timestamped transcript with speaker labels](/media/home.png)
 
 ## What you can do
 

@@ -231,7 +231,7 @@ final class RecordingSessionModel {
             languageOverride = nil
             if newHandle.live != nil { Task { await self.refreshLiveOptions() } }
         } catch RecordingPreparationError.storageInUse {
-            errorMessage = "Another copy of OpenMeetingNotes is using recordings. Close it and try again."
+            errorMessage = "Another copy of Open Meeting Notes is using recordings. Close it and try again."
         } catch RecordingPreparationError.recoveryUnavailable {
             errorMessage = "Recordings could not be checked. Check storage access and try again."
         } catch {
