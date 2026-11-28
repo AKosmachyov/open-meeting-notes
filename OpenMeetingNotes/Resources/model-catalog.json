@@ -1,0 +1,6167 @@
+{
+  "schemaVersion": 1,
+  "models": [
+    {
+      "id": "parakeet-unified-en-0.6b",
+      "name": "Parakeet Unified English 0.6B",
+      "version": "7e948f21b7bdbac698d3318db9d350f1096f3b6c",
+      "runtime": "transcribe.cpp-0.4.1",
+      "integration": "candidate",
+      "artifact": {
+        "fileName": "parakeet-unified-en-0.6b-Q8_0.gguf",
+        "downloadURL": "https://huggingface.co/handy-computer/parakeet-unified-en-0.6b-gguf/resolve/7e948f21b7bdbac698d3318db9d350f1096f3b6c/parakeet-unified-en-0.6b-Q8_0.gguf",
+        "sizeBytes": 731357568,
+        "sha256": "4b50b6dd862bf6e346929aaf4f5eaacec003bfa3f56462d6c874b41ef2f38795"
+      },
+      "license": {
+        "identifier": "cc-by-4.0",
+        "url": "https://huggingface.co/handy-computer/parakeet-unified-en-0.6b-gguf",
+        "distributionNotes": "Review the publisher model card and license before use or redistribution."
+      },
+      "languages": [
+        "en"
+      ],
+      "modes": [
+        "file",
+        "live"
+      ],
+      "offlineAfterInstall": null,
+      "timing": "App integration and timestamp behavior have not been verified.",
+      "hardware": {
+        "kind": "unknown",
+        "description": "Hardware requirements have not been verified in this app.",
+        "sourceURL": null,
+        "reference": null
+      },
+      "speed": {
+        "kind": "unknown",
+        "description": "Speed has not been measured in this app.",
+        "sourceURL": null,
+        "reference": null
+      },
+      "quality": {
+        "kind": "publisherEstimate",
+        "description": "Best all-around choice for English dictation",
+        "sourceURL": "https://github.com/cjpais/Handy/blob/bd4b02714ec243c5f92b98d8cdcad083a36e3dfe/src-tauri/src/catalog/catalog.json",
+        "reference": null
+      },
+      "handyBenchmark": {
+        "errors": {
+          "en": 3.99
+        },
+        "rtf": 25.28
+      },
+      "catalogRole": "asr",
+      "handyModelID": "parakeet-unified-en-0.6b"
+    },
+    {
+      "id": "nemotron-3.5-asr-q8",
+      "name": "Nemotron 3.5 ASR Q8",
+      "version": "6d44e540bc31b0de1dbe174a3cea87f53a7f22fb",
+      "runtime": "transcribe.cpp-0.4.1",
+      "artifact": {
+        "fileName": "nemotron-3.5-asr-streaming-0.6b-Q8_0.gguf",
+        "downloadURL": "https://huggingface.co/handy-computer/nemotron-3.5-asr-streaming-0.6b-gguf/resolve/6d44e540bc31b0de1dbe174a3cea87f53a7f22fb/nemotron-3.5-asr-streaming-0.6b-Q8_0.gguf",
+        "sizeBytes": 751094240,
+        "sha256": "b94545b313b3223fda7b2857a52681da813935c2127643d1e9ff0c23d988089c"
+      },
+      "license": {
+        "identifier": "OpenMDW-1.1",
+        "url": "https://openmdw.ai/license/1-1/",
+        "distributionNotes": "Retain the license and applicable notices when distributing model materials."
+      },
+      "languages": [
+        "en-US",
+        "en-GB",
+        "es-US",
+        "es-ES",
+        "fr-FR",
+        "fr-CA",
+        "it-IT",
+        "pt-BR",
+        "pt-PT",
+        "nl-NL",
+        "de-DE",
+        "tr-TR",
+        "ru-RU",
+        "ar-AR",
+        "hi-IN",
+        "ja-JP",
+        "ko-KR",
+        "vi-VN",
+        "uk-UA",
+        "pl-PL",
+        "sv-SE",
+        "cs-CZ",
+        "nb-NO",
+        "da-DK",
+        "bg-BG",
+        "fi-FI",
+        "hr-HR",
+        "sk-SK",
+        "zh-CN",
+        "hu-HU",
+        "ro-RO",
+        "et-EE"
+      ],
+      "modes": [
+        "file",
+        "live"
+      ],
+      "offlineAfterInstall": true,
+      "timing": "Live snapshots are untimed; file results use valid engine ranges when available and may be untimed after overlap reconciliation.",
+      "hardware": {
+        "kind": "measured",
+        "description": "CPU inference tested on Apple M2 Max with macOS 27.2; other devices unverified.",
+        "sourceURL": null,
+        "reference": "docs/local-model-evaluation.md"
+      },
+      "speed": {
+        "kind": "measured",
+        "description": "Short synthetic and FLEURS clips only; see local evaluation for measured timings.",
+        "sourceURL": null,
+        "reference": "docs/local-model-evaluation.md"
+      },
+      "quality": {
+        "kind": "unknown",
+        "description": "Meeting quality and error rate are not established by short samples.",
+        "sourceURL": null,
+        "reference": null
+      },
+      "integration": "available",
+      "handyBenchmark": {
+        "errors": {
+          "ar": 15.93,
+          "bg": 22.02,
+          "cs": 23,
+          "da": 28.51,
+          "de": 10.33,
+          "en": 7.9,
+          "es": 6.3,
+          "et": 31.84,
+          "fi": 21.91,
+          "fr": 10.78,
+          "hi": 8.61,
+          "hr": 26.21,
+          "hu": 32.12,
+          "it": 5.78,
+          "ja": 13.52,
+          "ko": 8.89,
+          "nb": 19.24,
+          "nl": 13.61,
+          "pl": 17.54,
+          "pt": 8.52,
+          "ro": 28.28,
+          "ru": 12.61,
+          "sk": 23.25,
+          "sv": 24.32,
+          "tr": 15.4,
+          "uk": 14.88,
+          "vi": 13.96,
+          "zh": 18.87
+        },
+        "rtf": 17.135
+      },
+      "catalogRole": "asr",
+      "handyModelID": "nemotron-3.5-asr-streaming-0.6b"
+    },
+    {
+      "id": "canary-180m-flash",
+      "name": "Canary 180M Flash",
+      "version": "46b86384d1db59108d6e060a0fc00924cb58499f",
+      "runtime": "transcribe.cpp-0.4.1",
+      "integration": "candidate",
+      "artifact": {
+        "fileName": "canary-180m-flash-Q8_0.gguf",
+        "downloadURL": "https://huggingface.co/handy-computer/canary-180m-flash-gguf/resolve/46b86384d1db59108d6e060a0fc00924cb58499f/canary-180m-flash-Q8_0.gguf",
+        "sizeBytes": 218447648,
+        "sha256": "f942ab746040b531a29ab78ca3afc8dc9564efd8e4c942b5541e53644be9c408"
+      },
+      "license": {
+        "identifier": "cc-by-4.0",
+        "url": "https://huggingface.co/handy-computer/canary-180m-flash-gguf",
+        "distributionNotes": "Review the publisher model card and license before use or redistribution."
+      },
+      "languages": [
+        "en",
+        "de",
+        "es",
+        "fr"
+      ],
+      "modes": [
+        "file"
+      ],
+      "offlineAfterInstall": null,
+      "timing": "App integration and timestamp behavior have not been verified.",
+      "hardware": {
+        "kind": "unknown",
+        "description": "Hardware requirements have not been verified in this app.",
+        "sourceURL": null,
+        "reference": null
+      },
+      "speed": {
+        "kind": "unknown",
+        "description": "Speed has not been measured in this app.",
+        "sourceURL": null,
+        "reference": null
+      },
+      "quality": {
+        "kind": "publisherEstimate",
+        "description": "Tiny, fast, and runs well on any hardware",
+        "sourceURL": "https://github.com/cjpais/Handy/blob/bd4b02714ec243c5f92b98d8cdcad083a36e3dfe/src-tauri/src/catalog/catalog.json",
+        "reference": null
+      },
+      "handyBenchmark": {
+        "errors": {
+          "de": 7.33,
+          "en": 5.98,
+          "es": 6.54,
+          "fr": 8.53
+        },
+        "rtf": 33.085
+      },
+      "catalogRole": "asr",
+      "handyModelID": "canary-180m-flash"
+    },
+    {
+      "id": "cohere-transcribe-03-2026",
+      "name": "Cohere Transcribe",
+      "version": "dfa4adebb64f3076b7b6b90b721275cc069cb421",
+      "runtime": "transcribe.cpp-0.4.1",
+      "integration": "candidate",
+      "artifact": {
+        "fileName": "cohere-transcribe-03-2026-Q8_0.gguf",
+        "downloadURL": "https://huggingface.co/handy-computer/cohere-transcribe-03-2026-gguf/resolve/dfa4adebb64f3076b7b6b90b721275cc069cb421/cohere-transcribe-03-2026-Q8_0.gguf",
+        "sizeBytes": 2410655232,
+        "sha256": "931916663432fd895423a4291a8400221802b288967ca2d435fc5e3141c9e71e"
+      },
+      "license": {
+        "identifier": "apache-2.0",
+        "url": "https://huggingface.co/handy-computer/cohere-transcribe-03-2026-gguf",
+        "distributionNotes": "Review the publisher model card and license before use or redistribution."
+      },
+      "languages": [
+        "en",
+        "fr",
+        "de",
+        "es",
+        "it",
+        "pt",
+        "nl",
+        "pl",
+        "el",
+        "ar",
+        "ja",
+        "zh",
+        "vi",
+        "ko"
+      ],
+      "modes": [
+        "file"
+      ],
+      "offlineAfterInstall": null,
+      "timing": "App integration and timestamp behavior have not been verified.",
+      "hardware": {
+        "kind": "unknown",
+        "description": "Hardware requirements have not been verified in this app.",
+        "sourceURL": null,
+        "reference": null
+      },
+      "speed": {
+        "kind": "unknown",
+        "description": "Speed has not been measured in this app.",
+        "sourceURL": null,
+        "reference": null
+      },
+      "quality": {
+        "kind": "publisherEstimate",
+        "description": "Consistently strong in many languages, best for Greek and Polish",
+        "sourceURL": "https://github.com/cjpais/Handy/blob/bd4b02714ec243c5f92b98d8cdcad083a36e3dfe/src-tauri/src/catalog/catalog.json",
+        "reference": null
+      },
+      "handyBenchmark": {
+        "errors": {
+          "ar": 13.6,
+          "de": 5.06,
+          "el": 8.96,
+          "en": 5.08,
+          "es": 3.97,
+          "fr": 5.23,
+          "it": 3.24,
+          "ja": 5.13,
+          "ko": 6.57,
+          "nl": 7.16,
+          "pl": 6.15,
+          "pt": 5.18,
+          "vi": 7.39,
+          "zh": 11.18
+        },
+        "rtf": 8.095
+      },
+      "catalogRole": "asr",
+      "handyModelID": "cohere-transcribe-03-2026"
+    },
+    {
+      "id": "whisper-medium",
+      "name": "Whisper Medium",
+      "version": "ec78f06fded51aa82cde751678b78f76f78c8b7f",
+      "runtime": "transcribe.cpp-0.4.1",
+      "integration": "candidate",
+      "artifact": {
+        "fileName": "whisper-medium-Q8_0.gguf",
+        "downloadURL": "https://huggingface.co/handy-computer/whisper-medium-gguf/resolve/ec78f06fded51aa82cde751678b78f76f78c8b7f/whisper-medium-Q8_0.gguf",
+        "sizeBytes": 831538144,
+        "sha256": "09e6a65e7de377aa5b10bae24608bc6f8ca2ed04b3993ef10d4a02bcd9a82adf"
+      },
+      "license": {
+        "identifier": "apache-2.0",
+        "url": "https://huggingface.co/handy-computer/whisper-medium-gguf",
+        "distributionNotes": "Review the publisher model card and license before use or redistribution."
+      },
+      "languages": [
+        "af",
+        "am",
+        "ar",
+        "as",
+        "az",
+        "ba",
+        "be",
+        "bg",
+        "bn",
+        "bo",
+        "br",
+        "bs",
+        "ca",
+        "cs",
+        "cy",
+        "da",
+        "de",
+        "el",
+        "en",
+        "es",
+        "et",
+        "eu",
+        "fa",
+        "fi",
+        "fo",
+        "fr",
+        "gl",
+        "gu",
+        "haw",
+        "ha",
+        "he",
+        "hi",
+        "hr",
+        "ht",
+        "hu",
+        "hy",
+        "id",
+        "is",
+        "it",
+        "ja",
+        "jw",
+        "ka",
+        "kk",
+        "km",
+        "kn",
+        "ko",
+        "la",
+        "lb",
+        "ln",
+        "lo",
+        "lt",
+        "lv",
+        "mg",
+        "mi",
+        "mk",
+        "ml",
+        "mn",
+        "mr",
+        "ms",
+        "mt",
+        "my",
+        "ne",
+        "nl",
+        "nn",
+        "no",
+        "oc",
+        "pa",
+        "pl",
+        "ps",
+        "pt",
+        "ro",
+        "ru",
+        "sa",
+        "sd",
+        "si",
+        "sk",
+        "sl",
+        "sn",
+        "so",
+        "sq",
+        "sr",
+        "su",
+        "sv",
+        "sw",
+        "ta",
+        "te",
+        "tg",
+        "th",
+        "tk",
+        "tl",
+        "tr",
+        "tt",
+        "uk",
+        "ur",
+        "uz",
+        "vi",
+        "yi",
+        "yo",
+        "zh"
+      ],
+      "modes": [
+        "file"
+      ],
+      "offlineAfterInstall": null,
+      "timing": "App integration and timestamp behavior have not been verified.",
+      "hardware": {
+        "kind": "unknown",
+        "description": "Hardware requirements have not been verified in this app.",
+        "sourceURL": null,
+        "reference": null
+      },
+      "speed": {
+        "kind": "unknown",
+        "description": "Speed has not been measured in this app.",
+        "sourceURL": null,
+        "reference": null
+      },
+      "quality": {
+        "kind": "publisherEstimate",
+        "description": "Broadest language support, but may run a bit slow",
+        "sourceURL": "https://github.com/cjpais/Handy/blob/bd4b02714ec243c5f92b98d8cdcad083a36e3dfe/src-tauri/src/catalog/catalog.json",
+        "reference": null
+      },
+      "handyBenchmark": {
+        "errors": {
+          "af": 47.33,
+          "am": 116.27,
+          "ar": 21.9,
+          "as": 101.63,
+          "az": 34.57,
+          "be": 61.87,
+          "bg": 23,
+          "bn": 102.52,
+          "bs": 26.69,
+          "ca": 8.02,
+          "cs": 22.85,
+          "cy": 40.08,
+          "da": 21.17,
+          "de": 6.23,
+          "el": 20.06,
+          "en": 4.64,
+          "es": 3.8,
+          "et": 31.52,
+          "fa": 42.57,
+          "fi": 14.67,
+          "fil": 18.36,
+          "fr": 8.07,
+          "gl": 22.24,
+          "gu": 104.11,
+          "ha": 95.12,
+          "he": 33.69,
+          "hi": 26.09,
+          "hr": 21.19,
+          "hu": 26.07,
+          "hy": 58.42,
+          "id": 10.79,
+          "is": 51.6,
+          "it": 4.17,
+          "ja": 7.35,
+          "jv": 73.01,
+          "ka": 128.01,
+          "kk": 53.09,
+          "km": 108.92,
+          "kn": 87.3,
+          "ko": 5.46,
+          "lb": 98.33,
+          "ln": 92.09,
+          "lo": 101.16,
+          "lt": 43.34,
+          "lv": 33.58,
+          "mi": 95.79,
+          "mk": 24.75,
+          "ml": 101,
+          "mn": 110.55,
+          "mr": 58.43,
+          "ms": 13.23,
+          "mt": 85.06,
+          "my": 117.51,
+          "nb": 13.66,
+          "ne": 54.08,
+          "nl": 10.4,
+          "oc": 81.55,
+          "pa": 103.19,
+          "pl": 8.59,
+          "ps": 105.77,
+          "pt": 5.07,
+          "ro": 24.17,
+          "ru": 7.3,
+          "sd": 132.27,
+          "sk": 18.73,
+          "sl": 33.98,
+          "sn": 134.28,
+          "so": 102.63,
+          "sr": 55.14,
+          "sv": 12.47,
+          "sw": 57.09,
+          "ta": 23.72,
+          "te": 102.69,
+          "tg": 76.32,
+          "th": 16.08,
+          "tr": 9.35,
+          "uk": 11.59,
+          "ur": 28.67,
+          "uz": 115.02,
+          "vi": 13.74,
+          "yo": 109,
+          "zh": 13.13
+        },
+        "rtf": 4.085
+      },
+      "catalogRole": "asr",
+      "handyModelID": "whisper-medium"
+    },
+    {
+      "id": "Voxtral-Mini-4B-Realtime-2602",
+      "name": "Voxtral Mini 4B Realtime",
+      "version": "b3e1c979e3775cbd0a49a65878a0ec7f06789ed7",
+      "runtime": "transcribe.cpp-0.4.1",
+      "integration": "candidate",
+      "artifact": {
+        "fileName": "Voxtral-Mini-4B-Realtime-2602-Q8_0.gguf",
+        "downloadURL": "https://huggingface.co/handy-computer/Voxtral-Mini-4B-Realtime-2602-gguf/resolve/b3e1c979e3775cbd0a49a65878a0ec7f06789ed7/Voxtral-Mini-4B-Realtime-2602-Q8_0.gguf",
+        "sizeBytes": 4731791648,
+        "sha256": "6fb22249463c1e7a600d920ad732e2dd0a231510e9db59fb8061d3d1d48d0c67"
+      },
+      "license": {
+        "identifier": "apache-2.0",
+        "url": "https://huggingface.co/handy-computer/Voxtral-Mini-4B-Realtime-2602-gguf",
+        "distributionNotes": "Review the publisher model card and license before use or redistribution."
+      },
+      "languages": [
+        "en",
+        "fr",
+        "es",
+        "de",
+        "ru",
+        "zh",
+        "ja",
+        "it",
+        "pt",
+        "nl",
+        "ar",
+        "hi",
+        "ko"
+      ],
+      "modes": [
+        "file",
+        "live"
+      ],
+      "offlineAfterInstall": null,
+      "timing": "App integration and timestamp behavior have not been verified.",
+      "hardware": {
+        "kind": "unknown",
+        "description": "Hardware requirements have not been verified in this app.",
+        "sourceURL": null,
+        "reference": null
+      },
+      "speed": {
+        "kind": "unknown",
+        "description": "Speed has not been measured in this app.",
+        "sourceURL": null,
+        "reference": null
+      },
+      "quality": {
+        "kind": "publisherEstimate",
+        "description": "Multilingual, very accurate in Italian and Spanish. Best on Apple Silicon or discrete GPUs",
+        "sourceURL": "https://github.com/cjpais/Handy/blob/bd4b02714ec243c5f92b98d8cdcad083a36e3dfe/src-tauri/src/catalog/catalog.json",
+        "reference": null
+      },
+      "handyBenchmark": {
+        "errors": {
+          "ar": 14.53,
+          "de": 4.24,
+          "en": 6.27,
+          "es": 2.67,
+          "fr": 6.29,
+          "hi": 14.44,
+          "it": 2.25,
+          "ja": 5.44,
+          "ko": 5.27,
+          "nl": 6.09,
+          "pt": 3.87,
+          "ru": 5.41,
+          "zh": 10.41
+        },
+        "rtf": 0.76
+      },
+      "catalogRole": "asr",
+      "handyModelID": "Voxtral-Mini-4B-Realtime-2602"
+    },
+    {
+      "id": "parakeet-ultra",
+      "name": "Parakeet Ultra",
+      "version": "39eeb55181f0d354fd934f06e92fd8d5037fed8e",
+      "runtime": "transcribe.cpp-0.4.1",
+      "integration": "candidate",
+      "artifact": {
+        "fileName": "parakeet-ultra-Q8_0.gguf",
+        "downloadURL": "https://huggingface.co/handy-computer/parakeet-ultra-gguf/resolve/39eeb55181f0d354fd934f06e92fd8d5037fed8e/parakeet-ultra-Q8_0.gguf",
+        "sizeBytes": 740363168,
+        "sha256": "007a59761e9258779f189df396b50d12b83bb5b79e66df4b955c230d2f2a0a59"
+      },
+      "license": {
+        "identifier": "cc-by-4.0",
+        "url": "https://huggingface.co/handy-computer/parakeet-ultra-gguf",
+        "distributionNotes": "Review the publisher model card and license before use or redistribution."
+      },
+      "languages": [
+        "en",
+        "de",
+        "fr",
+        "es",
+        "it",
+        "pt",
+        "ru",
+        "uk",
+        "hr",
+        "sl",
+        "lv",
+        "lt",
+        "et",
+        "fi",
+        "sv",
+        "da",
+        "nl",
+        "pl",
+        "cs",
+        "sk",
+        "hu",
+        "ro",
+        "bg",
+        "el",
+        "mt"
+      ],
+      "modes": [
+        "file"
+      ],
+      "offlineAfterInstall": null,
+      "timing": "App integration and timestamp behavior have not been verified.",
+      "hardware": {
+        "kind": "unknown",
+        "description": "Hardware requirements have not been verified in this app.",
+        "sourceURL": null,
+        "reference": null
+      },
+      "speed": {
+        "kind": "unknown",
+        "description": "Speed has not been measured in this app.",
+        "sourceURL": null,
+        "reference": null
+      },
+      "quality": {
+        "kind": "publisherEstimate",
+        "description": "Best accuracy across 25 European languages",
+        "sourceURL": "https://github.com/cjpais/Handy/blob/bd4b02714ec243c5f92b98d8cdcad083a36e3dfe/src-tauri/src/catalog/catalog.json",
+        "reference": null
+      },
+      "handyBenchmark": {
+        "errors": {
+          "bg": 11.04,
+          "cs": 11.04,
+          "da": 15.98,
+          "de": 4.58,
+          "el": 32.25,
+          "en": 4.26,
+          "es": 3.06,
+          "et": 14.44,
+          "fi": 11.14,
+          "fr": 4.66,
+          "hr": 11.3,
+          "hu": 13.09,
+          "it": 2.34,
+          "lt": 17.06,
+          "lv": 18.04,
+          "mt": 17.01,
+          "nl": 6.7,
+          "pl": 6.16,
+          "pt": 4.16,
+          "ro": 10.12,
+          "ru": 5.63,
+          "sk": 7.83,
+          "sl": 18.98,
+          "sv": 12.83,
+          "uk": 5.71
+        },
+        "rtf": 23
+      },
+      "catalogRole": "asr",
+      "handyModelID": "parakeet-ultra"
+    },
+    {
+      "id": "parakeet-tdt-v3",
+      "name": "Parakeet TDT 0.6B v3",
+      "version": "85ac09ea12fc4b1112fa76810059364bc6adc9de",
+      "runtime": "transcribe.cpp-0.4.1",
+      "artifact": {
+        "fileName": "parakeet-tdt-0.6b-v3-Q8_0.gguf",
+        "downloadURL": "https://huggingface.co/handy-computer/parakeet-tdt-0.6b-v3-gguf/resolve/85ac09ea12fc4b1112fa76810059364bc6adc9de/parakeet-tdt-0.6b-v3-Q8_0.gguf",
+        "sizeBytes": 739508576,
+        "sha256": "5859f77944efcd8eafa23a6350731960b2b55b2203df51f319665c807d802cc7"
+      },
+      "license": {
+        "identifier": "CC-BY-4.0",
+        "url": "https://huggingface.co/handy-computer/parakeet-tdt-0.6b-v3-gguf",
+        "distributionNotes": "Downloaded separately; see the model card for license and attribution details."
+      },
+      "languages": [
+        "bg",
+        "hr",
+        "cs",
+        "da",
+        "nl",
+        "en",
+        "et",
+        "fi",
+        "fr",
+        "de",
+        "el",
+        "hu",
+        "it",
+        "lv",
+        "lt",
+        "mt",
+        "pl",
+        "pt",
+        "ro",
+        "ru",
+        "sk",
+        "sl",
+        "es",
+        "sv",
+        "uk"
+      ],
+      "modes": [
+        "file"
+      ],
+      "offlineAfterInstall": null,
+      "timing": "Timing support depends on the model runtime.",
+      "hardware": {
+        "kind": "unknown",
+        "description": "Meeting performance and accuracy have not been established.",
+        "sourceURL": null,
+        "reference": null
+      },
+      "speed": {
+        "kind": "unknown",
+        "description": "Meeting performance and accuracy have not been established.",
+        "sourceURL": null,
+        "reference": null
+      },
+      "quality": {
+        "kind": "unknown",
+        "description": "Meeting performance and accuracy have not been established.",
+        "sourceURL": null,
+        "reference": null
+      },
+      "integration": "candidate",
+      "handyBenchmark": {
+        "errors": {
+          "bg": 12.81,
+          "cs": 12.31,
+          "da": 18.64,
+          "de": 5.24,
+          "el": 35.33,
+          "en": 4.83,
+          "es": 3.65,
+          "et": 17.96,
+          "fi": 13.3,
+          "fr": 5.3,
+          "hr": 12.59,
+          "hu": 16.06,
+          "it": 3.02,
+          "lt": 22.2,
+          "lv": 23.77,
+          "mt": 20.63,
+          "nl": 7.66,
+          "pl": 7.37,
+          "pt": 4.96,
+          "ro": 12.62,
+          "ru": 6.54,
+          "sk": 10.19,
+          "sl": 24.3,
+          "sv": 15.25,
+          "uk": 6.84
+        },
+        "rtf": 25.065
+      },
+      "catalogRole": "asr",
+      "handyModelID": "parakeet-tdt-0.6b-v3"
+    },
+    {
+      "id": "parakeet-tdt-0.6b-v2",
+      "name": "Parakeet TDT 0.6B v2",
+      "version": "07cee0616125a08ef619729bb47f40ef747e4bc4",
+      "runtime": "transcribe.cpp-0.4.1",
+      "integration": "candidate",
+      "artifact": {
+        "fileName": "parakeet-tdt-0.6b-v2-Q8_0.gguf",
+        "downloadURL": "https://huggingface.co/handy-computer/parakeet-tdt-0.6b-v2-gguf/resolve/07cee0616125a08ef619729bb47f40ef747e4bc4/parakeet-tdt-0.6b-v2-Q8_0.gguf",
+        "sizeBytes": 729574912,
+        "sha256": "f0d0e99cebb6d3b83f1f7069b82b5d3c2e39a54545b0da039cb4bafd9c4e5caa"
+      },
+      "license": {
+        "identifier": "cc-by-4.0",
+        "url": "https://huggingface.co/handy-computer/parakeet-tdt-0.6b-v2-gguf",
+        "distributionNotes": "Review the publisher model card and license before use or redistribution."
+      },
+      "languages": [
+        "en"
+      ],
+      "modes": [
+        "file"
+      ],
+      "offlineAfterInstall": null,
+      "timing": "App integration and timestamp behavior have not been verified.",
+      "hardware": {
+        "kind": "unknown",
+        "description": "Hardware requirements have not been verified in this app.",
+        "sourceURL": null,
+        "reference": null
+      },
+      "speed": {
+        "kind": "unknown",
+        "description": "Speed has not been measured in this app.",
+        "sourceURL": null,
+        "reference": null
+      },
+      "quality": {
+        "kind": "publisherEstimate",
+        "description": "Excellent English only model, runs on any hardware",
+        "sourceURL": "https://github.com/cjpais/Handy/blob/bd4b02714ec243c5f92b98d8cdcad083a36e3dfe/src-tauri/src/catalog/catalog.json",
+        "reference": null
+      },
+      "handyBenchmark": {
+        "errors": {
+          "en": 4.11
+        },
+        "rtf": 27.435
+      },
+      "catalogRole": "asr",
+      "handyModelID": "parakeet-tdt-0.6b-v2"
+    },
+    {
+      "id": "qwen3-asr-0.6b",
+      "name": "Qwen3-ASR 0.6B",
+      "version": "e4e16599b900eb0cb36e524514756bb92eb092b7",
+      "runtime": "transcribe.cpp-0.4.1",
+      "artifact": {
+        "fileName": "Qwen3-ASR-0.6B-Q8_0.gguf",
+        "downloadURL": "https://huggingface.co/handy-computer/Qwen3-ASR-0.6B-gguf/resolve/e4e16599b900eb0cb36e524514756bb92eb092b7/Qwen3-ASR-0.6B-Q8_0.gguf",
+        "sizeBytes": 850423456,
+        "sha256": "f081b2d5e23bd669d92cc331d722a8a0681943b8e6f34b48996fd5c319b5acd8"
+      },
+      "license": {
+        "identifier": "Apache-2.0",
+        "url": "https://huggingface.co/handy-computer/Qwen3-ASR-0.6B-gguf",
+        "distributionNotes": "Downloaded separately; see the model card for license and attribution details."
+      },
+      "languages": [
+        "zh",
+        "en",
+        "yue",
+        "ar",
+        "de",
+        "fr",
+        "es",
+        "pt",
+        "id",
+        "it",
+        "ko",
+        "ru",
+        "th",
+        "vi",
+        "ja",
+        "tr",
+        "hi",
+        "ms",
+        "nl",
+        "sv",
+        "da",
+        "fi",
+        "pl",
+        "cs",
+        "fil",
+        "fa",
+        "el",
+        "ro",
+        "hu",
+        "mk"
+      ],
+      "modes": [
+        "file"
+      ],
+      "offlineAfterInstall": null,
+      "timing": "Timing support depends on the model runtime.",
+      "hardware": {
+        "kind": "unknown",
+        "description": "Meeting performance and accuracy have not been established.",
+        "sourceURL": null,
+        "reference": null
+      },
+      "speed": {
+        "kind": "unknown",
+        "description": "Meeting performance and accuracy have not been established.",
+        "sourceURL": null,
+        "reference": null
+      },
+      "quality": {
+        "kind": "unknown",
+        "description": "Meeting performance and accuracy have not been established.",
+        "sourceURL": null,
+        "reference": null
+      },
+      "integration": "candidate",
+      "handyBenchmark": {
+        "errors": {
+          "ar": 24.51,
+          "cs": 44.5,
+          "da": 36.07,
+          "de": 6.8,
+          "el": 49.12,
+          "en": 4.23,
+          "es": 4.88,
+          "fa": 50.3,
+          "fi": 46.49,
+          "fil": 35.43,
+          "fr": 7.76,
+          "hi": 12.68,
+          "hu": 56.24,
+          "id": 8.49,
+          "it": 5.19,
+          "ja": 8.61,
+          "ko": 5.82,
+          "mk": 35.09,
+          "ms": 17.18,
+          "nl": 13.9,
+          "pl": 25.06,
+          "pt": 6.57,
+          "ro": 40.65,
+          "ru": 10.3,
+          "sv": 35.72,
+          "th": 8.81,
+          "tr": 16.74,
+          "vi": 9.32,
+          "yue": 7.91,
+          "zh": 7.57
+        },
+        "rtf": 9.705
+      },
+      "catalogRole": "asr",
+      "handyModelID": "Qwen3-ASR-0.6B"
+    },
+    {
+      "id": "Fun-ASR-MLT-Nano-2512",
+      "name": "Fun-ASR Nano Multilingual",
+      "version": "0b8f9c7bc545a219658aeb1dd4eeaa55d1cf89f3",
+      "runtime": "transcribe.cpp-0.4.1",
+      "integration": "candidate",
+      "artifact": {
+        "fileName": "Fun-ASR-MLT-Nano-2512-Q8_0.gguf",
+        "downloadURL": "https://huggingface.co/handy-computer/Fun-ASR-MLT-Nano-2512-gguf/resolve/0b8f9c7bc545a219658aeb1dd4eeaa55d1cf89f3/Fun-ASR-MLT-Nano-2512-Q8_0.gguf",
+        "sizeBytes": 891271232,
+        "sha256": "d12476d8d9f2baa0ebf738fa955fa05ed33a654f1567289033a810c45d9d9002"
+      },
+      "license": {
+        "identifier": "other",
+        "url": "https://huggingface.co/handy-computer/Fun-ASR-MLT-Nano-2512-gguf",
+        "distributionNotes": "Review the publisher model card and license before use or redistribution."
+      },
+      "languages": [
+        "zh",
+        "en",
+        "yue",
+        "ja",
+        "ko",
+        "vi",
+        "id",
+        "th",
+        "ms",
+        "tl",
+        "ar",
+        "hi",
+        "bg",
+        "hr",
+        "cs",
+        "da",
+        "nl",
+        "et",
+        "fi",
+        "el",
+        "hu",
+        "ga",
+        "lv",
+        "lt",
+        "mt",
+        "pl",
+        "pt",
+        "ro",
+        "sk",
+        "sl",
+        "sv"
+      ],
+      "modes": [
+        "file"
+      ],
+      "offlineAfterInstall": null,
+      "timing": "App integration and timestamp behavior have not been verified.",
+      "hardware": {
+        "kind": "unknown",
+        "description": "Hardware requirements have not been verified in this app.",
+        "sourceURL": null,
+        "reference": null
+      },
+      "speed": {
+        "kind": "unknown",
+        "description": "Speed has not been measured in this app.",
+        "sourceURL": null,
+        "reference": null
+      },
+      "quality": {
+        "kind": "publisherEstimate",
+        "description": "Best for Japanese, good at Thai, Indonesian, Malay",
+        "sourceURL": "https://github.com/cjpais/Handy/blob/bd4b02714ec243c5f92b98d8cdcad083a36e3dfe/src-tauri/src/catalog/catalog.json",
+        "reference": null
+      },
+      "handyBenchmark": {
+        "errors": {
+          "ar": 25.79,
+          "bg": 84.98,
+          "cs": 53.56,
+          "da": 69.93,
+          "el": 103.55,
+          "en": 4.9,
+          "et": 64.22,
+          "fi": 68.16,
+          "fil": 15.62,
+          "ga": 100.08,
+          "hi": 43.96,
+          "hr": 61.07,
+          "hu": 113.21,
+          "id": 7.52,
+          "ja": 2.32,
+          "ko": 5.2,
+          "lt": 78.42,
+          "lv": 56.71,
+          "ms": 9.92,
+          "mt": 91.71,
+          "nl": 42.97,
+          "pl": 59.34,
+          "pt": 28.24,
+          "ro": 74.39,
+          "sk": 64.01,
+          "sl": 75.22,
+          "sv": 75.36,
+          "th": 7.99,
+          "vi": 8.32,
+          "yue": 12.72,
+          "zh": 8.64
+        },
+        "rtf": 8.835
+      },
+      "catalogRole": "asr",
+      "handyModelID": "Fun-ASR-MLT-Nano-2512"
+    },
+    {
+      "id": "canary-1b-v2",
+      "name": "Canary 1B v2",
+      "version": "58d13c2c0102229aad45f7e19a77ddc42b41dd9a",
+      "runtime": "transcribe.cpp-0.4.1",
+      "integration": "candidate",
+      "artifact": {
+        "fileName": "canary-1b-v2-Q8_0.gguf",
+        "downloadURL": "https://huggingface.co/handy-computer/canary-1b-v2-gguf/resolve/58d13c2c0102229aad45f7e19a77ddc42b41dd9a/canary-1b-v2-Q8_0.gguf",
+        "sizeBytes": 1144290016,
+        "sha256": "224f83d1bc487b3303b495a7d6874912fdece93de19d1a04b550829c30a5d289"
+      },
+      "license": {
+        "identifier": "cc-by-4.0",
+        "url": "https://huggingface.co/handy-computer/canary-1b-v2-gguf",
+        "distributionNotes": "Review the publisher model card and license before use or redistribution."
+      },
+      "languages": [
+        "bg",
+        "hr",
+        "cs",
+        "da",
+        "nl",
+        "en",
+        "et",
+        "fi",
+        "fr",
+        "de",
+        "el",
+        "hu",
+        "it",
+        "lv",
+        "lt",
+        "mt",
+        "pl",
+        "pt",
+        "ro",
+        "sk",
+        "sl",
+        "es",
+        "sv",
+        "ru",
+        "uk"
+      ],
+      "modes": [
+        "file"
+      ],
+      "offlineAfterInstall": null,
+      "timing": "App integration and timestamp behavior have not been verified.",
+      "hardware": {
+        "kind": "unknown",
+        "description": "Hardware requirements have not been verified in this app.",
+        "sourceURL": null,
+        "reference": null
+      },
+      "speed": {
+        "kind": "unknown",
+        "description": "Speed has not been measured in this app.",
+        "sourceURL": null,
+        "reference": null
+      },
+      "quality": {
+        "kind": "publisherEstimate",
+        "description": "Most accurate small model for European languages",
+        "sourceURL": "https://github.com/cjpais/Handy/blob/bd4b02714ec243c5f92b98d8cdcad083a36e3dfe/src-tauri/src/catalog/catalog.json",
+        "reference": null
+      },
+      "handyBenchmark": {
+        "errors": {
+          "bg": 9.22,
+          "cs": 8.56,
+          "da": 11.34,
+          "de": 4.46,
+          "el": 26.02,
+          "en": 4.47,
+          "es": 3.1,
+          "et": 12.72,
+          "fi": 8.86,
+          "fr": 5.09,
+          "hr": 8.4,
+          "hu": 13.06,
+          "it": 3.1,
+          "lt": 13.45,
+          "lv": 10.41,
+          "mt": 19.75,
+          "nl": 6.28,
+          "pl": 6.88,
+          "pt": 4.5,
+          "ro": 6.87,
+          "ru": 7.83,
+          "sk": 6.84,
+          "sl": 12.76,
+          "sv": 9.74,
+          "uk": 10.58
+        },
+        "rtf": 14.13
+      },
+      "catalogRole": "asr",
+      "handyModelID": "canary-1b-v2"
+    },
+    {
+      "id": "canary-qwen-2.5b",
+      "name": "Canary-Qwen 2.5B",
+      "version": "3370d4e2f28cc70eea79dfc9f2f43fb91eef3163",
+      "runtime": "transcribe.cpp-0.4.1",
+      "integration": "candidate",
+      "artifact": {
+        "fileName": "canary-qwen-2.5b-Q8_0.gguf",
+        "downloadURL": "https://huggingface.co/handy-computer/canary-qwen-2.5b-gguf/resolve/3370d4e2f28cc70eea79dfc9f2f43fb91eef3163/canary-qwen-2.5b-Q8_0.gguf",
+        "sizeBytes": 2797548928,
+        "sha256": "d89aad1285d5bd5aa441c464d3a4cf37bd5474f70705408e71558d8627415b34"
+      },
+      "license": {
+        "identifier": "cc-by-4.0",
+        "url": "https://huggingface.co/handy-computer/canary-qwen-2.5b-gguf",
+        "distributionNotes": "Review the publisher model card and license before use or redistribution."
+      },
+      "languages": [
+        "en"
+      ],
+      "modes": [
+        "file"
+      ],
+      "offlineAfterInstall": null,
+      "timing": "App integration and timestamp behavior have not been verified.",
+      "hardware": {
+        "kind": "unknown",
+        "description": "Hardware requirements have not been verified in this app.",
+        "sourceURL": null,
+        "reference": null
+      },
+      "speed": {
+        "kind": "unknown",
+        "description": "Speed has not been measured in this app.",
+        "sourceURL": null,
+        "reference": null
+      },
+      "quality": {
+        "kind": "publisherEstimate",
+        "description": "Very accurate English. Slow without a GPU.",
+        "sourceURL": "https://github.com/cjpais/Handy/blob/bd4b02714ec243c5f92b98d8cdcad083a36e3dfe/src-tauri/src/catalog/catalog.json",
+        "reference": null
+      },
+      "handyBenchmark": {
+        "errors": {
+          "en": 3.58
+        },
+        "rtf": 3.975
+      },
+      "catalogRole": "asr",
+      "handyModelID": "canary-qwen-2.5b"
+    },
+    {
+      "id": "cohere-transcribe-arabic-07-2026",
+      "name": "Cohere Transcribe Arabic",
+      "version": "715cbe09ca9b60fc1e497db1e4478fa9fcf4ac21",
+      "runtime": "transcribe.cpp-0.4.1",
+      "integration": "candidate",
+      "artifact": {
+        "fileName": "cohere-transcribe-arabic-07-2026-Q8_0.gguf",
+        "downloadURL": "https://huggingface.co/handy-computer/cohere-transcribe-arabic-07-2026-gguf/resolve/715cbe09ca9b60fc1e497db1e4478fa9fcf4ac21/cohere-transcribe-arabic-07-2026-Q8_0.gguf",
+        "sizeBytes": 2410655136,
+        "sha256": "910de5c9c57f9fd8a280e1701f9cd96f63768878c1ca9e4ecf23638a5e0fef16"
+      },
+      "license": {
+        "identifier": "apache-2.0",
+        "url": "https://huggingface.co/handy-computer/cohere-transcribe-arabic-07-2026-gguf",
+        "distributionNotes": "Review the publisher model card and license before use or redistribution."
+      },
+      "languages": [
+        "en",
+        "ar"
+      ],
+      "modes": [
+        "file"
+      ],
+      "offlineAfterInstall": null,
+      "timing": "App integration and timestamp behavior have not been verified.",
+      "hardware": {
+        "kind": "unknown",
+        "description": "Hardware requirements have not been verified in this app.",
+        "sourceURL": null,
+        "reference": null
+      },
+      "speed": {
+        "kind": "unknown",
+        "description": "Speed has not been measured in this app.",
+        "sourceURL": null,
+        "reference": null
+      },
+      "quality": {
+        "kind": "publisherEstimate",
+        "description": "Best for Arabic and Arabic/English speakers",
+        "sourceURL": "https://github.com/cjpais/Handy/blob/bd4b02714ec243c5f92b98d8cdcad083a36e3dfe/src-tauri/src/catalog/catalog.json",
+        "reference": null
+      },
+      "handyBenchmark": {
+        "errors": {
+          "ar": 11.06,
+          "en": 4.88
+        },
+        "rtf": 8.305
+      },
+      "catalogRole": "asr",
+      "handyModelID": "cohere-transcribe-arabic-07-2026"
+    },
+    {
+      "id": "Fun-ASR-Nano-2512",
+      "name": "Fun-ASR Nano",
+      "version": "30360f003f99929c1e25c3f6222d02eccb04663c",
+      "runtime": "transcribe.cpp-0.4.1",
+      "integration": "candidate",
+      "artifact": {
+        "fileName": "Fun-ASR-Nano-2512-Q8_0.gguf",
+        "downloadURL": "https://huggingface.co/handy-computer/Fun-ASR-Nano-2512-gguf/resolve/30360f003f99929c1e25c3f6222d02eccb04663c/Fun-ASR-Nano-2512-Q8_0.gguf",
+        "sizeBytes": 891270912,
+        "sha256": "681caef6df15a2c0e153b40ca7fe4087fdf65751fa5e6fe605d8a75dff969e61"
+      },
+      "license": {
+        "identifier": "other",
+        "url": "https://huggingface.co/handy-computer/Fun-ASR-Nano-2512-gguf",
+        "distributionNotes": "Review the publisher model card and license before use or redistribution."
+      },
+      "languages": [
+        "zh",
+        "en",
+        "ja"
+      ],
+      "modes": [
+        "file"
+      ],
+      "offlineAfterInstall": null,
+      "timing": "App integration and timestamp behavior have not been verified.",
+      "hardware": {
+        "kind": "unknown",
+        "description": "Hardware requirements have not been verified in this app.",
+        "sourceURL": null,
+        "reference": null
+      },
+      "speed": {
+        "kind": "unknown",
+        "description": "Speed has not been measured in this app.",
+        "sourceURL": null,
+        "reference": null
+      },
+      "quality": {
+        "kind": "publisherEstimate",
+        "description": "Good for Mandarin, English, Japanese",
+        "sourceURL": "https://github.com/cjpais/Handy/blob/bd4b02714ec243c5f92b98d8cdcad083a36e3dfe/src-tauri/src/catalog/catalog.json",
+        "reference": null
+      },
+      "handyBenchmark": {
+        "errors": {
+          "en": 5.49,
+          "ja": 8.5,
+          "zh": 8.59
+        },
+        "rtf": 10.73
+      },
+      "catalogRole": "asr",
+      "handyModelID": "Fun-ASR-Nano-2512"
+    },
+    {
+      "id": "gigaam-v3-e2e-ctc",
+      "name": "GigaAM v3 E2E-CTC",
+      "version": "075dff81f843cf23d22b4ce943ffdc4dd8650cd7",
+      "runtime": "transcribe.cpp-0.4.1",
+      "integration": "available",
+      "artifact": {
+        "fileName": "gigaam-v3-e2e-ctc-Q8_0.gguf",
+        "downloadURL": "https://huggingface.co/handy-computer/gigaam-v3-e2e-ctc-gguf/resolve/075dff81f843cf23d22b4ce943ffdc4dd8650cd7/gigaam-v3-e2e-ctc-Q8_0.gguf",
+        "sizeBytes": 272151136,
+        "sha256": "9ccce4750dc813a493d96ca15ee251712bedec15ac9a02fa3d2bd732f08ae5eb"
+      },
+      "license": {
+        "identifier": "mit",
+        "url": "https://huggingface.co/handy-computer/gigaam-v3-e2e-ctc-gguf",
+        "distributionNotes": "Review the publisher model card and license before use or redistribution."
+      },
+      "languages": [
+        "ru"
+      ],
+      "modes": [
+        "file"
+      ],
+      "offlineAfterInstall": true,
+      "timing": "File results use valid engine ranges when available, with approximate window ranges as a fallback.",
+      "hardware": {
+        "kind": "unknown",
+        "description": "Hardware requirements have not been verified in this app.",
+        "sourceURL": null,
+        "reference": null
+      },
+      "speed": {
+        "kind": "unknown",
+        "description": "Speed has not been measured in this app.",
+        "sourceURL": null,
+        "reference": null
+      },
+      "quality": {
+        "kind": "publisherEstimate",
+        "description": "Russian text with capitalization and punctuation.",
+        "sourceURL": "https://github.com/cjpais/Handy/blob/bd4b02714ec243c5f92b98d8cdcad083a36e3dfe/src-tauri/src/catalog/catalog.json",
+        "reference": null
+      },
+      "handyBenchmark": {
+        "errors": {
+          "ru": 5.53
+        },
+        "rtf": 35.375
+      },
+      "catalogRole": "asr",
+      "handyModelID": "gigaam-v3-e2e-ctc"
+    },
+    {
+      "id": "gigaam-v3-rnnt-q8",
+      "name": "GigaAM v3 E2E RNN-T Q8",
+      "version": "f719d70812344f4d0fb8c11c0887b190501a7465",
+      "runtime": "transcribe.cpp-0.4.1",
+      "artifact": {
+        "fileName": "gigaam-v3-e2e-rnnt-Q8_0.gguf",
+        "downloadURL": "https://huggingface.co/handy-computer/gigaam-v3-e2e-rnnt-gguf/resolve/f719d70812344f4d0fb8c11c0887b190501a7465/gigaam-v3-e2e-rnnt-Q8_0.gguf",
+        "sizeBytes": 273724832,
+        "sha256": "78d63b47723b7f8d78c6113a6ef983b5a86e2a86f6c273e1f5cb6967b1c4467a"
+      },
+      "license": {
+        "identifier": "MIT",
+        "url": "https://huggingface.co/handy-computer/gigaam-v3-e2e-rnnt-gguf/blob/main/LICENSE",
+        "distributionNotes": "Retain the model license and notices when distributing model materials."
+      },
+      "languages": [
+        "ru"
+      ],
+      "modes": [
+        "file"
+      ],
+      "offlineAfterInstall": true,
+      "timing": "File results use valid engine ranges when available and may be untimed after overlap reconciliation.",
+      "hardware": {
+        "kind": "measured",
+        "description": "CPU inference tested on Apple M2 Max with macOS 27.2; other devices unverified.",
+        "sourceURL": null,
+        "reference": "docs/local-model-evaluation.md"
+      },
+      "speed": {
+        "kind": "measured",
+        "description": "Short synthetic and FLEURS clips only; see local evaluation for measured timings.",
+        "sourceURL": null,
+        "reference": "docs/local-model-evaluation.md"
+      },
+      "quality": {
+        "kind": "unknown",
+        "description": "Meeting quality and error rate are not established by short samples.",
+        "sourceURL": null,
+        "reference": null
+      },
+      "integration": "available",
+      "handyBenchmark": {
+        "errors": {
+          "ru": 5.35
+        },
+        "rtf": 15.02
+      },
+      "catalogRole": "asr",
+      "handyModelID": "gigaam-v3-e2e-rnnt"
+    },
+    {
+      "id": "granite-speech-5.0-470m-turboctc",
+      "name": "Granite Speech 5.0 470M TurboCTC",
+      "version": "2b0b44d0d6c8b94a2e4f04a2cf3ec6a5c054463b",
+      "runtime": "transcribe.cpp-0.4.1",
+      "integration": "candidate",
+      "artifact": {
+        "fileName": "granite-speech-5.0-470m-turboctc-Q8_0.gguf",
+        "downloadURL": "https://huggingface.co/handy-computer/granite-speech-5.0-470m-turboctc-gguf/resolve/2b0b44d0d6c8b94a2e4f04a2cf3ec6a5c054463b/granite-speech-5.0-470m-turboctc-Q8_0.gguf",
+        "sizeBytes": 505606496,
+        "sha256": "0408fe0b33be19af5be423d8ba6b43768608b6f065e1ac97b78c84b55c140738"
+      },
+      "license": {
+        "identifier": "apache-2.0",
+        "url": "https://huggingface.co/handy-computer/granite-speech-5.0-470m-turboctc-gguf",
+        "distributionNotes": "Review the publisher model card and license before use or redistribution."
+      },
+      "languages": [
+        "en"
+      ],
+      "modes": [
+        "file"
+      ],
+      "offlineAfterInstall": null,
+      "timing": "App integration and timestamp behavior have not been verified.",
+      "hardware": {
+        "kind": "unknown",
+        "description": "Hardware requirements have not been verified in this app.",
+        "sourceURL": null,
+        "reference": null
+      },
+      "speed": {
+        "kind": "unknown",
+        "description": "Speed has not been measured in this app.",
+        "sourceURL": null,
+        "reference": null
+      },
+      "quality": {
+        "kind": "publisherEstimate",
+        "description": "Extremely fast English transcription, best on GPU",
+        "sourceURL": "https://github.com/cjpais/Handy/blob/bd4b02714ec243c5f92b98d8cdcad083a36e3dfe/src-tauri/src/catalog/catalog.json",
+        "reference": null
+      },
+      "handyBenchmark": {
+        "errors": {
+          "en": 4.61
+        },
+        "rtf": 22.865
+      },
+      "catalogRole": "asr",
+      "handyModelID": "granite-speech-5.0-470m-turboctc"
+    },
+    {
+      "id": "granite-speech-4.1-2b",
+      "name": "Granite Speech 4.1 2B",
+      "version": "58e7710fd7039ded5a185668eef5f71ca5d9d919",
+      "runtime": "transcribe.cpp-0.4.1",
+      "integration": "candidate",
+      "artifact": {
+        "fileName": "granite-speech-4.1-2b-Q8_0.gguf",
+        "downloadURL": "https://huggingface.co/handy-computer/granite-speech-4.1-2b-gguf/resolve/58e7710fd7039ded5a185668eef5f71ca5d9d919/granite-speech-4.1-2b-Q8_0.gguf",
+        "sizeBytes": 2559878848,
+        "sha256": "8c0b2dce2861feb1dba91e9d59f2ab4a9c23ad808bff86465151576e096ec7a6"
+      },
+      "license": {
+        "identifier": "apache-2.0",
+        "url": "https://huggingface.co/handy-computer/granite-speech-4.1-2b-gguf",
+        "distributionNotes": "Review the publisher model card and license before use or redistribution."
+      },
+      "languages": [
+        "en",
+        "fr",
+        "de",
+        "es",
+        "pt",
+        "ja"
+      ],
+      "modes": [
+        "file"
+      ],
+      "offlineAfterInstall": null,
+      "timing": "App integration and timestamp behavior have not been verified.",
+      "hardware": {
+        "kind": "unknown",
+        "description": "Hardware requirements have not been verified in this app.",
+        "sourceURL": null,
+        "reference": null
+      },
+      "speed": {
+        "kind": "unknown",
+        "description": "Speed has not been measured in this app.",
+        "sourceURL": null,
+        "reference": null
+      },
+      "quality": {
+        "kind": "publisherEstimate",
+        "description": "Accurate with translation support. Best with GPU",
+        "sourceURL": "https://github.com/cjpais/Handy/blob/bd4b02714ec243c5f92b98d8cdcad083a36e3dfe/src-tauri/src/catalog/catalog.json",
+        "reference": null
+      },
+      "handyBenchmark": {
+        "errors": {
+          "de": 6.25,
+          "en": 4.14,
+          "es": 5.48,
+          "fr": 7.61,
+          "ja": 6.3,
+          "pt": 9.8
+        },
+        "rtf": 4.615
+      },
+      "catalogRole": "asr",
+      "handyModelID": "granite-speech-4.1-2b"
+    },
+    {
+      "id": "medasr",
+      "name": "MedASR",
+      "version": "6f481df085bb50ae922cea918fb578e664237126",
+      "runtime": "transcribe.cpp-0.4.1",
+      "integration": "candidate",
+      "artifact": {
+        "fileName": "medasr-Q8_0.gguf",
+        "downloadURL": "https://huggingface.co/handy-computer/medasr-gguf/resolve/6f481df085bb50ae922cea918fb578e664237126/medasr-Q8_0.gguf",
+        "sizeBytes": 127712448,
+        "sha256": "5a391a2154416b96241b829ac2c7eed8b64d197f00372512c9bbf63f4849c978"
+      },
+      "license": {
+        "identifier": "other",
+        "url": "https://huggingface.co/handy-computer/medasr-gguf",
+        "distributionNotes": "Review the publisher model card and license before use or redistribution."
+      },
+      "languages": [
+        "en"
+      ],
+      "modes": [
+        "file"
+      ],
+      "offlineAfterInstall": null,
+      "timing": "App integration and timestamp behavior have not been verified.",
+      "hardware": {
+        "kind": "unknown",
+        "description": "Hardware requirements have not been verified in this app.",
+        "sourceURL": null,
+        "reference": null
+      },
+      "speed": {
+        "kind": "unknown",
+        "description": "Speed has not been measured in this app.",
+        "sourceURL": null,
+        "reference": null
+      },
+      "quality": {
+        "kind": "publisherEstimate",
+        "description": "For clinicians dictating notes. Poor on general speech",
+        "sourceURL": "https://github.com/cjpais/Handy/blob/bd4b02714ec243c5f92b98d8cdcad083a36e3dfe/src-tauri/src/catalog/catalog.json",
+        "reference": null
+      },
+      "handyBenchmark": {
+        "errors": {
+          "en": 37.48
+        },
+        "rtf": 71.26
+      },
+      "catalogRole": "asr",
+      "handyModelID": "medasr"
+    },
+    {
+      "id": "parakeet-tdt_ctc-110m",
+      "name": "Parakeet TDT-CTC 110M",
+      "version": "9d66d34f9e1594075c5dd72c90c0f4c321b29f21",
+      "runtime": "transcribe.cpp-0.4.1",
+      "integration": "candidate",
+      "artifact": {
+        "fileName": "parakeet-tdt_ctc-110m-Q8_0.gguf",
+        "downloadURL": "https://huggingface.co/handy-computer/parakeet-tdt_ctc-110m-gguf/resolve/9d66d34f9e1594075c5dd72c90c0f4c321b29f21/parakeet-tdt_ctc-110m-Q8_0.gguf",
+        "sizeBytes": 135373280,
+        "sha256": "7dd44c74a331d788a4e5f8b16913b3feb29ced22cf5613aad0e0f6cd30516296"
+      },
+      "license": {
+        "identifier": "cc-by-4.0",
+        "url": "https://huggingface.co/handy-computer/parakeet-tdt_ctc-110m-gguf",
+        "distributionNotes": "Review the publisher model card and license before use or redistribution."
+      },
+      "languages": [
+        "en"
+      ],
+      "modes": [
+        "file"
+      ],
+      "offlineAfterInstall": null,
+      "timing": "App integration and timestamp behavior have not been verified.",
+      "hardware": {
+        "kind": "unknown",
+        "description": "Hardware requirements have not been verified in this app.",
+        "sourceURL": null,
+        "reference": null
+      },
+      "speed": {
+        "kind": "unknown",
+        "description": "Speed has not been measured in this app.",
+        "sourceURL": null,
+        "reference": null
+      },
+      "quality": {
+        "kind": "publisherEstimate",
+        "description": "Tiny English model, virtually instant even on CPU",
+        "sourceURL": "https://github.com/cjpais/Handy/blob/bd4b02714ec243c5f92b98d8cdcad083a36e3dfe/src-tauri/src/catalog/catalog.json",
+        "reference": null
+      },
+      "handyBenchmark": {
+        "errors": {
+          "en": 6.11
+        },
+        "rtf": 76.455
+      },
+      "catalogRole": "asr",
+      "handyModelID": "parakeet-tdt_ctc-110m"
+    },
+    {
+      "id": "multitalker-parakeet-streaming-0.6b-v1",
+      "name": "Parakeet Multitalker English",
+      "version": "d9ed2931bc10058f79809bd88139a27c2ef09a53",
+      "runtime": "transcribe.cpp-0.4.1",
+      "integration": "candidate",
+      "artifact": {
+        "fileName": "multitalker-parakeet-streaming-0.6b-v1-Q8_0.gguf",
+        "downloadURL": "https://huggingface.co/handy-computer/multitalker-parakeet-streaming-0.6b-v1-gguf/resolve/d9ed2931bc10058f79809bd88139a27c2ef09a53/multitalker-parakeet-streaming-0.6b-v1-Q8_0.gguf",
+        "sizeBytes": 873443456,
+        "sha256": "cf83cedc6777d2528a4d2a8a4bf476174ef7e5c65b86bc6c955f4cc9f5951ac5"
+      },
+      "license": {
+        "identifier": "other",
+        "url": "https://huggingface.co/handy-computer/multitalker-parakeet-streaming-0.6b-v1-gguf",
+        "distributionNotes": "Review the publisher model card and license before use or redistribution."
+      },
+      "languages": [
+        "en"
+      ],
+      "modes": [
+        "file",
+        "live"
+      ],
+      "offlineAfterInstall": null,
+      "timing": "App integration and timestamp behavior have not been verified.",
+      "hardware": {
+        "kind": "unknown",
+        "description": "Hardware requirements have not been verified in this app.",
+        "sourceURL": null,
+        "reference": null
+      },
+      "speed": {
+        "kind": "unknown",
+        "description": "Speed has not been measured in this app.",
+        "sourceURL": null,
+        "reference": null
+      },
+      "quality": {
+        "kind": "publisherEstimate",
+        "description": "For overlapping speakers in meetings, not for solo dictation",
+        "sourceURL": "https://github.com/cjpais/Handy/blob/bd4b02714ec243c5f92b98d8cdcad083a36e3dfe/src-tauri/src/catalog/catalog.json",
+        "reference": null
+      },
+      "handyBenchmark": {
+        "errors": {
+          "en": 6.52
+        },
+        "rtf": 26.345
+      },
+      "catalogRole": "asr",
+      "handyModelID": "multitalker-parakeet-streaming-0.6b-v1"
+    },
+    {
+      "id": "Qwen3-ASR-1.7B",
+      "name": "Qwen3-ASR 1.7B",
+      "version": "92282af1610a2db19d66f2bef1e260f5deca782d",
+      "runtime": "transcribe.cpp-0.4.1",
+      "integration": "candidate",
+      "artifact": {
+        "fileName": "Qwen3-ASR-1.7B-Q8_0.gguf",
+        "downloadURL": "https://huggingface.co/handy-computer/Qwen3-ASR-1.7B-gguf/resolve/92282af1610a2db19d66f2bef1e260f5deca782d/Qwen3-ASR-1.7B-Q8_0.gguf",
+        "sizeBytes": 2185030624,
+        "sha256": "9a0d81792dfea2d5f278b8a63deb3ea6e02139ce42c2301f32ea19c4f77526b7"
+      },
+      "license": {
+        "identifier": "apache-2.0",
+        "url": "https://huggingface.co/handy-computer/Qwen3-ASR-1.7B-gguf",
+        "distributionNotes": "Review the publisher model card and license before use or redistribution."
+      },
+      "languages": [
+        "zh",
+        "en",
+        "yue",
+        "ar",
+        "de",
+        "fr",
+        "es",
+        "pt",
+        "id",
+        "it",
+        "ko",
+        "ru",
+        "th",
+        "vi",
+        "ja",
+        "tr",
+        "hi",
+        "ms",
+        "nl",
+        "sv",
+        "da",
+        "fi",
+        "pl",
+        "cs",
+        "fil",
+        "fa",
+        "el",
+        "ro",
+        "hu",
+        "mk"
+      ],
+      "modes": [
+        "file"
+      ],
+      "offlineAfterInstall": null,
+      "timing": "App integration and timestamp behavior have not been verified.",
+      "hardware": {
+        "kind": "unknown",
+        "description": "Hardware requirements have not been verified in this app.",
+        "sourceURL": null,
+        "reference": null
+      },
+      "speed": {
+        "kind": "unknown",
+        "description": "Speed has not been measured in this app.",
+        "sourceURL": null,
+        "reference": null
+      },
+      "quality": {
+        "kind": "publisherEstimate",
+        "description": "Top accuracy across languages. Best on Apple Silicon or a GPU",
+        "sourceURL": "https://github.com/cjpais/Handy/blob/bd4b02714ec243c5f92b98d8cdcad083a36e3dfe/src-tauri/src/catalog/catalog.json",
+        "reference": null
+      },
+      "handyBenchmark": {
+        "errors": {
+          "ar": 14.91,
+          "cs": 22.97,
+          "da": 21.23,
+          "de": 4.25,
+          "el": 29.22,
+          "en": 3.23,
+          "es": 3.31,
+          "fa": 28.29,
+          "fi": 25.48,
+          "fil": 24.29,
+          "fr": 4.52,
+          "hi": 7.84,
+          "hu": 32.84,
+          "id": 5.37,
+          "it": 2.68,
+          "ja": 5.29,
+          "ko": 4.6,
+          "mk": 18.22,
+          "ms": 10.42,
+          "nl": 7.43,
+          "pl": 12.5,
+          "pt": 4.37,
+          "ro": 20.46,
+          "ru": 6.25,
+          "sv": 19.68,
+          "th": 6.89,
+          "tr": 9.46,
+          "vi": 6.15,
+          "yue": 6.13,
+          "zh": 7.14
+        },
+        "rtf": 4.085
+      },
+      "catalogRole": "asr",
+      "handyModelID": "Qwen3-ASR-1.7B"
+    },
+    {
+      "id": "SenseVoiceSmall",
+      "name": "SenseVoice Small",
+      "version": "4a08b8e900b38a977e32eb08d5d0697d6e72ba04",
+      "runtime": "transcribe.cpp-0.4.1",
+      "integration": "candidate",
+      "artifact": {
+        "fileName": "SenseVoiceSmall-Q8_0.gguf",
+        "downloadURL": "https://huggingface.co/handy-computer/SenseVoiceSmall-gguf/resolve/4a08b8e900b38a977e32eb08d5d0697d6e72ba04/SenseVoiceSmall-Q8_0.gguf",
+        "sizeBytes": 252684608,
+        "sha256": "6c759ee4c9748c9b3f7a5a60ca74f0f7e685fb9d45d1378fce7cfd62f59adf29"
+      },
+      "license": {
+        "identifier": "other",
+        "url": "https://huggingface.co/handy-computer/SenseVoiceSmall-gguf",
+        "distributionNotes": "Review the publisher model card and license before use or redistribution."
+      },
+      "languages": [
+        "zh",
+        "yue",
+        "en",
+        "ja",
+        "ko"
+      ],
+      "modes": [
+        "file"
+      ],
+      "offlineAfterInstall": null,
+      "timing": "App integration and timestamp behavior have not been verified.",
+      "hardware": {
+        "kind": "unknown",
+        "description": "Hardware requirements have not been verified in this app.",
+        "sourceURL": null,
+        "reference": null
+      },
+      "speed": {
+        "kind": "unknown",
+        "description": "Speed has not been measured in this app.",
+        "sourceURL": null,
+        "reference": null
+      },
+      "quality": {
+        "kind": "publisherEstimate",
+        "description": "Instant Mandarin, Japanese, Korean on any machine. Weak Cantonese",
+        "sourceURL": "https://github.com/cjpais/Handy/blob/bd4b02714ec243c5f92b98d8cdcad083a36e3dfe/src-tauri/src/catalog/catalog.json",
+        "reference": null
+      },
+      "handyBenchmark": {
+        "errors": {
+          "en": 7.14,
+          "ja": 7.63,
+          "ko": 8.27,
+          "yue": 37.44,
+          "zh": 10.12
+        },
+        "rtf": 27.69
+      },
+      "catalogRole": "asr",
+      "handyModelID": "SenseVoiceSmall"
+    },
+    {
+      "id": "Voxtral-Mini-3B-2507",
+      "name": "Voxtral Mini 3B",
+      "version": "5690205813042c07cbaa86d2a9dcc585fcd31304",
+      "runtime": "transcribe.cpp-0.4.1",
+      "integration": "candidate",
+      "artifact": {
+        "fileName": "Voxtral-Mini-3B-2507-Q8_0.gguf",
+        "downloadURL": "https://huggingface.co/handy-computer/Voxtral-Mini-3B-2507-gguf/resolve/5690205813042c07cbaa86d2a9dcc585fcd31304/Voxtral-Mini-3B-2507-Q8_0.gguf",
+        "sizeBytes": 5000084128,
+        "sha256": "06b4dd04e32953ccab0d417125bdd728ec031431596ed5e80123c3c66f29ddc2"
+      },
+      "license": {
+        "identifier": "apache-2.0",
+        "url": "https://huggingface.co/handy-computer/Voxtral-Mini-3B-2507-gguf",
+        "distributionNotes": "Review the publisher model card and license before use or redistribution."
+      },
+      "languages": [
+        "en",
+        "fr",
+        "de",
+        "es",
+        "it",
+        "pt",
+        "nl",
+        "hi"
+      ],
+      "modes": [
+        "file"
+      ],
+      "offlineAfterInstall": null,
+      "timing": "App integration and timestamp behavior have not been verified.",
+      "hardware": {
+        "kind": "unknown",
+        "description": "Hardware requirements have not been verified in this app.",
+        "sourceURL": null,
+        "reference": null
+      },
+      "speed": {
+        "kind": "unknown",
+        "description": "Speed has not been measured in this app.",
+        "sourceURL": null,
+        "reference": null
+      },
+      "quality": {
+        "kind": "publisherEstimate",
+        "description": "Accurate with translation support. Best on Apple Silicon or a GPU.",
+        "sourceURL": "https://github.com/cjpais/Handy/blob/bd4b02714ec243c5f92b98d8cdcad083a36e3dfe/src-tauri/src/catalog/catalog.json",
+        "reference": null
+      },
+      "handyBenchmark": {
+        "errors": {
+          "de": 4.71,
+          "en": 3.89,
+          "es": 3.52,
+          "fr": 4.51,
+          "hi": 8.93,
+          "it": 2.56,
+          "nl": 6.57,
+          "pt": 3.84
+        },
+        "rtf": 1.085
+      },
+      "catalogRole": "asr",
+      "handyModelID": "Voxtral-Mini-3B-2507"
+    },
+    {
+      "id": "whisper-small",
+      "name": "Whisper Small",
+      "version": "5359861c739e955e79d9a303bcbc70fb988958b1",
+      "runtime": "transcribe.cpp-0.4.1",
+      "artifact": {
+        "fileName": "ggml-small.bin",
+        "downloadURL": "https://huggingface.co/ggerganov/whisper.cpp/resolve/5359861c739e955e79d9a303bcbc70fb988958b1/ggml-small.bin",
+        "sizeBytes": 487601967,
+        "sha256": "1be3a9b2063867b937e64e2ec7483364a79917e157fa98c5d94b5c1fffea987b"
+      },
+      "license": {
+        "identifier": "MIT",
+        "url": "https://huggingface.co/ggerganov/whisper.cpp",
+        "distributionNotes": "The model is downloaded separately; see its license and model card."
+      },
+      "languages": [
+        "af",
+        "am",
+        "ar",
+        "as",
+        "az",
+        "ba",
+        "be",
+        "bg",
+        "bn",
+        "bo",
+        "br",
+        "bs",
+        "ca",
+        "cs",
+        "cy",
+        "da",
+        "de",
+        "el",
+        "en",
+        "es",
+        "et",
+        "eu",
+        "fa",
+        "fi",
+        "fo",
+        "fr",
+        "gl",
+        "gu",
+        "haw",
+        "ha",
+        "he",
+        "hi",
+        "hr",
+        "ht",
+        "hu",
+        "hy",
+        "id",
+        "is",
+        "it",
+        "ja",
+        "jw",
+        "ka",
+        "kk",
+        "km",
+        "kn",
+        "ko",
+        "la",
+        "lb",
+        "ln",
+        "lo",
+        "lt",
+        "lv",
+        "mg",
+        "mi",
+        "mk",
+        "ml",
+        "mn",
+        "mr",
+        "ms",
+        "mt",
+        "my",
+        "ne",
+        "nl",
+        "nn",
+        "no",
+        "oc",
+        "pa",
+        "pl",
+        "ps",
+        "pt",
+        "ro",
+        "ru",
+        "sa",
+        "sd",
+        "si",
+        "sk",
+        "sl",
+        "sn",
+        "so",
+        "sq",
+        "sr",
+        "su",
+        "sv",
+        "sw",
+        "ta",
+        "te",
+        "tg",
+        "th",
+        "tk",
+        "tl",
+        "tr",
+        "tt",
+        "uk",
+        "ur",
+        "uz",
+        "vi",
+        "yi",
+        "yo",
+        "zh"
+      ],
+      "modes": [
+        "file"
+      ],
+      "offlineAfterInstall": true,
+      "timing": "File results include segment timestamps when available.",
+      "hardware": {
+        "kind": "unknown",
+        "description": "Meeting performance and accuracy have not been established.",
+        "sourceURL": null,
+        "reference": null
+      },
+      "speed": {
+        "kind": "unknown",
+        "description": "Meeting performance and accuracy have not been established.",
+        "sourceURL": null,
+        "reference": null
+      },
+      "quality": {
+        "kind": "unknown",
+        "description": "Meeting performance and accuracy have not been established.",
+        "sourceURL": null,
+        "reference": null
+      },
+      "integration": "available",
+      "catalogRole": "asr",
+      "handyModelID": "whisper-small"
+    },
+    {
+      "id": "whisper-large-v3-turbo",
+      "name": "Whisper Large v3 Turbo",
+      "version": "5359861c739e955e79d9a303bcbc70fb988958b1",
+      "runtime": "transcribe.cpp-0.4.1",
+      "artifact": {
+        "fileName": "ggml-large-v3-turbo.bin",
+        "downloadURL": "https://huggingface.co/ggerganov/whisper.cpp/resolve/5359861c739e955e79d9a303bcbc70fb988958b1/ggml-large-v3-turbo.bin",
+        "sizeBytes": 1624555275,
+        "sha256": "1fc70f774d38eb169993ac391eea357ef47c88757ef72ee5943879b7e8e2bc69"
+      },
+      "license": {
+        "identifier": "MIT",
+        "url": "https://huggingface.co/ggerganov/whisper.cpp",
+        "distributionNotes": "The model is downloaded separately; see its license and model card."
+      },
+      "languages": [
+        "af",
+        "am",
+        "ar",
+        "as",
+        "az",
+        "ba",
+        "be",
+        "bg",
+        "bn",
+        "bo",
+        "br",
+        "bs",
+        "ca",
+        "cs",
+        "cy",
+        "da",
+        "de",
+        "el",
+        "en",
+        "es",
+        "et",
+        "eu",
+        "fa",
+        "fi",
+        "fo",
+        "fr",
+        "gl",
+        "gu",
+        "haw",
+        "ha",
+        "he",
+        "hi",
+        "hr",
+        "ht",
+        "hu",
+        "hy",
+        "id",
+        "is",
+        "it",
+        "ja",
+        "jw",
+        "ka",
+        "kk",
+        "km",
+        "kn",
+        "ko",
+        "la",
+        "lb",
+        "ln",
+        "lo",
+        "lt",
+        "lv",
+        "mg",
+        "mi",
+        "mk",
+        "ml",
+        "mn",
+        "mr",
+        "ms",
+        "mt",
+        "my",
+        "ne",
+        "nl",
+        "nn",
+        "no",
+        "oc",
+        "pa",
+        "pl",
+        "ps",
+        "pt",
+        "ro",
+        "ru",
+        "sa",
+        "sd",
+        "si",
+        "sk",
+        "sl",
+        "sn",
+        "so",
+        "sq",
+        "sr",
+        "su",
+        "sv",
+        "sw",
+        "ta",
+        "te",
+        "tg",
+        "th",
+        "tk",
+        "tl",
+        "tr",
+        "tt",
+        "uk",
+        "ur",
+        "uz",
+        "vi",
+        "yi",
+        "yo",
+        "yue",
+        "zh"
+      ],
+      "modes": [
+        "file"
+      ],
+      "offlineAfterInstall": true,
+      "timing": "File results include segment timestamps when available.",
+      "hardware": {
+        "kind": "unknown",
+        "description": "Meeting performance and accuracy have not been established.",
+        "sourceURL": null,
+        "reference": null
+      },
+      "speed": {
+        "kind": "unknown",
+        "description": "Meeting performance and accuracy have not been established.",
+        "sourceURL": null,
+        "reference": null
+      },
+      "quality": {
+        "kind": "unknown",
+        "description": "Meeting performance and accuracy have not been established.",
+        "sourceURL": null,
+        "reference": null
+      },
+      "integration": "available",
+      "catalogRole": "asr",
+      "handyModelID": "whisper-large-v3-turbo"
+    },
+    {
+      "id": "Breeze-ASR-25",
+      "name": "Breeze-ASR-25",
+      "version": "1e5e8d7295110e1e14e305e9cf7411d82711beaa",
+      "runtime": "transcribe.cpp-0.4.1",
+      "integration": "candidate",
+      "artifact": {
+        "fileName": "Breeze-ASR-25-Q8_0.gguf",
+        "downloadURL": "https://huggingface.co/handy-computer/Breeze-ASR-25-gguf/resolve/1e5e8d7295110e1e14e305e9cf7411d82711beaa/Breeze-ASR-25-Q8_0.gguf",
+        "sizeBytes": 1667964224,
+        "sha256": "1650c163cd1623d13b585368ffd87d7e669c5ff23014511e0fa91bb4ce994756"
+      },
+      "license": {
+        "identifier": "apache-2.0",
+        "url": "https://huggingface.co/handy-computer/Breeze-ASR-25-gguf",
+        "distributionNotes": "Review the publisher model card and license before use or redistribution."
+      },
+      "languages": [
+        "zh",
+        "en"
+      ],
+      "modes": [
+        "file"
+      ],
+      "offlineAfterInstall": null,
+      "timing": "App integration and timestamp behavior have not been verified.",
+      "hardware": {
+        "kind": "unknown",
+        "description": "Hardware requirements have not been verified in this app.",
+        "sourceURL": null,
+        "reference": null
+      },
+      "speed": {
+        "kind": "unknown",
+        "description": "Speed has not been measured in this app.",
+        "sourceURL": null,
+        "reference": null
+      },
+      "quality": {
+        "kind": "publisherEstimate",
+        "description": "Taiwan Mandarin with English mixed in. Traditional script, no punctuation",
+        "sourceURL": "https://github.com/cjpais/Handy/blob/bd4b02714ec243c5f92b98d8cdcad083a36e3dfe/src-tauri/src/catalog/catalog.json",
+        "reference": null
+      },
+      "handyBenchmark": {
+        "errors": {
+          "en": 4.14,
+          "zh": 8.1
+        },
+        "rtf": 2.02
+      },
+      "catalogRole": "asr",
+      "handyModelID": "Breeze-ASR-25"
+    },
+    {
+      "id": "whisper-large-v3",
+      "name": "Whisper Large v3",
+      "version": "e3e29bee6389c7da4a141406f07bb80ddac5337c",
+      "runtime": "transcribe.cpp-0.4.1",
+      "integration": "candidate",
+      "artifact": {
+        "fileName": "whisper-large-v3-Q8_0.gguf",
+        "downloadURL": "https://huggingface.co/handy-computer/whisper-large-v3-gguf/resolve/e3e29bee6389c7da4a141406f07bb80ddac5337c/whisper-large-v3-Q8_0.gguf",
+        "sizeBytes": 1668741440,
+        "sha256": "2fa1a5f179f8a511a53e2108db270aa4af3ce08cd976af4180e2854666bb4ba3"
+      },
+      "license": {
+        "identifier": "apache-2.0",
+        "url": "https://huggingface.co/handy-computer/whisper-large-v3-gguf",
+        "distributionNotes": "Review the publisher model card and license before use or redistribution."
+      },
+      "languages": [
+        "af",
+        "am",
+        "ar",
+        "as",
+        "az",
+        "ba",
+        "be",
+        "bg",
+        "bn",
+        "bo",
+        "br",
+        "bs",
+        "ca",
+        "cs",
+        "cy",
+        "da",
+        "de",
+        "el",
+        "en",
+        "es",
+        "et",
+        "eu",
+        "fa",
+        "fi",
+        "fo",
+        "fr",
+        "gl",
+        "gu",
+        "haw",
+        "ha",
+        "he",
+        "hi",
+        "hr",
+        "ht",
+        "hu",
+        "hy",
+        "id",
+        "is",
+        "it",
+        "ja",
+        "jw",
+        "ka",
+        "kk",
+        "km",
+        "kn",
+        "ko",
+        "la",
+        "lb",
+        "ln",
+        "lo",
+        "lt",
+        "lv",
+        "mg",
+        "mi",
+        "mk",
+        "ml",
+        "mn",
+        "mr",
+        "ms",
+        "mt",
+        "my",
+        "ne",
+        "nl",
+        "nn",
+        "no",
+        "oc",
+        "pa",
+        "pl",
+        "ps",
+        "pt",
+        "ro",
+        "ru",
+        "sa",
+        "sd",
+        "si",
+        "sk",
+        "sl",
+        "sn",
+        "so",
+        "sq",
+        "sr",
+        "su",
+        "sv",
+        "sw",
+        "ta",
+        "te",
+        "tg",
+        "th",
+        "tk",
+        "tl",
+        "tr",
+        "tt",
+        "uk",
+        "ur",
+        "uz",
+        "vi",
+        "yi",
+        "yo",
+        "yue",
+        "zh"
+      ],
+      "modes": [
+        "file"
+      ],
+      "offlineAfterInstall": null,
+      "timing": "App integration and timestamp behavior have not been verified.",
+      "hardware": {
+        "kind": "unknown",
+        "description": "Hardware requirements have not been verified in this app.",
+        "sourceURL": null,
+        "reference": null
+      },
+      "speed": {
+        "kind": "unknown",
+        "description": "Speed has not been measured in this app.",
+        "sourceURL": null,
+        "reference": null
+      },
+      "quality": {
+        "kind": "publisherEstimate",
+        "description": "Most languages at usable accuracy. Best on Apple Silicon or a GPU.",
+        "sourceURL": "https://github.com/cjpais/Handy/blob/bd4b02714ec243c5f92b98d8cdcad083a36e3dfe/src-tauri/src/catalog/catalog.json",
+        "reference": null
+      },
+      "handyBenchmark": {
+        "errors": {
+          "af": 32.43,
+          "am": 132.7,
+          "ar": 14.92,
+          "as": 104.77,
+          "az": 21.1,
+          "be": 43.78,
+          "bg": 12.82,
+          "bn": 55.03,
+          "bs": 13.5,
+          "ca": 4.97,
+          "cs": 10.5,
+          "cy": 30.67,
+          "da": 12.48,
+          "de": 4.13,
+          "el": 11.53,
+          "en": 4.03,
+          "es": 2.7,
+          "et": 18.3,
+          "fa": 30.11,
+          "fi": 7.73,
+          "fil": 11.82,
+          "fr": 5.39,
+          "gl": 13.27,
+          "gu": 66.38,
+          "ha": 85.65,
+          "he": 26.73,
+          "hi": 17.06,
+          "hr": 10.94,
+          "hu": 13.4,
+          "hy": 43.64,
+          "id": 6.08,
+          "is": 31.85,
+          "it": 2.54,
+          "ja": 4.81,
+          "jv": 64.72,
+          "ka": 93.97,
+          "kk": 33.07,
+          "km": 101.09,
+          "kn": 31.99,
+          "ko": 4.89,
+          "lb": 85.67,
+          "ln": 72.22,
+          "lo": 100.28,
+          "lt": 24.55,
+          "lv": 19.21,
+          "mi": 38.78,
+          "mk": 15.09,
+          "ml": 100.17,
+          "mn": 85.6,
+          "mr": 34.3,
+          "ms": 7.59,
+          "mt": 68.79,
+          "my": 143.39,
+          "nb": 8.19,
+          "ne": 40.44,
+          "nl": 5.42,
+          "oc": 69.15,
+          "pa": 57.39,
+          "pl": 4.69,
+          "ps": 89.14,
+          "pt": 3.88,
+          "ro": 9.2,
+          "ru": 4.96,
+          "sd": 184.2,
+          "sk": 9.25,
+          "sl": 19.15,
+          "sn": 115.38,
+          "so": 91.1,
+          "sr": 28.49,
+          "sv": 7.8,
+          "sw": 34.57,
+          "ta": 20.04,
+          "te": 65.84,
+          "tg": 80.86,
+          "th": 8.78,
+          "tr": 6.51,
+          "uk": 6.28,
+          "ur": 21.75,
+          "uz": 86.28,
+          "vi": 8.74,
+          "yo": 97.26,
+          "yue": 22.06,
+          "zh": 7.98
+        },
+        "rtf": 1.995
+      },
+      "catalogRole": "asr",
+      "handyModelID": "whisper-large-v3"
+    },
+    {
+      "id": "canary-1b",
+      "name": "Canary 1B",
+      "version": "9661a6a5a46f2f2cb6ff7062fef7b0fbbdb31498",
+      "runtime": "transcribe.cpp-0.4.1",
+      "integration": "candidate",
+      "artifact": {
+        "fileName": "canary-1b-Q8_0.gguf",
+        "downloadURL": "https://huggingface.co/handy-computer/canary-1b-gguf/resolve/9661a6a5a46f2f2cb6ff7062fef7b0fbbdb31498/canary-1b-Q8_0.gguf",
+        "sizeBytes": 1162740352,
+        "sha256": "e43f56067a2683a27147c852a26fc352a6791c240535ed6b6813adc9246186ca"
+      },
+      "license": {
+        "identifier": "cc-by-nc-4.0",
+        "url": "https://huggingface.co/handy-computer/canary-1b-gguf",
+        "distributionNotes": "Review the publisher model card and license before use or redistribution."
+      },
+      "languages": [
+        "en",
+        "de",
+        "es",
+        "fr"
+      ],
+      "modes": [
+        "file"
+      ],
+      "offlineAfterInstall": null,
+      "timing": "App integration and timestamp behavior have not been verified.",
+      "hardware": {
+        "kind": "unknown",
+        "description": "Hardware requirements have not been verified in this app.",
+        "sourceURL": null,
+        "reference": null
+      },
+      "speed": {
+        "kind": "unknown",
+        "description": "Speed has not been measured in this app.",
+        "sourceURL": null,
+        "reference": null
+      },
+      "quality": {
+        "kind": "publisherEstimate",
+        "description": "See the publisher model card for intended use.",
+        "sourceURL": "https://github.com/cjpais/Handy/blob/bd4b02714ec243c5f92b98d8cdcad083a36e3dfe/src-tauri/src/catalog/catalog.json",
+        "reference": null
+      },
+      "handyBenchmark": {
+        "errors": {
+          "de": 6.45,
+          "en": 4.44,
+          "es": 6.06,
+          "fr": 7.44
+        },
+        "rtf": 9.765
+      },
+      "catalogRole": "asr",
+      "handyModelID": "canary-1b"
+    },
+    {
+      "id": "canary-1b-flash",
+      "name": "Canary 1B Flash",
+      "version": "bd27c7ef67ca6347ae2f729a130658466beecc85",
+      "runtime": "transcribe.cpp-0.4.1",
+      "integration": "candidate",
+      "artifact": {
+        "fileName": "canary-1b-flash-Q8_0.gguf",
+        "downloadURL": "https://huggingface.co/handy-computer/canary-1b-flash-gguf/resolve/bd27c7ef67ca6347ae2f729a130658466beecc85/canary-1b-flash-Q8_0.gguf",
+        "sizeBytes": 1048131424,
+        "sha256": "b23202a996d716c8d90c2c0da708ef72c9d340eda0e90c9e4a4436064de980ea"
+      },
+      "license": {
+        "identifier": "cc-by-4.0",
+        "url": "https://huggingface.co/handy-computer/canary-1b-flash-gguf",
+        "distributionNotes": "Review the publisher model card and license before use or redistribution."
+      },
+      "languages": [
+        "en",
+        "de",
+        "es",
+        "fr"
+      ],
+      "modes": [
+        "file"
+      ],
+      "offlineAfterInstall": null,
+      "timing": "App integration and timestamp behavior have not been verified.",
+      "hardware": {
+        "kind": "unknown",
+        "description": "Hardware requirements have not been verified in this app.",
+        "sourceURL": null,
+        "reference": null
+      },
+      "speed": {
+        "kind": "unknown",
+        "description": "Speed has not been measured in this app.",
+        "sourceURL": null,
+        "reference": null
+      },
+      "quality": {
+        "kind": "publisherEstimate",
+        "description": "See the publisher model card for intended use.",
+        "sourceURL": "https://github.com/cjpais/Handy/blob/bd4b02714ec243c5f92b98d8cdcad083a36e3dfe/src-tauri/src/catalog/catalog.json",
+        "reference": null
+      },
+      "handyBenchmark": {
+        "errors": {
+          "de": 6.13,
+          "en": 4.75,
+          "es": 6.73,
+          "fr": 7.22
+        },
+        "rtf": 15.48
+      },
+      "catalogRole": "asr",
+      "handyModelID": "canary-1b-flash"
+    },
+    {
+      "id": "diar_streaming_sortformer_4spk-v2.1",
+      "name": "Streaming Sortformer 4-Speaker v2.1",
+      "version": "ae4afbb5c3d33b71cf2dbf600022b655ee706dd0",
+      "runtime": "transcribe.cpp-0.4.1",
+      "integration": "candidate",
+      "artifact": {
+        "fileName": "diar_streaming_sortformer_4spk-v2.1-Q8_0.gguf",
+        "downloadURL": "https://huggingface.co/handy-computer/diar_streaming_sortformer_4spk-v2.1-gguf/resolve/ae4afbb5c3d33b71cf2dbf600022b655ee706dd0/diar_streaming_sortformer_4spk-v2.1-Q8_0.gguf",
+        "sizeBytes": 139310336,
+        "sha256": "a5dacdc650790266c7a362e54e6bf51952015487edaa606c4e11632bc32442a9"
+      },
+      "license": {
+        "identifier": "other",
+        "url": "https://huggingface.co/handy-computer/diar_streaming_sortformer_4spk-v2.1-gguf",
+        "distributionNotes": "Review the publisher model card and license before use or redistribution."
+      },
+      "languages": [
+        "en"
+      ],
+      "modes": [
+        "file"
+      ],
+      "offlineAfterInstall": null,
+      "timing": "App integration and timestamp behavior have not been verified.",
+      "hardware": {
+        "kind": "unknown",
+        "description": "Hardware requirements have not been verified in this app.",
+        "sourceURL": null,
+        "reference": null
+      },
+      "speed": {
+        "kind": "unknown",
+        "description": "Speed has not been measured in this app.",
+        "sourceURL": null,
+        "reference": null
+      },
+      "quality": {
+        "kind": "publisherEstimate",
+        "description": "See the publisher model card for intended use.",
+        "sourceURL": "https://github.com/cjpais/Handy/blob/bd4b02714ec243c5f92b98d8cdcad083a36e3dfe/src-tauri/src/catalog/catalog.json",
+        "reference": null
+      },
+      "catalogRole": "diarize",
+      "handyModelID": "diar_streaming_sortformer_4spk-v2.1"
+    },
+    {
+      "id": "gigaam-v3-ctc",
+      "name": "GigaAM v3 CTC",
+      "version": "c3c611444004820c21c3b68312a41c83c1e4813b",
+      "runtime": "transcribe.cpp-0.4.1",
+      "integration": "candidate",
+      "artifact": {
+        "fileName": "gigaam-v3-ctc-Q8_0.gguf",
+        "downloadURL": "https://huggingface.co/handy-computer/gigaam-v3-ctc-gguf/resolve/c3c611444004820c21c3b68312a41c83c1e4813b/gigaam-v3-ctc-Q8_0.gguf",
+        "sizeBytes": 271803328,
+        "sha256": "71e5c82890e9e243a6bd7575f129f5d1bd2c3ca3ae79aab75cfb1a6934c6a62b"
+      },
+      "license": {
+        "identifier": "mit",
+        "url": "https://huggingface.co/handy-computer/gigaam-v3-ctc-gguf",
+        "distributionNotes": "Review the publisher model card and license before use or redistribution."
+      },
+      "languages": [
+        "ru"
+      ],
+      "modes": [
+        "file"
+      ],
+      "offlineAfterInstall": null,
+      "timing": "App integration and timestamp behavior have not been verified.",
+      "hardware": {
+        "kind": "unknown",
+        "description": "Hardware requirements have not been verified in this app.",
+        "sourceURL": null,
+        "reference": null
+      },
+      "speed": {
+        "kind": "unknown",
+        "description": "Speed has not been measured in this app.",
+        "sourceURL": null,
+        "reference": null
+      },
+      "quality": {
+        "kind": "publisherEstimate",
+        "description": "See the publisher model card for intended use.",
+        "sourceURL": "https://github.com/cjpais/Handy/blob/bd4b02714ec243c5f92b98d8cdcad083a36e3dfe/src-tauri/src/catalog/catalog.json",
+        "reference": null
+      },
+      "handyBenchmark": {
+        "errors": {
+          "ru": 8.42
+        },
+        "rtf": 39.77
+      },
+      "catalogRole": "asr",
+      "handyModelID": "gigaam-v3-ctc"
+    },
+    {
+      "id": "gigaam-v3-rnnt",
+      "name": "GigaAM v3 RNN-T",
+      "version": "8f30356b4607ae2d79353ab7dc9e5eea6dc46b48",
+      "runtime": "transcribe.cpp-0.4.1",
+      "integration": "available",
+      "artifact": {
+        "fileName": "gigaam-v3-rnnt-Q8_0.gguf",
+        "downloadURL": "https://huggingface.co/handy-computer/gigaam-v3-rnnt-gguf/resolve/8f30356b4607ae2d79353ab7dc9e5eea6dc46b48/gigaam-v3-rnnt-Q8_0.gguf",
+        "sizeBytes": 273022880,
+        "sha256": "130d54450be2922144b265d90d453b781fc2b5adaee52a16954b00f3686201f7"
+      },
+      "license": {
+        "identifier": "mit",
+        "url": "https://huggingface.co/handy-computer/gigaam-v3-rnnt-gguf",
+        "distributionNotes": "Review the publisher model card and license before use or redistribution."
+      },
+      "languages": [
+        "ru"
+      ],
+      "modes": [
+        "file"
+      ],
+      "offlineAfterInstall": true,
+      "timing": "File results use valid engine ranges when available, with approximate window ranges as a fallback.",
+      "hardware": {
+        "kind": "unknown",
+        "description": "Hardware requirements have not been verified in this app.",
+        "sourceURL": null,
+        "reference": null
+      },
+      "speed": {
+        "kind": "unknown",
+        "description": "Speed has not been measured in this app.",
+        "sourceURL": null,
+        "reference": null
+      },
+      "quality": {
+        "kind": "publisherEstimate",
+        "description": "Lowercase Russian text without punctuation.",
+        "sourceURL": "https://github.com/cjpais/Handy/blob/bd4b02714ec243c5f92b98d8cdcad083a36e3dfe/src-tauri/src/catalog/catalog.json",
+        "reference": null
+      },
+      "handyBenchmark": {
+        "errors": {
+          "ru": 8.07
+        },
+        "rtf": 26.74
+      },
+      "catalogRole": "asr",
+      "handyModelID": "gigaam-v3-rnnt"
+    },
+    {
+      "id": "granite-4.0-1b-speech",
+      "name": "Granite Speech 4.0 1B",
+      "version": "5899f364fb5bc4bae48c54dec8489aff40b70253",
+      "runtime": "transcribe.cpp-0.4.1",
+      "integration": "candidate",
+      "artifact": {
+        "fileName": "granite-4.0-1b-speech-Q8_0.gguf",
+        "downloadURL": "https://huggingface.co/handy-computer/granite-4.0-1b-speech-gguf/resolve/5899f364fb5bc4bae48c54dec8489aff40b70253/granite-4.0-1b-speech-Q8_0.gguf",
+        "sizeBytes": 2559878848,
+        "sha256": "1a48716efce9468bc99f33619e15942ae6a262f7ef51883c3c39b519302a533f"
+      },
+      "license": {
+        "identifier": "apache-2.0",
+        "url": "https://huggingface.co/handy-computer/granite-4.0-1b-speech-gguf",
+        "distributionNotes": "Review the publisher model card and license before use or redistribution."
+      },
+      "languages": [
+        "en",
+        "fr",
+        "de",
+        "es",
+        "pt",
+        "ja"
+      ],
+      "modes": [
+        "file"
+      ],
+      "offlineAfterInstall": null,
+      "timing": "App integration and timestamp behavior have not been verified.",
+      "hardware": {
+        "kind": "unknown",
+        "description": "Hardware requirements have not been verified in this app.",
+        "sourceURL": null,
+        "reference": null
+      },
+      "speed": {
+        "kind": "unknown",
+        "description": "Speed has not been measured in this app.",
+        "sourceURL": null,
+        "reference": null
+      },
+      "quality": {
+        "kind": "publisherEstimate",
+        "description": "See the publisher model card for intended use.",
+        "sourceURL": "https://github.com/cjpais/Handy/blob/bd4b02714ec243c5f92b98d8cdcad083a36e3dfe/src-tauri/src/catalog/catalog.json",
+        "reference": null
+      },
+      "handyBenchmark": {
+        "errors": {
+          "de": 7.29,
+          "en": 4.66,
+          "es": 5.91,
+          "fr": 8.44,
+          "ja": 6.44,
+          "pt": 9.6
+        },
+        "rtf": 4.635
+      },
+      "catalogRole": "asr",
+      "handyModelID": "granite-4.0-1b-speech"
+    },
+    {
+      "id": "granite-speech-4.1-2b-nar",
+      "name": "Granite Speech 4.1 2B NAR",
+      "version": "ca53e8273416eb7e888f19bcebbcb9b6ab3edc17",
+      "runtime": "transcribe.cpp-0.4.1",
+      "integration": "candidate",
+      "artifact": {
+        "fileName": "granite-speech-4.1-2b-nar-Q8_0.gguf",
+        "downloadURL": "https://huggingface.co/handy-computer/granite-speech-4.1-2b-nar-gguf/resolve/ca53e8273416eb7e888f19bcebbcb9b6ab3edc17/granite-speech-4.1-2b-nar-Q8_0.gguf",
+        "sizeBytes": 2498105472,
+        "sha256": "4762df797b9efa1ce0d73d2f5128517c86fdfdba2e9d00cd5cca97e624760b21"
+      },
+      "license": {
+        "identifier": "apache-2.0",
+        "url": "https://huggingface.co/handy-computer/granite-speech-4.1-2b-nar-gguf",
+        "distributionNotes": "Review the publisher model card and license before use or redistribution."
+      },
+      "languages": [
+        "en",
+        "fr",
+        "de",
+        "es",
+        "pt"
+      ],
+      "modes": [
+        "file"
+      ],
+      "offlineAfterInstall": null,
+      "timing": "App integration and timestamp behavior have not been verified.",
+      "hardware": {
+        "kind": "unknown",
+        "description": "Hardware requirements have not been verified in this app.",
+        "sourceURL": null,
+        "reference": null
+      },
+      "speed": {
+        "kind": "unknown",
+        "description": "Speed has not been measured in this app.",
+        "sourceURL": null,
+        "reference": null
+      },
+      "quality": {
+        "kind": "publisherEstimate",
+        "description": "See the publisher model card for intended use.",
+        "sourceURL": "https://github.com/cjpais/Handy/blob/bd4b02714ec243c5f92b98d8cdcad083a36e3dfe/src-tauri/src/catalog/catalog.json",
+        "reference": null
+      },
+      "handyBenchmark": {
+        "errors": {
+          "de": 6.07,
+          "en": 5.33,
+          "es": 4.08,
+          "fr": 6.76,
+          "pt": 5.57
+        },
+        "rtf": 3.995
+      },
+      "catalogRole": "asr",
+      "handyModelID": "granite-speech-4.1-2b-nar"
+    },
+    {
+      "id": "granite-speech-4.1-2b-plus",
+      "name": "Granite Speech 4.1 2B Plus",
+      "version": "f73a59df77fef89ac0a34bc539d09d756793b065",
+      "runtime": "transcribe.cpp-0.4.1",
+      "integration": "candidate",
+      "artifact": {
+        "fileName": "granite-speech-4.1-2b-plus-Q8_0.gguf",
+        "downloadURL": "https://huggingface.co/handy-computer/granite-speech-4.1-2b-plus-gguf/resolve/f73a59df77fef89ac0a34bc539d09d756793b065/granite-speech-4.1-2b-plus-Q8_0.gguf",
+        "sizeBytes": 2345973152,
+        "sha256": "a2ffe6c8db730f3eb3719ad0ac27016cad30c87b18cd33e214c7b2083e38ce10"
+      },
+      "license": {
+        "identifier": "apache-2.0",
+        "url": "https://huggingface.co/handy-computer/granite-speech-4.1-2b-plus-gguf",
+        "distributionNotes": "Review the publisher model card and license before use or redistribution."
+      },
+      "languages": [
+        "en",
+        "fr",
+        "de",
+        "es",
+        "pt"
+      ],
+      "modes": [
+        "file"
+      ],
+      "offlineAfterInstall": null,
+      "timing": "App integration and timestamp behavior have not been verified.",
+      "hardware": {
+        "kind": "unknown",
+        "description": "Hardware requirements have not been verified in this app.",
+        "sourceURL": null,
+        "reference": null
+      },
+      "speed": {
+        "kind": "unknown",
+        "description": "Speed has not been measured in this app.",
+        "sourceURL": null,
+        "reference": null
+      },
+      "quality": {
+        "kind": "publisherEstimate",
+        "description": "See the publisher model card for intended use.",
+        "sourceURL": "https://github.com/cjpais/Handy/blob/bd4b02714ec243c5f92b98d8cdcad083a36e3dfe/src-tauri/src/catalog/catalog.json",
+        "reference": null
+      },
+      "handyBenchmark": {
+        "errors": {
+          "de": 8.06,
+          "en": 4.46,
+          "es": 6.53,
+          "fr": 8.82,
+          "pt": 10.61
+        },
+        "rtf": 4.645
+      },
+      "catalogRole": "asr",
+      "handyModelID": "granite-speech-4.1-2b-plus"
+    },
+    {
+      "id": "granite-speech-5.0-470m-turboctc-nc",
+      "name": "Granite Speech 5.0 470M TurboCTC (Non-Commercial)",
+      "version": "fb8091e2c1e50ef67d3e795ee9f84d703343d7c5",
+      "runtime": "transcribe.cpp-0.4.1",
+      "integration": "candidate",
+      "artifact": {
+        "fileName": "granite-speech-5.0-470m-turboctc-nc-Q8_0.gguf",
+        "downloadURL": "https://huggingface.co/handy-computer/granite-speech-5.0-470m-turboctc-nc-gguf/resolve/fb8091e2c1e50ef67d3e795ee9f84d703343d7c5/granite-speech-5.0-470m-turboctc-nc-Q8_0.gguf",
+        "sizeBytes": 505885856,
+        "sha256": "383ab69dc940f441fb7064e8aa41f71ac2d24d5bc4c64b6d17167a044c68c03d"
+      },
+      "license": {
+        "identifier": "cc-by-nc-sa-4.0",
+        "url": "https://huggingface.co/handy-computer/granite-speech-5.0-470m-turboctc-nc-gguf",
+        "distributionNotes": "Review the publisher model card and license before use or redistribution."
+      },
+      "languages": [
+        "en"
+      ],
+      "modes": [
+        "file"
+      ],
+      "offlineAfterInstall": null,
+      "timing": "App integration and timestamp behavior have not been verified.",
+      "hardware": {
+        "kind": "unknown",
+        "description": "Hardware requirements have not been verified in this app.",
+        "sourceURL": null,
+        "reference": null
+      },
+      "speed": {
+        "kind": "unknown",
+        "description": "Speed has not been measured in this app.",
+        "sourceURL": null,
+        "reference": null
+      },
+      "quality": {
+        "kind": "publisherEstimate",
+        "description": "See the publisher model card for intended use.",
+        "sourceURL": "https://github.com/cjpais/Handy/blob/bd4b02714ec243c5f92b98d8cdcad083a36e3dfe/src-tauri/src/catalog/catalog.json",
+        "reference": null
+      },
+      "handyBenchmark": {
+        "errors": {
+          "en": 4.3
+        },
+        "rtf": 22.825
+      },
+      "catalogRole": "asr",
+      "handyModelID": "granite-speech-5.0-470m-turboctc-nc"
+    },
+    {
+      "id": "lang-id-voxlingua107-ecapa",
+      "name": "VoxLingua107 Language ID",
+      "version": "41cf26039e317c6b8883bf0a61b0785dc663fc26",
+      "runtime": "transcribe.cpp-0.4.1",
+      "integration": "candidate",
+      "artifact": {
+        "fileName": "lang-id-voxlingua107-ecapa-F16.gguf",
+        "downloadURL": "https://huggingface.co/handy-computer/lang-id-voxlingua107-ecapa-gguf/resolve/41cf26039e317c6b8883bf0a61b0785dc663fc26/lang-id-voxlingua107-ecapa-F16.gguf",
+        "sizeBytes": 45299872,
+        "sha256": "1f4f1a8279a3bf6eef63ff1fe2b6e5328adb184d43cacab55557592b6197530e"
+      },
+      "license": {
+        "identifier": "apache-2.0",
+        "url": "https://huggingface.co/handy-computer/lang-id-voxlingua107-ecapa-gguf",
+        "distributionNotes": "Review the publisher model card and license before use or redistribution."
+      },
+      "languages": [
+        "ab",
+        "af",
+        "am",
+        "ar",
+        "as",
+        "az",
+        "ba",
+        "be",
+        "bg",
+        "bn",
+        "bo",
+        "br",
+        "bs",
+        "ca",
+        "ceb",
+        "cs",
+        "cy",
+        "da",
+        "de",
+        "el",
+        "en",
+        "eo",
+        "es",
+        "et",
+        "eu",
+        "fa",
+        "fi",
+        "fo",
+        "fr",
+        "gl",
+        "gn",
+        "gu",
+        "gv",
+        "ha",
+        "haw",
+        "hi",
+        "hr",
+        "ht",
+        "hu",
+        "hy",
+        "ia",
+        "id",
+        "is",
+        "it",
+        "iw",
+        "ja",
+        "jw",
+        "ka",
+        "kk",
+        "km",
+        "kn",
+        "ko",
+        "la",
+        "lb",
+        "ln",
+        "lo",
+        "lt",
+        "lv",
+        "mg",
+        "mi",
+        "mk",
+        "ml",
+        "mn",
+        "mr",
+        "ms",
+        "mt",
+        "my",
+        "ne",
+        "nl",
+        "nn",
+        "no",
+        "oc",
+        "pa",
+        "pl",
+        "ps",
+        "pt",
+        "ro",
+        "ru",
+        "sa",
+        "sco",
+        "sd",
+        "si",
+        "sk",
+        "sl",
+        "sn",
+        "so",
+        "sq",
+        "sr",
+        "su",
+        "sv",
+        "sw",
+        "ta",
+        "te",
+        "tg",
+        "th",
+        "tk",
+        "tl",
+        "tr",
+        "tt",
+        "uk",
+        "ur",
+        "uz",
+        "vi",
+        "war",
+        "yi",
+        "yo",
+        "zh"
+      ],
+      "modes": [
+        "file"
+      ],
+      "offlineAfterInstall": null,
+      "timing": "App integration and timestamp behavior have not been verified.",
+      "hardware": {
+        "kind": "unknown",
+        "description": "Hardware requirements have not been verified in this app.",
+        "sourceURL": null,
+        "reference": null
+      },
+      "speed": {
+        "kind": "unknown",
+        "description": "Speed has not been measured in this app.",
+        "sourceURL": null,
+        "reference": null
+      },
+      "quality": {
+        "kind": "publisherEstimate",
+        "description": "Shared spoken-language detector for multilingual transcription models",
+        "sourceURL": "https://github.com/cjpais/Handy/blob/bd4b02714ec243c5f92b98d8cdcad083a36e3dfe/src-tauri/src/catalog/catalog.json",
+        "reference": null
+      },
+      "catalogRole": "langid",
+      "handyModelID": "lang-id-voxlingua107-ecapa"
+    },
+    {
+      "id": "moonshine-base",
+      "name": "Moonshine Base",
+      "version": "3ef112378a8cf46ac8b278d9bfa2d15c846704b8",
+      "runtime": "transcribe.cpp-0.4.1",
+      "integration": "candidate",
+      "artifact": {
+        "fileName": "moonshine-base-Q8_0.gguf",
+        "downloadURL": "https://huggingface.co/handy-computer/moonshine-base-gguf/resolve/3ef112378a8cf46ac8b278d9bfa2d15c846704b8/moonshine-base-Q8_0.gguf",
+        "sizeBytes": 77476480,
+        "sha256": "7f0027dfd857d310b63a85ef57cadf183da712cc374f85a648f8bc18aaa2efc8"
+      },
+      "license": {
+        "identifier": "mit",
+        "url": "https://huggingface.co/handy-computer/moonshine-base-gguf",
+        "distributionNotes": "Review the publisher model card and license before use or redistribution."
+      },
+      "languages": [
+        "en"
+      ],
+      "modes": [
+        "file"
+      ],
+      "offlineAfterInstall": null,
+      "timing": "App integration and timestamp behavior have not been verified.",
+      "hardware": {
+        "kind": "unknown",
+        "description": "Hardware requirements have not been verified in this app.",
+        "sourceURL": null,
+        "reference": null
+      },
+      "speed": {
+        "kind": "unknown",
+        "description": "Speed has not been measured in this app.",
+        "sourceURL": null,
+        "reference": null
+      },
+      "quality": {
+        "kind": "publisherEstimate",
+        "description": "See the publisher model card for intended use.",
+        "sourceURL": "https://github.com/cjpais/Handy/blob/bd4b02714ec243c5f92b98d8cdcad083a36e3dfe/src-tauri/src/catalog/catalog.json",
+        "reference": null
+      },
+      "handyBenchmark": {
+        "errors": {
+          "en": 12.25
+        },
+        "rtf": 35.59
+      },
+      "catalogRole": "asr",
+      "handyModelID": "moonshine-base"
+    },
+    {
+      "id": "moonshine-base-ar",
+      "name": "Moonshine Base Arabic",
+      "version": "1ae85af52b16eac8bcebda0287e6195ed1956e86",
+      "runtime": "transcribe.cpp-0.4.1",
+      "integration": "candidate",
+      "artifact": {
+        "fileName": "moonshine-base-ar-Q8_0.gguf",
+        "downloadURL": "https://huggingface.co/handy-computer/moonshine-base-ar-gguf/resolve/1ae85af52b16eac8bcebda0287e6195ed1956e86/moonshine-base-ar-Q8_0.gguf",
+        "sizeBytes": 77476480,
+        "sha256": "1a5b34653dfff0917d5bc7de1aeafca674162a5efa674472358d1b7f1644cf73"
+      },
+      "license": {
+        "identifier": "mit",
+        "url": "https://huggingface.co/handy-computer/moonshine-base-ar-gguf",
+        "distributionNotes": "Review the publisher model card and license before use or redistribution."
+      },
+      "languages": [
+        "ar"
+      ],
+      "modes": [
+        "file"
+      ],
+      "offlineAfterInstall": null,
+      "timing": "App integration and timestamp behavior have not been verified.",
+      "hardware": {
+        "kind": "unknown",
+        "description": "Hardware requirements have not been verified in this app.",
+        "sourceURL": null,
+        "reference": null
+      },
+      "speed": {
+        "kind": "unknown",
+        "description": "Speed has not been measured in this app.",
+        "sourceURL": null,
+        "reference": null
+      },
+      "quality": {
+        "kind": "publisherEstimate",
+        "description": "See the publisher model card for intended use.",
+        "sourceURL": "https://github.com/cjpais/Handy/blob/bd4b02714ec243c5f92b98d8cdcad083a36e3dfe/src-tauri/src/catalog/catalog.json",
+        "reference": null
+      },
+      "handyBenchmark": {
+        "errors": {
+          "ar": 24.62
+        },
+        "rtf": 17.94
+      },
+      "catalogRole": "asr",
+      "handyModelID": "moonshine-base-ar"
+    },
+    {
+      "id": "moonshine-base-ja",
+      "name": "Moonshine Base Japanese",
+      "version": "aac5cfff17ae28b6f17ae790a3e309ae0ca5911c",
+      "runtime": "transcribe.cpp-0.4.1",
+      "integration": "candidate",
+      "artifact": {
+        "fileName": "moonshine-base-ja-Q8_0.gguf",
+        "downloadURL": "https://huggingface.co/handy-computer/moonshine-base-ja-gguf/resolve/aac5cfff17ae28b6f17ae790a3e309ae0ca5911c/moonshine-base-ja-Q8_0.gguf",
+        "sizeBytes": 77476480,
+        "sha256": "8ee6e9d7c9df69a3ea654af77659f1c0c08bf90998c2e2a269826096ffafc4f0"
+      },
+      "license": {
+        "identifier": "mit",
+        "url": "https://huggingface.co/handy-computer/moonshine-base-ja-gguf",
+        "distributionNotes": "Review the publisher model card and license before use or redistribution."
+      },
+      "languages": [
+        "ja"
+      ],
+      "modes": [
+        "file"
+      ],
+      "offlineAfterInstall": null,
+      "timing": "App integration and timestamp behavior have not been verified.",
+      "hardware": {
+        "kind": "unknown",
+        "description": "Hardware requirements have not been verified in this app.",
+        "sourceURL": null,
+        "reference": null
+      },
+      "speed": {
+        "kind": "unknown",
+        "description": "Speed has not been measured in this app.",
+        "sourceURL": null,
+        "reference": null
+      },
+      "quality": {
+        "kind": "publisherEstimate",
+        "description": "See the publisher model card for intended use.",
+        "sourceURL": "https://github.com/cjpais/Handy/blob/bd4b02714ec243c5f92b98d8cdcad083a36e3dfe/src-tauri/src/catalog/catalog.json",
+        "reference": null
+      },
+      "handyBenchmark": {
+        "errors": {
+          "ja": 11.11
+        },
+        "rtf": 23.41
+      },
+      "catalogRole": "asr",
+      "handyModelID": "moonshine-base-ja"
+    },
+    {
+      "id": "moonshine-base-ko",
+      "name": "Moonshine Base Korean",
+      "version": "03813c71abe85b40cd0671d3cfa420e831d7e333",
+      "runtime": "transcribe.cpp-0.4.1",
+      "integration": "candidate",
+      "artifact": {
+        "fileName": "moonshine-base-ko-Q8_0.gguf",
+        "downloadURL": "https://huggingface.co/handy-computer/moonshine-base-ko-gguf/resolve/03813c71abe85b40cd0671d3cfa420e831d7e333/moonshine-base-ko-Q8_0.gguf",
+        "sizeBytes": 77476480,
+        "sha256": "b430672cfdde98b894bd98adf1a8b3470308fea39ad1e6bb0f54d8fc9e114471"
+      },
+      "license": {
+        "identifier": "mit",
+        "url": "https://huggingface.co/handy-computer/moonshine-base-ko-gguf",
+        "distributionNotes": "Review the publisher model card and license before use or redistribution."
+      },
+      "languages": [
+        "ko"
+      ],
+      "modes": [
+        "file"
+      ],
+      "offlineAfterInstall": null,
+      "timing": "App integration and timestamp behavior have not been verified.",
+      "hardware": {
+        "kind": "unknown",
+        "description": "Hardware requirements have not been verified in this app.",
+        "sourceURL": null,
+        "reference": null
+      },
+      "speed": {
+        "kind": "unknown",
+        "description": "Speed has not been measured in this app.",
+        "sourceURL": null,
+        "reference": null
+      },
+      "quality": {
+        "kind": "publisherEstimate",
+        "description": "See the publisher model card for intended use.",
+        "sourceURL": "https://github.com/cjpais/Handy/blob/bd4b02714ec243c5f92b98d8cdcad083a36e3dfe/src-tauri/src/catalog/catalog.json",
+        "reference": null
+      },
+      "handyBenchmark": {
+        "errors": {
+          "ko": 8.12
+        },
+        "rtf": 17.47
+      },
+      "catalogRole": "asr",
+      "handyModelID": "moonshine-base-ko"
+    },
+    {
+      "id": "moonshine-base-uk",
+      "name": "Moonshine Base Ukrainian",
+      "version": "d6ec586909c5209c0c17243dc4f5e55164f85dfb",
+      "runtime": "transcribe.cpp-0.4.1",
+      "integration": "candidate",
+      "artifact": {
+        "fileName": "moonshine-base-uk-Q8_0.gguf",
+        "downloadURL": "https://huggingface.co/handy-computer/moonshine-base-uk-gguf/resolve/d6ec586909c5209c0c17243dc4f5e55164f85dfb/moonshine-base-uk-Q8_0.gguf",
+        "sizeBytes": 77476512,
+        "sha256": "6dcac8c3905706e8c8416f531a479eccaa38cdaf1eae439f776fda4d4faa88d3"
+      },
+      "license": {
+        "identifier": "mit",
+        "url": "https://huggingface.co/handy-computer/moonshine-base-uk-gguf",
+        "distributionNotes": "Review the publisher model card and license before use or redistribution."
+      },
+      "languages": [
+        "uk"
+      ],
+      "modes": [
+        "file"
+      ],
+      "offlineAfterInstall": null,
+      "timing": "App integration and timestamp behavior have not been verified.",
+      "hardware": {
+        "kind": "unknown",
+        "description": "Hardware requirements have not been verified in this app.",
+        "sourceURL": null,
+        "reference": null
+      },
+      "speed": {
+        "kind": "unknown",
+        "description": "Speed has not been measured in this app.",
+        "sourceURL": null,
+        "reference": null
+      },
+      "quality": {
+        "kind": "publisherEstimate",
+        "description": "See the publisher model card for intended use.",
+        "sourceURL": "https://github.com/cjpais/Handy/blob/bd4b02714ec243c5f92b98d8cdcad083a36e3dfe/src-tauri/src/catalog/catalog.json",
+        "reference": null
+      },
+      "handyBenchmark": {
+        "errors": {
+          "uk": 14.38
+        },
+        "rtf": 26.79
+      },
+      "catalogRole": "asr",
+      "handyModelID": "moonshine-base-uk"
+    },
+    {
+      "id": "moonshine-base-vi",
+      "name": "Moonshine Base Vietnamese",
+      "version": "76ccec93f5854ae16d2dab72d5b762fe10c0df81",
+      "runtime": "transcribe.cpp-0.4.1",
+      "integration": "candidate",
+      "artifact": {
+        "fileName": "moonshine-base-vi-Q8_0.gguf",
+        "downloadURL": "https://huggingface.co/handy-computer/moonshine-base-vi-gguf/resolve/76ccec93f5854ae16d2dab72d5b762fe10c0df81/moonshine-base-vi-Q8_0.gguf",
+        "sizeBytes": 77476512,
+        "sha256": "d382ec7ac6aa821d25b921ab982bf1bf29da591cad73372b65209c6a74decb36"
+      },
+      "license": {
+        "identifier": "mit",
+        "url": "https://huggingface.co/handy-computer/moonshine-base-vi-gguf",
+        "distributionNotes": "Review the publisher model card and license before use or redistribution."
+      },
+      "languages": [
+        "vi"
+      ],
+      "modes": [
+        "file"
+      ],
+      "offlineAfterInstall": null,
+      "timing": "App integration and timestamp behavior have not been verified.",
+      "hardware": {
+        "kind": "unknown",
+        "description": "Hardware requirements have not been verified in this app.",
+        "sourceURL": null,
+        "reference": null
+      },
+      "speed": {
+        "kind": "unknown",
+        "description": "Speed has not been measured in this app.",
+        "sourceURL": null,
+        "reference": null
+      },
+      "quality": {
+        "kind": "publisherEstimate",
+        "description": "See the publisher model card for intended use.",
+        "sourceURL": "https://github.com/cjpais/Handy/blob/bd4b02714ec243c5f92b98d8cdcad083a36e3dfe/src-tauri/src/catalog/catalog.json",
+        "reference": null
+      },
+      "handyBenchmark": {
+        "errors": {
+          "vi": 9.96
+        },
+        "rtf": 23.93
+      },
+      "catalogRole": "asr",
+      "handyModelID": "moonshine-base-vi"
+    },
+    {
+      "id": "moonshine-base-zh",
+      "name": "Moonshine Base Chinese",
+      "version": "64385c681d79767be73ce8591b4609854ac750c9",
+      "runtime": "transcribe.cpp-0.4.1",
+      "integration": "candidate",
+      "artifact": {
+        "fileName": "moonshine-base-zh-Q8_0.gguf",
+        "downloadURL": "https://huggingface.co/handy-computer/moonshine-base-zh-gguf/resolve/64385c681d79767be73ce8591b4609854ac750c9/moonshine-base-zh-Q8_0.gguf",
+        "sizeBytes": 77476480,
+        "sha256": "1bae1d753b29b0c34038585b576d28e4f262ed10c6c7217e023fa5d624dc15ad"
+      },
+      "license": {
+        "identifier": "mit",
+        "url": "https://huggingface.co/handy-computer/moonshine-base-zh-gguf",
+        "distributionNotes": "Review the publisher model card and license before use or redistribution."
+      },
+      "languages": [
+        "zh"
+      ],
+      "modes": [
+        "file"
+      ],
+      "offlineAfterInstall": null,
+      "timing": "App integration and timestamp behavior have not been verified.",
+      "hardware": {
+        "kind": "unknown",
+        "description": "Hardware requirements have not been verified in this app.",
+        "sourceURL": null,
+        "reference": null
+      },
+      "speed": {
+        "kind": "unknown",
+        "description": "Speed has not been measured in this app.",
+        "sourceURL": null,
+        "reference": null
+      },
+      "quality": {
+        "kind": "publisherEstimate",
+        "description": "See the publisher model card for intended use.",
+        "sourceURL": "https://github.com/cjpais/Handy/blob/bd4b02714ec243c5f92b98d8cdcad083a36e3dfe/src-tauri/src/catalog/catalog.json",
+        "reference": null
+      },
+      "handyBenchmark": {
+        "errors": {
+          "zh": 17.79
+        },
+        "rtf": 28.02
+      },
+      "catalogRole": "asr",
+      "handyModelID": "moonshine-base-zh"
+    },
+    {
+      "id": "moonshine-streaming-medium",
+      "name": "Moonshine Streaming Medium",
+      "version": "c722a9455a40a1844c3d25267dc84eff61d8dd84",
+      "runtime": "transcribe.cpp-0.4.1",
+      "integration": "candidate",
+      "artifact": {
+        "fileName": "moonshine-streaming-medium-Q8_0.gguf",
+        "downloadURL": "https://huggingface.co/handy-computer/moonshine-streaming-medium-gguf/resolve/c722a9455a40a1844c3d25267dc84eff61d8dd84/moonshine-streaming-medium-Q8_0.gguf",
+        "sizeBytes": 295793568,
+        "sha256": "f7c9564249b508f6012927ec4f9e536087da53a7047f858ca9975bea5f75299e"
+      },
+      "license": {
+        "identifier": "mit",
+        "url": "https://huggingface.co/handy-computer/moonshine-streaming-medium-gguf",
+        "distributionNotes": "Review the publisher model card and license before use or redistribution."
+      },
+      "languages": [
+        "en"
+      ],
+      "modes": [
+        "file",
+        "live"
+      ],
+      "offlineAfterInstall": null,
+      "timing": "App integration and timestamp behavior have not been verified.",
+      "hardware": {
+        "kind": "unknown",
+        "description": "Hardware requirements have not been verified in this app.",
+        "sourceURL": null,
+        "reference": null
+      },
+      "speed": {
+        "kind": "unknown",
+        "description": "Speed has not been measured in this app.",
+        "sourceURL": null,
+        "reference": null
+      },
+      "quality": {
+        "kind": "publisherEstimate",
+        "description": "See the publisher model card for intended use.",
+        "sourceURL": "https://github.com/cjpais/Handy/blob/bd4b02714ec243c5f92b98d8cdcad083a36e3dfe/src-tauri/src/catalog/catalog.json",
+        "reference": null
+      },
+      "handyBenchmark": {
+        "errors": {
+          "en": 7.87
+        },
+        "rtf": 14.28
+      },
+      "catalogRole": "asr",
+      "handyModelID": "moonshine-streaming-medium"
+    },
+    {
+      "id": "moonshine-streaming-small",
+      "name": "Moonshine Streaming Small",
+      "version": "41444173ed8210852a883e046fadcfba3e7bfbae",
+      "runtime": "transcribe.cpp-0.4.1",
+      "integration": "candidate",
+      "artifact": {
+        "fileName": "moonshine-streaming-small-Q8_0.gguf",
+        "downloadURL": "https://huggingface.co/handy-computer/moonshine-streaming-small-gguf/resolve/41444173ed8210852a883e046fadcfba3e7bfbae/moonshine-streaming-small-Q8_0.gguf",
+        "sizeBytes": 198506848,
+        "sha256": "d03670f69629b649085d0f44a63d97668b4119117cc9611a4e4ad94341713dfc"
+      },
+      "license": {
+        "identifier": "mit",
+        "url": "https://huggingface.co/handy-computer/moonshine-streaming-small-gguf",
+        "distributionNotes": "Review the publisher model card and license before use or redistribution."
+      },
+      "languages": [
+        "en"
+      ],
+      "modes": [
+        "file",
+        "live"
+      ],
+      "offlineAfterInstall": null,
+      "timing": "App integration and timestamp behavior have not been verified.",
+      "hardware": {
+        "kind": "unknown",
+        "description": "Hardware requirements have not been verified in this app.",
+        "sourceURL": null,
+        "reference": null
+      },
+      "speed": {
+        "kind": "unknown",
+        "description": "Speed has not been measured in this app.",
+        "sourceURL": null,
+        "reference": null
+      },
+      "quality": {
+        "kind": "publisherEstimate",
+        "description": "See the publisher model card for intended use.",
+        "sourceURL": "https://github.com/cjpais/Handy/blob/bd4b02714ec243c5f92b98d8cdcad083a36e3dfe/src-tauri/src/catalog/catalog.json",
+        "reference": null
+      },
+      "handyBenchmark": {
+        "errors": {
+          "en": 8.55
+        },
+        "rtf": 21.77
+      },
+      "catalogRole": "asr",
+      "handyModelID": "moonshine-streaming-small"
+    },
+    {
+      "id": "moonshine-streaming-tiny",
+      "name": "Moonshine Streaming Tiny",
+      "version": "85ddff612fa3a2cf40b2f745abcfa90ef82f293b",
+      "runtime": "transcribe.cpp-0.4.1",
+      "integration": "candidate",
+      "artifact": {
+        "fileName": "moonshine-streaming-tiny-Q8_0.gguf",
+        "downloadURL": "https://huggingface.co/handy-computer/moonshine-streaming-tiny-gguf/resolve/85ddff612fa3a2cf40b2f745abcfa90ef82f293b/moonshine-streaming-tiny-Q8_0.gguf",
+        "sizeBytes": 50462816,
+        "sha256": "930e4622ad3a24158b91406c30c977fa6a26b34cb32d6ac3e57cfb23383a869e"
+      },
+      "license": {
+        "identifier": "mit",
+        "url": "https://huggingface.co/handy-computer/moonshine-streaming-tiny-gguf",
+        "distributionNotes": "Review the publisher model card and license before use or redistribution."
+      },
+      "languages": [
+        "en"
+      ],
+      "modes": [
+        "file",
+        "live"
+      ],
+      "offlineAfterInstall": null,
+      "timing": "App integration and timestamp behavior have not been verified.",
+      "hardware": {
+        "kind": "unknown",
+        "description": "Hardware requirements have not been verified in this app.",
+        "sourceURL": null,
+        "reference": null
+      },
+      "speed": {
+        "kind": "unknown",
+        "description": "Speed has not been measured in this app.",
+        "sourceURL": null,
+        "reference": null
+      },
+      "quality": {
+        "kind": "publisherEstimate",
+        "description": "See the publisher model card for intended use.",
+        "sourceURL": "https://github.com/cjpais/Handy/blob/bd4b02714ec243c5f92b98d8cdcad083a36e3dfe/src-tauri/src/catalog/catalog.json",
+        "reference": null
+      },
+      "handyBenchmark": {
+        "errors": {
+          "en": 18.18
+        },
+        "rtf": 59.15
+      },
+      "catalogRole": "asr",
+      "handyModelID": "moonshine-streaming-tiny"
+    },
+    {
+      "id": "moonshine-tiny",
+      "name": "Moonshine Tiny",
+      "version": "f5c11906eba3f44cf305eed30feb9cbfb0b4b9d0",
+      "runtime": "transcribe.cpp-0.4.1",
+      "integration": "candidate",
+      "artifact": {
+        "fileName": "moonshine-tiny-Q8_0.gguf",
+        "downloadURL": "https://huggingface.co/handy-computer/moonshine-tiny-gguf/resolve/f5c11906eba3f44cf305eed30feb9cbfb0b4b9d0/moonshine-tiny-Q8_0.gguf",
+        "sizeBytes": 35466912,
+        "sha256": "2fd348d7b38f97d309cc3ec6848f3f57f537b80244950f07d2637e463f95a3a1"
+      },
+      "license": {
+        "identifier": "mit",
+        "url": "https://huggingface.co/handy-computer/moonshine-tiny-gguf",
+        "distributionNotes": "Review the publisher model card and license before use or redistribution."
+      },
+      "languages": [
+        "en"
+      ],
+      "modes": [
+        "file"
+      ],
+      "offlineAfterInstall": null,
+      "timing": "App integration and timestamp behavior have not been verified.",
+      "hardware": {
+        "kind": "unknown",
+        "description": "Hardware requirements have not been verified in this app.",
+        "sourceURL": null,
+        "reference": null
+      },
+      "speed": {
+        "kind": "unknown",
+        "description": "Speed has not been measured in this app.",
+        "sourceURL": null,
+        "reference": null
+      },
+      "quality": {
+        "kind": "publisherEstimate",
+        "description": "See the publisher model card for intended use.",
+        "sourceURL": "https://github.com/cjpais/Handy/blob/bd4b02714ec243c5f92b98d8cdcad083a36e3dfe/src-tauri/src/catalog/catalog.json",
+        "reference": null
+      },
+      "handyBenchmark": {
+        "errors": {
+          "en": 14.13
+        },
+        "rtf": 60.43
+      },
+      "catalogRole": "asr",
+      "handyModelID": "moonshine-tiny"
+    },
+    {
+      "id": "moonshine-tiny-ar",
+      "name": "Moonshine Tiny Arabic",
+      "version": "2360cb6893cb523da51875eaffc8050d2ca7b56d",
+      "runtime": "transcribe.cpp-0.4.1",
+      "integration": "candidate",
+      "artifact": {
+        "fileName": "moonshine-tiny-ar-Q8_0.gguf",
+        "downloadURL": "https://huggingface.co/handy-computer/moonshine-tiny-ar-gguf/resolve/2360cb6893cb523da51875eaffc8050d2ca7b56d/moonshine-tiny-ar-Q8_0.gguf",
+        "sizeBytes": 35466944,
+        "sha256": "e0bfa7c3aad2fe7acce022566daa1bb6140b6b263ba79655241acec7f7e0000b"
+      },
+      "license": {
+        "identifier": "mit",
+        "url": "https://huggingface.co/handy-computer/moonshine-tiny-ar-gguf",
+        "distributionNotes": "Review the publisher model card and license before use or redistribution."
+      },
+      "languages": [
+        "ar"
+      ],
+      "modes": [
+        "file"
+      ],
+      "offlineAfterInstall": null,
+      "timing": "App integration and timestamp behavior have not been verified.",
+      "hardware": {
+        "kind": "unknown",
+        "description": "Hardware requirements have not been verified in this app.",
+        "sourceURL": null,
+        "reference": null
+      },
+      "speed": {
+        "kind": "unknown",
+        "description": "Speed has not been measured in this app.",
+        "sourceURL": null,
+        "reference": null
+      },
+      "quality": {
+        "kind": "publisherEstimate",
+        "description": "See the publisher model card for intended use.",
+        "sourceURL": "https://github.com/cjpais/Handy/blob/bd4b02714ec243c5f92b98d8cdcad083a36e3dfe/src-tauri/src/catalog/catalog.json",
+        "reference": null
+      },
+      "handyBenchmark": {
+        "errors": {
+          "ar": 26.7
+        },
+        "rtf": 29.575
+      },
+      "catalogRole": "asr",
+      "handyModelID": "moonshine-tiny-ar"
+    },
+    {
+      "id": "moonshine-tiny-ja",
+      "name": "Moonshine Tiny Japanese",
+      "version": "627aae63193d6c47cbdf316346119dcdc65d9b0d",
+      "runtime": "transcribe.cpp-0.4.1",
+      "integration": "candidate",
+      "artifact": {
+        "fileName": "moonshine-tiny-ja-Q8_0.gguf",
+        "downloadURL": "https://huggingface.co/handy-computer/moonshine-tiny-ja-gguf/resolve/627aae63193d6c47cbdf316346119dcdc65d9b0d/moonshine-tiny-ja-Q8_0.gguf",
+        "sizeBytes": 35466944,
+        "sha256": "b47da12b2238cd176d9deebf31d49803c9eb4e99de5fd3abf672b4c0e2773c26"
+      },
+      "license": {
+        "identifier": "mit",
+        "url": "https://huggingface.co/handy-computer/moonshine-tiny-ja-gguf",
+        "distributionNotes": "Review the publisher model card and license before use or redistribution."
+      },
+      "languages": [
+        "ja"
+      ],
+      "modes": [
+        "file"
+      ],
+      "offlineAfterInstall": null,
+      "timing": "App integration and timestamp behavior have not been verified.",
+      "hardware": {
+        "kind": "unknown",
+        "description": "Hardware requirements have not been verified in this app.",
+        "sourceURL": null,
+        "reference": null
+      },
+      "speed": {
+        "kind": "unknown",
+        "description": "Speed has not been measured in this app.",
+        "sourceURL": null,
+        "reference": null
+      },
+      "quality": {
+        "kind": "publisherEstimate",
+        "description": "See the publisher model card for intended use.",
+        "sourceURL": "https://github.com/cjpais/Handy/blob/bd4b02714ec243c5f92b98d8cdcad083a36e3dfe/src-tauri/src/catalog/catalog.json",
+        "reference": null
+      },
+      "handyBenchmark": {
+        "errors": {
+          "ja": 13.44
+        },
+        "rtf": 41.175
+      },
+      "catalogRole": "asr",
+      "handyModelID": "moonshine-tiny-ja"
+    },
+    {
+      "id": "moonshine-tiny-ko",
+      "name": "Moonshine Tiny Korean",
+      "version": "b858a303948b69c8b2442f700e936a07ba5f64da",
+      "runtime": "transcribe.cpp-0.4.1",
+      "integration": "candidate",
+      "artifact": {
+        "fileName": "moonshine-tiny-ko-Q8_0.gguf",
+        "downloadURL": "https://huggingface.co/handy-computer/moonshine-tiny-ko-gguf/resolve/b858a303948b69c8b2442f700e936a07ba5f64da/moonshine-tiny-ko-Q8_0.gguf",
+        "sizeBytes": 35466944,
+        "sha256": "3ffe3340ceed10843789e2f7bf580097213c97a3537cae7031dbfe2a409b36b7"
+      },
+      "license": {
+        "identifier": "mit",
+        "url": "https://huggingface.co/handy-computer/moonshine-tiny-ko-gguf",
+        "distributionNotes": "Review the publisher model card and license before use or redistribution."
+      },
+      "languages": [
+        "ko"
+      ],
+      "modes": [
+        "file"
+      ],
+      "offlineAfterInstall": null,
+      "timing": "App integration and timestamp behavior have not been verified.",
+      "hardware": {
+        "kind": "unknown",
+        "description": "Hardware requirements have not been verified in this app.",
+        "sourceURL": null,
+        "reference": null
+      },
+      "speed": {
+        "kind": "unknown",
+        "description": "Speed has not been measured in this app.",
+        "sourceURL": null,
+        "reference": null
+      },
+      "quality": {
+        "kind": "publisherEstimate",
+        "description": "See the publisher model card for intended use.",
+        "sourceURL": "https://github.com/cjpais/Handy/blob/bd4b02714ec243c5f92b98d8cdcad083a36e3dfe/src-tauri/src/catalog/catalog.json",
+        "reference": null
+      },
+      "handyBenchmark": {
+        "errors": {
+          "ko": 9
+        },
+        "rtf": 30.35
+      },
+      "catalogRole": "asr",
+      "handyModelID": "moonshine-tiny-ko"
+    },
+    {
+      "id": "moonshine-tiny-uk",
+      "name": "Moonshine Tiny Ukrainian",
+      "version": "b4c991eb4223caa4de770843185476b0c86056b4",
+      "runtime": "transcribe.cpp-0.4.1",
+      "integration": "candidate",
+      "artifact": {
+        "fileName": "moonshine-tiny-uk-Q8_0.gguf",
+        "downloadURL": "https://huggingface.co/handy-computer/moonshine-tiny-uk-gguf/resolve/b4c991eb4223caa4de770843185476b0c86056b4/moonshine-tiny-uk-Q8_0.gguf",
+        "sizeBytes": 35466944,
+        "sha256": "61c372f6d99cce6c7b7c45626a51a6c935217368e715d9c4e036ce85f4496338"
+      },
+      "license": {
+        "identifier": "mit",
+        "url": "https://huggingface.co/handy-computer/moonshine-tiny-uk-gguf",
+        "distributionNotes": "Review the publisher model card and license before use or redistribution."
+      },
+      "languages": [
+        "uk"
+      ],
+      "modes": [
+        "file"
+      ],
+      "offlineAfterInstall": null,
+      "timing": "App integration and timestamp behavior have not been verified.",
+      "hardware": {
+        "kind": "unknown",
+        "description": "Hardware requirements have not been verified in this app.",
+        "sourceURL": null,
+        "reference": null
+      },
+      "speed": {
+        "kind": "unknown",
+        "description": "Speed has not been measured in this app.",
+        "sourceURL": null,
+        "reference": null
+      },
+      "quality": {
+        "kind": "publisherEstimate",
+        "description": "See the publisher model card for intended use.",
+        "sourceURL": "https://github.com/cjpais/Handy/blob/bd4b02714ec243c5f92b98d8cdcad083a36e3dfe/src-tauri/src/catalog/catalog.json",
+        "reference": null
+      },
+      "handyBenchmark": {
+        "errors": {
+          "uk": 18.76
+        },
+        "rtf": 44.96
+      },
+      "catalogRole": "asr",
+      "handyModelID": "moonshine-tiny-uk"
+    },
+    {
+      "id": "moonshine-tiny-vi",
+      "name": "Moonshine Tiny Vietnamese",
+      "version": "d97be0111a74a9058689beacc05b38969d2b68aa",
+      "runtime": "transcribe.cpp-0.4.1",
+      "integration": "candidate",
+      "artifact": {
+        "fileName": "moonshine-tiny-vi-Q8_0.gguf",
+        "downloadURL": "https://huggingface.co/handy-computer/moonshine-tiny-vi-gguf/resolve/d97be0111a74a9058689beacc05b38969d2b68aa/moonshine-tiny-vi-Q8_0.gguf",
+        "sizeBytes": 35466944,
+        "sha256": "a42a80ef2e3636104aa2aff87cdde3e251e319e7d0d1acb3fb594cc601d8b95f"
+      },
+      "license": {
+        "identifier": "mit",
+        "url": "https://huggingface.co/handy-computer/moonshine-tiny-vi-gguf",
+        "distributionNotes": "Review the publisher model card and license before use or redistribution."
+      },
+      "languages": [
+        "vi"
+      ],
+      "modes": [
+        "file"
+      ],
+      "offlineAfterInstall": null,
+      "timing": "App integration and timestamp behavior have not been verified.",
+      "hardware": {
+        "kind": "unknown",
+        "description": "Hardware requirements have not been verified in this app.",
+        "sourceURL": null,
+        "reference": null
+      },
+      "speed": {
+        "kind": "unknown",
+        "description": "Speed has not been measured in this app.",
+        "sourceURL": null,
+        "reference": null
+      },
+      "quality": {
+        "kind": "publisherEstimate",
+        "description": "See the publisher model card for intended use.",
+        "sourceURL": "https://github.com/cjpais/Handy/blob/bd4b02714ec243c5f92b98d8cdcad083a36e3dfe/src-tauri/src/catalog/catalog.json",
+        "reference": null
+      },
+      "handyBenchmark": {
+        "errors": {
+          "vi": 13.37
+        },
+        "rtf": 39.54
+      },
+      "catalogRole": "asr",
+      "handyModelID": "moonshine-tiny-vi"
+    },
+    {
+      "id": "moonshine-tiny-zh",
+      "name": "Moonshine Tiny Chinese",
+      "version": "2aca379ba0dc978d878b84b76231d5ba5550e738",
+      "runtime": "transcribe.cpp-0.4.1",
+      "integration": "candidate",
+      "artifact": {
+        "fileName": "moonshine-tiny-zh-Q8_0.gguf",
+        "downloadURL": "https://huggingface.co/handy-computer/moonshine-tiny-zh-gguf/resolve/2aca379ba0dc978d878b84b76231d5ba5550e738/moonshine-tiny-zh-Q8_0.gguf",
+        "sizeBytes": 35466944,
+        "sha256": "95387abe90625410f8e2bcec43faaaadc0d92ef1e721117eb8a69cd31a7ef692"
+      },
+      "license": {
+        "identifier": "mit",
+        "url": "https://huggingface.co/handy-computer/moonshine-tiny-zh-gguf",
+        "distributionNotes": "Review the publisher model card and license before use or redistribution."
+      },
+      "languages": [
+        "zh"
+      ],
+      "modes": [
+        "file"
+      ],
+      "offlineAfterInstall": null,
+      "timing": "App integration and timestamp behavior have not been verified.",
+      "hardware": {
+        "kind": "unknown",
+        "description": "Hardware requirements have not been verified in this app.",
+        "sourceURL": null,
+        "reference": null
+      },
+      "speed": {
+        "kind": "unknown",
+        "description": "Speed has not been measured in this app.",
+        "sourceURL": null,
+        "reference": null
+      },
+      "quality": {
+        "kind": "publisherEstimate",
+        "description": "See the publisher model card for intended use.",
+        "sourceURL": "https://github.com/cjpais/Handy/blob/bd4b02714ec243c5f92b98d8cdcad083a36e3dfe/src-tauri/src/catalog/catalog.json",
+        "reference": null
+      },
+      "handyBenchmark": {
+        "errors": {
+          "zh": 13.88
+        },
+        "rtf": 42.93
+      },
+      "catalogRole": "asr",
+      "handyModelID": "moonshine-tiny-zh"
+    },
+    {
+      "id": "MOSS-Transcribe-Diarize",
+      "name": "MOSS Transcribe Diarize",
+      "version": "6fdfa33aed776bbb0ac11a1a9835634fe6d75dd7",
+      "runtime": "transcribe.cpp-0.4.1",
+      "integration": "candidate",
+      "artifact": {
+        "fileName": "MOSS-Transcribe-Diarize-Q8_0.gguf",
+        "downloadURL": "https://huggingface.co/handy-computer/moss-transcribe-diarize-gguf/resolve/6fdfa33aed776bbb0ac11a1a9835634fe6d75dd7/MOSS-Transcribe-Diarize-Q8_0.gguf",
+        "sizeBytes": 986899616,
+        "sha256": "64ec654dc6ffcfdfe180422dffce1d33422b0c30959b7edfd131bad77ee35039"
+      },
+      "license": {
+        "identifier": "apache-2.0",
+        "url": "https://huggingface.co/handy-computer/moss-transcribe-diarize-gguf",
+        "distributionNotes": "Review the publisher model card and license before use or redistribution."
+      },
+      "languages": [
+        "en",
+        "zh"
+      ],
+      "modes": [
+        "file"
+      ],
+      "offlineAfterInstall": null,
+      "timing": "App integration and timestamp behavior have not been verified.",
+      "hardware": {
+        "kind": "unknown",
+        "description": "Hardware requirements have not been verified in this app.",
+        "sourceURL": null,
+        "reference": null
+      },
+      "speed": {
+        "kind": "unknown",
+        "description": "Speed has not been measured in this app.",
+        "sourceURL": null,
+        "reference": null
+      },
+      "quality": {
+        "kind": "publisherEstimate",
+        "description": "See the publisher model card for intended use.",
+        "sourceURL": "https://github.com/cjpais/Handy/blob/bd4b02714ec243c5f92b98d8cdcad083a36e3dfe/src-tauri/src/catalog/catalog.json",
+        "reference": null
+      },
+      "handyBenchmark": {
+        "errors": {
+          "en": 5.13,
+          "zh": 9.23
+        },
+        "rtf": 3.065
+      },
+      "catalogRole": "asr",
+      "handyModelID": "MOSS-Transcribe-Diarize"
+    },
+    {
+      "id": "nemotron-speech-streaming-en-0.6b",
+      "name": "Nemotron Speech Streaming English 0.6B",
+      "version": "7d9b719206789e4068d87c6398262ab4dfd4e45d",
+      "runtime": "transcribe.cpp-0.4.1",
+      "integration": "candidate",
+      "artifact": {
+        "fileName": "nemotron-speech-streaming-en-0.6b-Q8_0.gguf",
+        "downloadURL": "https://huggingface.co/handy-computer/nemotron-speech-streaming-en-0.6b-gguf/resolve/7d9b719206789e4068d87c6398262ab4dfd4e45d/nemotron-speech-streaming-en-0.6b-Q8_0.gguf",
+        "sizeBytes": 729650176,
+        "sha256": "90d8c89714cd31efc88be62a40c6b2bea57e0cc2063af1ffe2c28f1a228ca110"
+      },
+      "license": {
+        "identifier": "other",
+        "url": "https://huggingface.co/handy-computer/nemotron-speech-streaming-en-0.6b-gguf",
+        "distributionNotes": "Review the publisher model card and license before use or redistribution."
+      },
+      "languages": [
+        "en"
+      ],
+      "modes": [
+        "file",
+        "live"
+      ],
+      "offlineAfterInstall": null,
+      "timing": "App integration and timestamp behavior have not been verified.",
+      "hardware": {
+        "kind": "unknown",
+        "description": "Hardware requirements have not been verified in this app.",
+        "sourceURL": null,
+        "reference": null
+      },
+      "speed": {
+        "kind": "unknown",
+        "description": "Speed has not been measured in this app.",
+        "sourceURL": null,
+        "reference": null
+      },
+      "quality": {
+        "kind": "publisherEstimate",
+        "description": "See the publisher model card for intended use.",
+        "sourceURL": "https://github.com/cjpais/Handy/blob/bd4b02714ec243c5f92b98d8cdcad083a36e3dfe/src-tauri/src/catalog/catalog.json",
+        "reference": null
+      },
+      "handyBenchmark": {
+        "errors": {
+          "en": 6.43
+        },
+        "rtf": 27.145
+      },
+      "catalogRole": "asr",
+      "handyModelID": "nemotron-speech-streaming-en-0.6b"
+    },
+    {
+      "id": "orukeet",
+      "name": "Orukeet",
+      "version": "ab8536716c3aa03d49c4c36c0dae6a3da71210b8",
+      "runtime": "transcribe.cpp-0.4.1",
+      "integration": "candidate",
+      "artifact": {
+        "fileName": "orukeet-Q8_0.gguf",
+        "downloadURL": "https://huggingface.co/handy-computer/orukeet-gguf/resolve/ab8536716c3aa03d49c4c36c0dae6a3da71210b8/orukeet-Q8_0.gguf",
+        "sizeBytes": 739508704,
+        "sha256": "68cd64b2a6c3c747f0a9f109884ed75b277c266c0fb8e5888c5a9f4d824fb9f7"
+      },
+      "license": {
+        "identifier": "cc-by-sa-4.0",
+        "url": "https://huggingface.co/handy-computer/orukeet-gguf",
+        "distributionNotes": "Review the publisher model card and license before use or redistribution."
+      },
+      "languages": [
+        "bg",
+        "hr",
+        "cs",
+        "da",
+        "nl",
+        "en",
+        "et",
+        "fi",
+        "fr",
+        "de",
+        "el",
+        "hu",
+        "it",
+        "lv",
+        "lt",
+        "mt",
+        "pl",
+        "pt",
+        "ro",
+        "ru",
+        "sk",
+        "sl",
+        "es",
+        "sv",
+        "uk"
+      ],
+      "modes": [
+        "file"
+      ],
+      "offlineAfterInstall": null,
+      "timing": "App integration and timestamp behavior have not been verified.",
+      "hardware": {
+        "kind": "unknown",
+        "description": "Hardware requirements have not been verified in this app.",
+        "sourceURL": null,
+        "reference": null
+      },
+      "speed": {
+        "kind": "unknown",
+        "description": "Speed has not been measured in this app.",
+        "sourceURL": null,
+        "reference": null
+      },
+      "quality": {
+        "kind": "publisherEstimate",
+        "description": "See the publisher model card for intended use.",
+        "sourceURL": "https://github.com/cjpais/Handy/blob/bd4b02714ec243c5f92b98d8cdcad083a36e3dfe/src-tauri/src/catalog/catalog.json",
+        "reference": null
+      },
+      "handyBenchmark": {
+        "errors": {
+          "bg": 11.14,
+          "cs": 10.22,
+          "da": 16.58,
+          "de": 5.64,
+          "el": 33.12,
+          "en": 4.43,
+          "es": 3.75,
+          "et": 15.16,
+          "fi": 11.88,
+          "fr": 6.17,
+          "hr": 11.26,
+          "hu": 13.53,
+          "it": 3.11,
+          "lt": 17.72,
+          "lv": 19.53,
+          "mt": 17.18,
+          "nl": 6.93,
+          "pl": 7.35,
+          "pt": 4.56,
+          "ro": 10.86,
+          "ru": 6.7,
+          "sk": 8.99,
+          "sl": 24,
+          "sv": 13.26,
+          "uk": 6.53
+        },
+        "rtf": 25.095
+      },
+      "catalogRole": "asr",
+      "handyModelID": "orukeet"
+    },
+    {
+      "id": "parakeet-ctc-0.6b",
+      "name": "Parakeet CTC 0.6B",
+      "version": "cdc56f0467ec675a9509a46ef2e83f4c9e49af94",
+      "runtime": "transcribe.cpp-0.4.1",
+      "integration": "candidate",
+      "artifact": {
+        "fileName": "parakeet-ctc-0.6b-Q8_0.gguf",
+        "downloadURL": "https://huggingface.co/handy-computer/parakeet-ctc-0.6b-gguf/resolve/cdc56f0467ec675a9509a46ef2e83f4c9e49af94/parakeet-ctc-0.6b-Q8_0.gguf",
+        "sizeBytes": 722271424,
+        "sha256": "e47ae86c1b34dbaf054334592575c29aee7de3546e75d1f0ccee05904c5c49ae"
+      },
+      "license": {
+        "identifier": "cc-by-4.0",
+        "url": "https://huggingface.co/handy-computer/parakeet-ctc-0.6b-gguf",
+        "distributionNotes": "Review the publisher model card and license before use or redistribution."
+      },
+      "languages": [
+        "en"
+      ],
+      "modes": [
+        "file"
+      ],
+      "offlineAfterInstall": null,
+      "timing": "App integration and timestamp behavior have not been verified.",
+      "hardware": {
+        "kind": "unknown",
+        "description": "Hardware requirements have not been verified in this app.",
+        "sourceURL": null,
+        "reference": null
+      },
+      "speed": {
+        "kind": "unknown",
+        "description": "Speed has not been measured in this app.",
+        "sourceURL": null,
+        "reference": null
+      },
+      "quality": {
+        "kind": "publisherEstimate",
+        "description": "See the publisher model card for intended use.",
+        "sourceURL": "https://github.com/cjpais/Handy/blob/bd4b02714ec243c5f92b98d8cdcad083a36e3dfe/src-tauri/src/catalog/catalog.json",
+        "reference": null
+      },
+      "handyBenchmark": {
+        "errors": {
+          "en": 5.53
+        },
+        "rtf": 28.6
+      },
+      "catalogRole": "asr",
+      "handyModelID": "parakeet-ctc-0.6b"
+    },
+    {
+      "id": "parakeet-ctc-1.1b",
+      "name": "Parakeet CTC 1.1B",
+      "version": "a9607fbeb480b4a66a3e8bd77efc490e8410cdd4",
+      "runtime": "transcribe.cpp-0.4.1",
+      "integration": "candidate",
+      "artifact": {
+        "fileName": "parakeet-ctc-1.1b-Q8_0.gguf",
+        "downloadURL": "https://huggingface.co/handy-computer/parakeet-ctc-1.1b-gguf/resolve/a9607fbeb480b4a66a3e8bd77efc490e8410cdd4/parakeet-ctc-1.1b-Q8_0.gguf",
+        "sizeBytes": 1259869216,
+        "sha256": "4f66c66bdef2c6901384a218a01d8a614698010e880bbdfe44f3bcf0b11ae0f2"
+      },
+      "license": {
+        "identifier": "cc-by-4.0",
+        "url": "https://huggingface.co/handy-computer/parakeet-ctc-1.1b-gguf",
+        "distributionNotes": "Review the publisher model card and license before use or redistribution."
+      },
+      "languages": [
+        "en"
+      ],
+      "modes": [
+        "file"
+      ],
+      "offlineAfterInstall": null,
+      "timing": "App integration and timestamp behavior have not been verified.",
+      "hardware": {
+        "kind": "unknown",
+        "description": "Hardware requirements have not been verified in this app.",
+        "sourceURL": null,
+        "reference": null
+      },
+      "speed": {
+        "kind": "unknown",
+        "description": "Speed has not been measured in this app.",
+        "sourceURL": null,
+        "reference": null
+      },
+      "quality": {
+        "kind": "publisherEstimate",
+        "description": "See the publisher model card for intended use.",
+        "sourceURL": "https://github.com/cjpais/Handy/blob/bd4b02714ec243c5f92b98d8cdcad083a36e3dfe/src-tauri/src/catalog/catalog.json",
+        "reference": null
+      },
+      "handyBenchmark": {
+        "errors": {
+          "en": 5.61
+        },
+        "rtf": 16.785
+      },
+      "catalogRole": "asr",
+      "handyModelID": "parakeet-ctc-1.1b"
+    },
+    {
+      "id": "parakeet-primeline",
+      "name": "Parakeet Primeline",
+      "version": "90880dc372f8cc0025ae7a08d2c887278124a538",
+      "runtime": "transcribe.cpp-0.4.1",
+      "integration": "candidate",
+      "artifact": {
+        "fileName": "parakeet-primeline-Q8_0.gguf",
+        "downloadURL": "https://huggingface.co/handy-computer/parakeet-primeline-gguf/resolve/90880dc372f8cc0025ae7a08d2c887278124a538/parakeet-primeline-Q8_0.gguf",
+        "sizeBytes": 739508640,
+        "sha256": "dbd1ec2985aea64d16550a0068ea9153c0bc01955bf2a5c18b74ca213546d3cd"
+      },
+      "license": {
+        "identifier": "cc-by-4.0",
+        "url": "https://huggingface.co/handy-computer/parakeet-primeline-gguf",
+        "distributionNotes": "Review the publisher model card and license before use or redistribution."
+      },
+      "languages": [
+        "bg",
+        "hr",
+        "cs",
+        "da",
+        "nl",
+        "en",
+        "et",
+        "fi",
+        "fr",
+        "de",
+        "el",
+        "hu",
+        "it",
+        "lv",
+        "lt",
+        "mt",
+        "pl",
+        "pt",
+        "ro",
+        "ru",
+        "sk",
+        "sl",
+        "es",
+        "sv",
+        "uk"
+      ],
+      "modes": [
+        "file"
+      ],
+      "offlineAfterInstall": null,
+      "timing": "App integration and timestamp behavior have not been verified.",
+      "hardware": {
+        "kind": "unknown",
+        "description": "Hardware requirements have not been verified in this app.",
+        "sourceURL": null,
+        "reference": null
+      },
+      "speed": {
+        "kind": "unknown",
+        "description": "Speed has not been measured in this app.",
+        "sourceURL": null,
+        "reference": null
+      },
+      "quality": {
+        "kind": "publisherEstimate",
+        "description": "See the publisher model card for intended use.",
+        "sourceURL": "https://github.com/cjpais/Handy/blob/bd4b02714ec243c5f92b98d8cdcad083a36e3dfe/src-tauri/src/catalog/catalog.json",
+        "reference": null
+      },
+      "handyBenchmark": {
+        "errors": {
+          "bg": 16.33,
+          "cs": 15.05,
+          "da": 20.52,
+          "de": 5.98,
+          "el": 34.76,
+          "en": 4.82,
+          "es": 3.85,
+          "et": 17.17,
+          "fi": 13.39,
+          "fr": 6.35,
+          "hr": 13.68,
+          "hu": 17.52,
+          "it": 3.17,
+          "lt": 23.08,
+          "lv": 28.83,
+          "mt": 24.74,
+          "nl": 8.49,
+          "pl": 8.19,
+          "pt": 5.17,
+          "ro": 13.8,
+          "ru": 7.81,
+          "sk": 12.36,
+          "sl": 51.07,
+          "sv": 16.42,
+          "uk": 8.11
+        },
+        "rtf": 24.97
+      },
+      "catalogRole": "asr",
+      "handyModelID": "parakeet-primeline"
+    },
+    {
+      "id": "parakeet-rnnt-0.6b",
+      "name": "Parakeet RNN-T 0.6B",
+      "version": "6001ebcc1c64dd821cf70b7b4ffdd4d18097760a",
+      "runtime": "transcribe.cpp-0.4.1",
+      "integration": "candidate",
+      "artifact": {
+        "fileName": "parakeet-rnnt-0.6b-Q8_0.gguf",
+        "downloadURL": "https://huggingface.co/handy-computer/parakeet-rnnt-0.6b-gguf/resolve/6001ebcc1c64dd821cf70b7b4ffdd4d18097760a/parakeet-rnnt-0.6b-Q8_0.gguf",
+        "sizeBytes": 729687456,
+        "sha256": "06da5ba773736984e0513037b27ff9300e95c55eaa2b79dbc688efc34b25df51"
+      },
+      "license": {
+        "identifier": "cc-by-4.0",
+        "url": "https://huggingface.co/handy-computer/parakeet-rnnt-0.6b-gguf",
+        "distributionNotes": "Review the publisher model card and license before use or redistribution."
+      },
+      "languages": [
+        "en"
+      ],
+      "modes": [
+        "file"
+      ],
+      "offlineAfterInstall": null,
+      "timing": "App integration and timestamp behavior have not been verified.",
+      "hardware": {
+        "kind": "unknown",
+        "description": "Hardware requirements have not been verified in this app.",
+        "sourceURL": null,
+        "reference": null
+      },
+      "speed": {
+        "kind": "unknown",
+        "description": "Speed has not been measured in this app.",
+        "sourceURL": null,
+        "reference": null
+      },
+      "quality": {
+        "kind": "publisherEstimate",
+        "description": "See the publisher model card for intended use.",
+        "sourceURL": "https://github.com/cjpais/Handy/blob/bd4b02714ec243c5f92b98d8cdcad083a36e3dfe/src-tauri/src/catalog/catalog.json",
+        "reference": null
+      },
+      "handyBenchmark": {
+        "errors": {
+          "en": 4.57
+        },
+        "rtf": 27.1
+      },
+      "catalogRole": "asr",
+      "handyModelID": "parakeet-rnnt-0.6b"
+    },
+    {
+      "id": "parakeet-rnnt-1.1b",
+      "name": "Parakeet RNN-T 1.1B",
+      "version": "58c3f5108699a6aba6d6dbb21f8fa153fe7d3f62",
+      "runtime": "transcribe.cpp-0.4.1",
+      "integration": "candidate",
+      "artifact": {
+        "fileName": "parakeet-rnnt-1.1b-Q8_0.gguf",
+        "downloadURL": "https://huggingface.co/handy-computer/parakeet-rnnt-1.1b-gguf/resolve/58c3f5108699a6aba6d6dbb21f8fa153fe7d3f62/parakeet-rnnt-1.1b-Q8_0.gguf",
+        "sizeBytes": 1267285248,
+        "sha256": "e1918556aa0e2b857c12cb365cff4f33b0f1cbcc0e0769499ec38948c8363775"
+      },
+      "license": {
+        "identifier": "cc-by-4.0",
+        "url": "https://huggingface.co/handy-computer/parakeet-rnnt-1.1b-gguf",
+        "distributionNotes": "Review the publisher model card and license before use or redistribution."
+      },
+      "languages": [
+        "en"
+      ],
+      "modes": [
+        "file"
+      ],
+      "offlineAfterInstall": null,
+      "timing": "App integration and timestamp behavior have not been verified.",
+      "hardware": {
+        "kind": "unknown",
+        "description": "Hardware requirements have not been verified in this app.",
+        "sourceURL": null,
+        "reference": null
+      },
+      "speed": {
+        "kind": "unknown",
+        "description": "Speed has not been measured in this app.",
+        "sourceURL": null,
+        "reference": null
+      },
+      "quality": {
+        "kind": "publisherEstimate",
+        "description": "See the publisher model card for intended use.",
+        "sourceURL": "https://github.com/cjpais/Handy/blob/bd4b02714ec243c5f92b98d8cdcad083a36e3dfe/src-tauri/src/catalog/catalog.json",
+        "reference": null
+      },
+      "handyBenchmark": {
+        "errors": {
+          "en": 4.45
+        },
+        "rtf": 16.085
+      },
+      "catalogRole": "asr",
+      "handyModelID": "parakeet-rnnt-1.1b"
+    },
+    {
+      "id": "parakeet-tdt_ctc-1.1b",
+      "name": "Parakeet TDT-CTC 1.1B",
+      "version": "f1ea20171bfb7a1741e8b695d02e0a9bb2855996",
+      "runtime": "transcribe.cpp-0.4.1",
+      "integration": "candidate",
+      "artifact": {
+        "fileName": "parakeet-tdt_ctc-1.1b-Q8_0.gguf",
+        "downloadURL": "https://huggingface.co/handy-computer/parakeet-tdt_ctc-1.1b-gguf/resolve/f1ea20171bfb7a1741e8b695d02e0a9bb2855996/parakeet-tdt_ctc-1.1b-Q8_0.gguf",
+        "sizeBytes": 1267288320,
+        "sha256": "56e826b96d0a625eb41f18d8f51d8600e8ec5959bf5278fe3929e5efefe787d6"
+      },
+      "license": {
+        "identifier": "cc-by-4.0",
+        "url": "https://huggingface.co/handy-computer/parakeet-tdt_ctc-1.1b-gguf",
+        "distributionNotes": "Review the publisher model card and license before use or redistribution."
+      },
+      "languages": [
+        "en"
+      ],
+      "modes": [
+        "file"
+      ],
+      "offlineAfterInstall": null,
+      "timing": "App integration and timestamp behavior have not been verified.",
+      "hardware": {
+        "kind": "unknown",
+        "description": "Hardware requirements have not been verified in this app.",
+        "sourceURL": null,
+        "reference": null
+      },
+      "speed": {
+        "kind": "unknown",
+        "description": "Speed has not been measured in this app.",
+        "sourceURL": null,
+        "reference": null
+      },
+      "quality": {
+        "kind": "publisherEstimate",
+        "description": "See the publisher model card for intended use.",
+        "sourceURL": "https://github.com/cjpais/Handy/blob/bd4b02714ec243c5f92b98d8cdcad083a36e3dfe/src-tauri/src/catalog/catalog.json",
+        "reference": null
+      },
+      "handyBenchmark": {
+        "errors": {
+          "en": 4.68
+        },
+        "rtf": 17.04
+      },
+      "catalogRole": "asr",
+      "handyModelID": "parakeet-tdt_ctc-1.1b"
+    },
+    {
+      "id": "parakeet-tdt-1.1b",
+      "name": "Parakeet TDT 1.1B",
+      "version": "8c21810615694c53a4f4745996190fcca880f8e5",
+      "runtime": "transcribe.cpp-0.4.1",
+      "integration": "candidate",
+      "artifact": {
+        "fileName": "parakeet-tdt-1.1b-Q8_0.gguf",
+        "downloadURL": "https://huggingface.co/handy-computer/parakeet-tdt-1.1b-gguf/resolve/8c21810615694c53a4f4745996190fcca880f8e5/parakeet-tdt-1.1b-Q8_0.gguf",
+        "sizeBytes": 1267288736,
+        "sha256": "8479e1ed0b7244e293ed81f547c69074a38c00e17511d8ecae2d273bc7b2ceda"
+      },
+      "license": {
+        "identifier": "cc-by-4.0",
+        "url": "https://huggingface.co/handy-computer/parakeet-tdt-1.1b-gguf",
+        "distributionNotes": "Review the publisher model card and license before use or redistribution."
+      },
+      "languages": [
+        "en"
+      ],
+      "modes": [
+        "file"
+      ],
+      "offlineAfterInstall": null,
+      "timing": "App integration and timestamp behavior have not been verified.",
+      "hardware": {
+        "kind": "unknown",
+        "description": "Hardware requirements have not been verified in this app.",
+        "sourceURL": null,
+        "reference": null
+      },
+      "speed": {
+        "kind": "unknown",
+        "description": "Speed has not been measured in this app.",
+        "sourceURL": null,
+        "reference": null
+      },
+      "quality": {
+        "kind": "publisherEstimate",
+        "description": "See the publisher model card for intended use.",
+        "sourceURL": "https://github.com/cjpais/Handy/blob/bd4b02714ec243c5f92b98d8cdcad083a36e3dfe/src-tauri/src/catalog/catalog.json",
+        "reference": null
+      },
+      "handyBenchmark": {
+        "errors": {
+          "en": 4.24
+        },
+        "rtf": 16.445
+      },
+      "catalogRole": "asr",
+      "handyModelID": "parakeet-tdt-1.1b"
+    },
+    {
+      "id": "silero-vad-v6.2",
+      "name": "Silero VAD v6.2",
+      "version": "97bbd75179f535e4708bccdf61e9278b8b60dfc7",
+      "runtime": "transcribe.cpp-0.4.1",
+      "integration": "candidate",
+      "artifact": {
+        "fileName": "silero-vad-v6.2-F32.gguf",
+        "downloadURL": "https://huggingface.co/handy-computer/silero-vad-v6.2-gguf/resolve/97bbd75179f535e4708bccdf61e9278b8b60dfc7/silero-vad-v6.2-F32.gguf",
+        "sizeBytes": 1241056,
+        "sha256": "0d871a800c420fdd5d1b17a3aea4296d1c39608f0ff4a9295eb76457eb1c88e6"
+      },
+      "license": {
+        "identifier": "mit",
+        "url": "https://huggingface.co/handy-computer/silero-vad-v6.2-gguf",
+        "distributionNotes": "Review the publisher model card and license before use or redistribution."
+      },
+      "languages": [
+        "und"
+      ],
+      "modes": [
+        "file"
+      ],
+      "offlineAfterInstall": null,
+      "timing": "App integration and timestamp behavior have not been verified.",
+      "hardware": {
+        "kind": "unknown",
+        "description": "Hardware requirements have not been verified in this app.",
+        "sourceURL": null,
+        "reference": null
+      },
+      "speed": {
+        "kind": "unknown",
+        "description": "Speed has not been measured in this app.",
+        "sourceURL": null,
+        "reference": null
+      },
+      "quality": {
+        "kind": "publisherEstimate",
+        "description": "See the publisher model card for intended use.",
+        "sourceURL": "https://github.com/cjpais/Handy/blob/bd4b02714ec243c5f92b98d8cdcad083a36e3dfe/src-tauri/src/catalog/catalog.json",
+        "reference": null
+      },
+      "catalogRole": "vad",
+      "handyModelID": "silero-vad-v6.2"
+    },
+    {
+      "id": "Voxtral-Small-24B-2507",
+      "name": "Voxtral Small 24B",
+      "version": "3b85044238d7d73b0063c54ee6d0754b5f061795",
+      "runtime": "transcribe.cpp-0.4.1",
+      "integration": "candidate",
+      "artifact": {
+        "fileName": "Voxtral-Small-24B-2507-Q8_0.gguf",
+        "downloadURL": "https://huggingface.co/handy-computer/Voxtral-Small-24B-2507-gguf/resolve/3b85044238d7d73b0063c54ee6d0754b5f061795/Voxtral-Small-24B-2507-Q8_0.gguf",
+        "sizeBytes": 25810383328,
+        "sha256": "ab0964350131990a364dca53e3cac5f4d9cc176dce2f273066be3ef71e252fb2"
+      },
+      "license": {
+        "identifier": "apache-2.0",
+        "url": "https://huggingface.co/handy-computer/Voxtral-Small-24B-2507-gguf",
+        "distributionNotes": "Review the publisher model card and license before use or redistribution."
+      },
+      "languages": [
+        "en",
+        "fr",
+        "de",
+        "es",
+        "it",
+        "pt",
+        "nl",
+        "hi"
+      ],
+      "modes": [
+        "file"
+      ],
+      "offlineAfterInstall": null,
+      "timing": "App integration and timestamp behavior have not been verified.",
+      "hardware": {
+        "kind": "unknown",
+        "description": "Hardware requirements have not been verified in this app.",
+        "sourceURL": null,
+        "reference": null
+      },
+      "speed": {
+        "kind": "unknown",
+        "description": "Speed has not been measured in this app.",
+        "sourceURL": null,
+        "reference": null
+      },
+      "quality": {
+        "kind": "publisherEstimate",
+        "description": "See the publisher model card for intended use.",
+        "sourceURL": "https://github.com/cjpais/Handy/blob/bd4b02714ec243c5f92b98d8cdcad083a36e3dfe/src-tauri/src/catalog/catalog.json",
+        "reference": null
+      },
+      "catalogRole": "asr",
+      "handyModelID": "Voxtral-Small-24B-2507"
+    },
+    {
+      "id": "whisper-base",
+      "name": "Whisper Base",
+      "version": "e0f69524f648720eca44c024d1d0dbb7027d1fa0",
+      "runtime": "transcribe.cpp-0.4.1",
+      "integration": "candidate",
+      "artifact": {
+        "fileName": "whisper-base-Q8_0.gguf",
+        "downloadURL": "https://huggingface.co/handy-computer/whisper-base-gguf/resolve/e0f69524f648720eca44c024d1d0dbb7027d1fa0/whisper-base-Q8_0.gguf",
+        "sizeBytes": 84962880,
+        "sha256": "81c069428bc8a24551a8169cf31cf09bcfd9d4cf50389ae281323c9aa9648c81"
+      },
+      "license": {
+        "identifier": "apache-2.0",
+        "url": "https://huggingface.co/handy-computer/whisper-base-gguf",
+        "distributionNotes": "Review the publisher model card and license before use or redistribution."
+      },
+      "languages": [
+        "af",
+        "am",
+        "ar",
+        "as",
+        "az",
+        "ba",
+        "be",
+        "bg",
+        "bn",
+        "bo",
+        "br",
+        "bs",
+        "ca",
+        "cs",
+        "cy",
+        "da",
+        "de",
+        "el",
+        "en",
+        "es",
+        "et",
+        "eu",
+        "fa",
+        "fi",
+        "fo",
+        "fr",
+        "gl",
+        "gu",
+        "haw",
+        "ha",
+        "he",
+        "hi",
+        "hr",
+        "ht",
+        "hu",
+        "hy",
+        "id",
+        "is",
+        "it",
+        "ja",
+        "jw",
+        "ka",
+        "kk",
+        "km",
+        "kn",
+        "ko",
+        "la",
+        "lb",
+        "ln",
+        "lo",
+        "lt",
+        "lv",
+        "mg",
+        "mi",
+        "mk",
+        "ml",
+        "mn",
+        "mr",
+        "ms",
+        "mt",
+        "my",
+        "ne",
+        "nl",
+        "nn",
+        "no",
+        "oc",
+        "pa",
+        "pl",
+        "ps",
+        "pt",
+        "ro",
+        "ru",
+        "sa",
+        "sd",
+        "si",
+        "sk",
+        "sl",
+        "sn",
+        "so",
+        "sq",
+        "sr",
+        "su",
+        "sv",
+        "sw",
+        "ta",
+        "te",
+        "tg",
+        "th",
+        "tk",
+        "tl",
+        "tr",
+        "tt",
+        "uk",
+        "ur",
+        "uz",
+        "vi",
+        "yi",
+        "yo",
+        "zh"
+      ],
+      "modes": [
+        "file"
+      ],
+      "offlineAfterInstall": null,
+      "timing": "App integration and timestamp behavior have not been verified.",
+      "hardware": {
+        "kind": "unknown",
+        "description": "Hardware requirements have not been verified in this app.",
+        "sourceURL": null,
+        "reference": null
+      },
+      "speed": {
+        "kind": "unknown",
+        "description": "Speed has not been measured in this app.",
+        "sourceURL": null,
+        "reference": null
+      },
+      "quality": {
+        "kind": "publisherEstimate",
+        "description": "See the publisher model card for intended use.",
+        "sourceURL": "https://github.com/cjpais/Handy/blob/bd4b02714ec243c5f92b98d8cdcad083a36e3dfe/src-tauri/src/catalog/catalog.json",
+        "reference": null
+      },
+      "handyBenchmark": {
+        "errors": {
+          "af": 83.05,
+          "am": 150.97,
+          "ar": 52.74,
+          "as": 100.6,
+          "az": 81.22,
+          "be": 92.72,
+          "bg": 70.53,
+          "bn": 100.73,
+          "bs": 71.53,
+          "ca": 29.48,
+          "cs": 70.14,
+          "cy": 98.19,
+          "da": 63.85,
+          "de": 19.69,
+          "el": 59.14,
+          "en": 9.88,
+          "es": 11.15,
+          "et": 81.71,
+          "fa": 87.72,
+          "fi": 49.46,
+          "fil": 49.32,
+          "fr": 27.91,
+          "gl": 50.06,
+          "gu": 100.4,
+          "ha": 108.15,
+          "he": 65.56,
+          "hi": 100.01,
+          "hr": 64.23,
+          "hu": 72.26,
+          "hy": 127.56,
+          "id": 38.02,
+          "is": 99.32,
+          "it": 17.26,
+          "ja": 25.28,
+          "jv": 93.07,
+          "ka": 117.78,
+          "kk": 99.79,
+          "km": 134.48,
+          "kn": 102.88,
+          "ko": 12.98,
+          "lb": 107.78,
+          "ln": 102.73,
+          "lo": 104.35,
+          "lt": 91.78,
+          "lv": 84.6,
+          "mi": 81.65,
+          "mk": 63.95,
+          "ml": 102.84,
+          "mn": 124.42,
+          "mr": 100.42,
+          "ms": 40.87,
+          "mt": 103.46,
+          "my": 130.63,
+          "nb": 49.26,
+          "ne": 101.15,
+          "nl": 36.75,
+          "oc": 88.62,
+          "pa": 101.13,
+          "pl": 35.68,
+          "ps": 101.19,
+          "pt": 13.91,
+          "ro": 62.16,
+          "ru": 22.92,
+          "sd": 103.23,
+          "sk": 65.77,
+          "sl": 77.9,
+          "sn": 134.76,
+          "so": 107.06,
+          "sr": 69.25,
+          "sv": 42.4,
+          "sw": 100.69,
+          "ta": 58.84,
+          "te": 101.77,
+          "tg": 108.3,
+          "th": 38.1,
+          "tr": 31.09,
+          "uk": 42.03,
+          "ur": 55.42,
+          "uz": 111.42,
+          "vi": 42.6,
+          "yo": 103.28,
+          "zh": 36.21
+        },
+        "rtf": 29.015
+      },
+      "catalogRole": "asr",
+      "handyModelID": "whisper-base"
+    },
+    {
+      "id": "whisper-base.en",
+      "name": "Whisper Base English",
+      "version": "cf0804db15fb341d00c9274b90da9cbb4fe2e5c6",
+      "runtime": "transcribe.cpp-0.4.1",
+      "integration": "candidate",
+      "artifact": {
+        "fileName": "whisper-base.en-Q8_0.gguf",
+        "downloadURL": "https://huggingface.co/handy-computer/whisper-base.en-gguf/resolve/cf0804db15fb341d00c9274b90da9cbb4fe2e5c6/whisper-base.en-Q8_0.gguf",
+        "sizeBytes": 84886208,
+        "sha256": "3b46ca40bccbf7609c68d88a36d96077a04ca7c87f2060ede06f129fac3e7652"
+      },
+      "license": {
+        "identifier": "apache-2.0",
+        "url": "https://huggingface.co/handy-computer/whisper-base.en-gguf",
+        "distributionNotes": "Review the publisher model card and license before use or redistribution."
+      },
+      "languages": [
+        "en"
+      ],
+      "modes": [
+        "file"
+      ],
+      "offlineAfterInstall": null,
+      "timing": "App integration and timestamp behavior have not been verified.",
+      "hardware": {
+        "kind": "unknown",
+        "description": "Hardware requirements have not been verified in this app.",
+        "sourceURL": null,
+        "reference": null
+      },
+      "speed": {
+        "kind": "unknown",
+        "description": "Speed has not been measured in this app.",
+        "sourceURL": null,
+        "reference": null
+      },
+      "quality": {
+        "kind": "publisherEstimate",
+        "description": "See the publisher model card for intended use.",
+        "sourceURL": "https://github.com/cjpais/Handy/blob/bd4b02714ec243c5f92b98d8cdcad083a36e3dfe/src-tauri/src/catalog/catalog.json",
+        "reference": null
+      },
+      "handyBenchmark": {
+        "errors": {
+          "en": 7.6
+        },
+        "rtf": 32.015
+      },
+      "catalogRole": "asr",
+      "handyModelID": "whisper-base.en"
+    },
+    {
+      "id": "whisper-large",
+      "name": "Whisper Large v1",
+      "version": "1b99acc257d1a605153c9e4d818a065569a3fdcd",
+      "runtime": "transcribe.cpp-0.4.1",
+      "integration": "candidate",
+      "artifact": {
+        "fileName": "whisper-large-Q8_0.gguf",
+        "downloadURL": "https://huggingface.co/handy-computer/whisper-large-gguf/resolve/1b99acc257d1a605153c9e4d818a065569a3fdcd/whisper-large-Q8_0.gguf",
+        "sizeBytes": 1667964192,
+        "sha256": "0b9c63f73c68327d6ba2386e40c4a4dc46a9e7114a78c93a464b48b72c001547"
+      },
+      "license": {
+        "identifier": "apache-2.0",
+        "url": "https://huggingface.co/handy-computer/whisper-large-gguf",
+        "distributionNotes": "Review the publisher model card and license before use or redistribution."
+      },
+      "languages": [
+        "af",
+        "am",
+        "ar",
+        "as",
+        "az",
+        "ba",
+        "be",
+        "bg",
+        "bn",
+        "bo",
+        "br",
+        "bs",
+        "ca",
+        "cs",
+        "cy",
+        "da",
+        "de",
+        "el",
+        "en",
+        "es",
+        "et",
+        "eu",
+        "fa",
+        "fi",
+        "fo",
+        "fr",
+        "gl",
+        "gu",
+        "haw",
+        "ha",
+        "he",
+        "hi",
+        "hr",
+        "ht",
+        "hu",
+        "hy",
+        "id",
+        "is",
+        "it",
+        "ja",
+        "jw",
+        "ka",
+        "kk",
+        "km",
+        "kn",
+        "ko",
+        "la",
+        "lb",
+        "ln",
+        "lo",
+        "lt",
+        "lv",
+        "mg",
+        "mi",
+        "mk",
+        "ml",
+        "mn",
+        "mr",
+        "ms",
+        "mt",
+        "my",
+        "ne",
+        "nl",
+        "nn",
+        "no",
+        "oc",
+        "pa",
+        "pl",
+        "ps",
+        "pt",
+        "ro",
+        "ru",
+        "sa",
+        "sd",
+        "si",
+        "sk",
+        "sl",
+        "sn",
+        "so",
+        "sq",
+        "sr",
+        "su",
+        "sv",
+        "sw",
+        "ta",
+        "te",
+        "tg",
+        "th",
+        "tk",
+        "tl",
+        "tr",
+        "tt",
+        "uk",
+        "ur",
+        "uz",
+        "vi",
+        "yi",
+        "yo",
+        "zh"
+      ],
+      "modes": [
+        "file"
+      ],
+      "offlineAfterInstall": null,
+      "timing": "App integration and timestamp behavior have not been verified.",
+      "hardware": {
+        "kind": "unknown",
+        "description": "Hardware requirements have not been verified in this app.",
+        "sourceURL": null,
+        "reference": null
+      },
+      "speed": {
+        "kind": "unknown",
+        "description": "Speed has not been measured in this app.",
+        "sourceURL": null,
+        "reference": null
+      },
+      "quality": {
+        "kind": "publisherEstimate",
+        "description": "See the publisher model card for intended use.",
+        "sourceURL": "https://github.com/cjpais/Handy/blob/bd4b02714ec243c5f92b98d8cdcad083a36e3dfe/src-tauri/src/catalog/catalog.json",
+        "reference": null
+      },
+      "handyBenchmark": {
+        "errors": {
+          "af": 44.92,
+          "am": 133.86,
+          "ar": 19.47,
+          "as": 105.09,
+          "az": 30.38,
+          "be": 58.26,
+          "bg": 19.89,
+          "bn": 105.08,
+          "bs": 22.2,
+          "ca": 7.01,
+          "cs": 18.77,
+          "cy": 36.33,
+          "da": 17.82,
+          "de": 5.04,
+          "el": 18.79,
+          "en": 4.46,
+          "es": 3.55,
+          "et": 27.31,
+          "fa": 37.88,
+          "fi": 12.73,
+          "fil": 15.44,
+          "fr": 6.95,
+          "gl": 20.1,
+          "gu": 104.29,
+          "ha": 90.12,
+          "he": 30.18,
+          "hi": 29.1,
+          "hr": 18.32,
+          "hu": 21.97,
+          "hy": 54.73,
+          "id": 8.93,
+          "is": 49.76,
+          "it": 3.67,
+          "ja": 6.95,
+          "jv": 86.31,
+          "ka": 119.65,
+          "kk": 47.29,
+          "km": 118.15,
+          "kn": 74.18,
+          "ko": 5.25,
+          "lb": 91.22,
+          "ln": 81.13,
+          "lo": 102.35,
+          "lt": 37.58,
+          "lv": 30.18,
+          "mi": 54.38,
+          "mk": 22.81,
+          "ml": 101.2,
+          "mn": 115.92,
+          "mr": 48.22,
+          "ms": 11.28,
+          "mt": 84.11,
+          "my": 128,
+          "nb": 11.98,
+          "ne": 55.71,
+          "nl": 8.48,
+          "oc": 76.72,
+          "pa": 102.98,
+          "pl": 7.44,
+          "ps": 98.52,
+          "pt": 4.49,
+          "ro": 17.52,
+          "ru": 6.49,
+          "sd": 176.25,
+          "sk": 17.17,
+          "sl": 29.94,
+          "sn": 142.46,
+          "so": 105.45,
+          "sr": 35.57,
+          "sv": 11.5,
+          "sw": 52.38,
+          "ta": 21.7,
+          "te": 99.27,
+          "tg": 79.55,
+          "th": 13.88,
+          "tr": 8.73,
+          "uk": 9.87,
+          "ur": 26.28,
+          "uz": 96.56,
+          "vi": 11.51,
+          "yo": 113.72,
+          "zh": 19.32
+        },
+        "rtf": 2.005
+      },
+      "catalogRole": "asr",
+      "handyModelID": "whisper-large"
+    },
+    {
+      "id": "whisper-large-v2",
+      "name": "Whisper Large v2",
+      "version": "b64d145562182428ef04ca992b182aec8c61e578",
+      "runtime": "transcribe.cpp-0.4.1",
+      "integration": "candidate",
+      "artifact": {
+        "fileName": "whisper-large-v2-Q8_0.gguf",
+        "downloadURL": "https://huggingface.co/handy-computer/whisper-large-v2-gguf/resolve/b64d145562182428ef04ca992b182aec8c61e578/whisper-large-v2-Q8_0.gguf",
+        "sizeBytes": 1667964224,
+        "sha256": "704603cff0f82ddd7f7f51045e12e5c8f85a37a9edec72ab10fd8ede32220702"
+      },
+      "license": {
+        "identifier": "apache-2.0",
+        "url": "https://huggingface.co/handy-computer/whisper-large-v2-gguf",
+        "distributionNotes": "Review the publisher model card and license before use or redistribution."
+      },
+      "languages": [
+        "af",
+        "am",
+        "ar",
+        "as",
+        "az",
+        "ba",
+        "be",
+        "bg",
+        "bn",
+        "bo",
+        "br",
+        "bs",
+        "ca",
+        "cs",
+        "cy",
+        "da",
+        "de",
+        "el",
+        "en",
+        "es",
+        "et",
+        "eu",
+        "fa",
+        "fi",
+        "fo",
+        "fr",
+        "gl",
+        "gu",
+        "haw",
+        "ha",
+        "he",
+        "hi",
+        "hr",
+        "ht",
+        "hu",
+        "hy",
+        "id",
+        "is",
+        "it",
+        "ja",
+        "jw",
+        "ka",
+        "kk",
+        "km",
+        "kn",
+        "ko",
+        "la",
+        "lb",
+        "ln",
+        "lo",
+        "lt",
+        "lv",
+        "mg",
+        "mi",
+        "mk",
+        "ml",
+        "mn",
+        "mr",
+        "ms",
+        "mt",
+        "my",
+        "ne",
+        "nl",
+        "nn",
+        "no",
+        "oc",
+        "pa",
+        "pl",
+        "ps",
+        "pt",
+        "ro",
+        "ru",
+        "sa",
+        "sd",
+        "si",
+        "sk",
+        "sl",
+        "sn",
+        "so",
+        "sq",
+        "sr",
+        "su",
+        "sv",
+        "sw",
+        "ta",
+        "te",
+        "tg",
+        "th",
+        "tk",
+        "tl",
+        "tr",
+        "tt",
+        "uk",
+        "ur",
+        "uz",
+        "vi",
+        "yi",
+        "yo",
+        "zh"
+      ],
+      "modes": [
+        "file"
+      ],
+      "offlineAfterInstall": null,
+      "timing": "App integration and timestamp behavior have not been verified.",
+      "hardware": {
+        "kind": "unknown",
+        "description": "Hardware requirements have not been verified in this app.",
+        "sourceURL": null,
+        "reference": null
+      },
+      "speed": {
+        "kind": "unknown",
+        "description": "Speed has not been measured in this app.",
+        "sourceURL": null,
+        "reference": null
+      },
+      "quality": {
+        "kind": "publisherEstimate",
+        "description": "See the publisher model card for intended use.",
+        "sourceURL": "https://github.com/cjpais/Handy/blob/bd4b02714ec243c5f92b98d8cdcad083a36e3dfe/src-tauri/src/catalog/catalog.json",
+        "reference": null
+      },
+      "handyBenchmark": {
+        "errors": {
+          "af": 38.45,
+          "am": 140.81,
+          "ar": 17.06,
+          "as": 104.58,
+          "az": 24.13,
+          "be": 46.96,
+          "bg": 15.81,
+          "bn": 103.42,
+          "bs": 17.02,
+          "ca": 5.56,
+          "cs": 14.42,
+          "cy": 30.55,
+          "da": 14.92,
+          "de": 4.53,
+          "el": 13.51,
+          "en": 4.21,
+          "es": 3.3,
+          "et": 23.25,
+          "fa": 34.25,
+          "fi": 9.58,
+          "fil": 13.17,
+          "fr": 5.81,
+          "gl": 16.57,
+          "gu": 103.37,
+          "ha": 92.22,
+          "he": 27.78,
+          "hi": 23.27,
+          "hr": 14.18,
+          "hu": 17.84,
+          "hy": 46.93,
+          "id": 7.43,
+          "is": 39.59,
+          "it": 3.59,
+          "ja": 5.56,
+          "jv": 69.69,
+          "ka": 115.24,
+          "kk": 40.13,
+          "km": 150.84,
+          "kn": 47.64,
+          "ko": 4.99,
+          "lb": 92.83,
+          "ln": 79.4,
+          "lo": 101.65,
+          "lt": 30.37,
+          "lv": 24.49,
+          "mi": 39.72,
+          "mk": 18.76,
+          "ml": 101.85,
+          "mn": 115.7,
+          "mr": 39.81,
+          "ms": 9.38,
+          "mt": 73.79,
+          "my": 149.11,
+          "nb": 9.73,
+          "ne": 47.74,
+          "nl": 6.76,
+          "oc": 75.41,
+          "pa": 102.11,
+          "pl": 5.87,
+          "ps": 94.98,
+          "pt": 4.4,
+          "ro": 17.1,
+          "ru": 5.61,
+          "sd": 148.34,
+          "sk": 12.49,
+          "sl": 24.73,
+          "sn": 127.84,
+          "so": 106.8,
+          "sr": 38.06,
+          "sv": 9.25,
+          "sw": 41.85,
+          "ta": 20.12,
+          "te": 100.76,
+          "tg": 89.42,
+          "th": 12.42,
+          "tr": 7.63,
+          "uk": 8.17,
+          "ur": 23.96,
+          "uz": 91.97,
+          "vi": 11.25,
+          "yo": 96,
+          "zh": 15.39
+        },
+        "rtf": 2.01
+      },
+      "catalogRole": "asr",
+      "handyModelID": "whisper-large-v2"
+    },
+    {
+      "id": "whisper-medium.en",
+      "name": "Whisper Medium English",
+      "version": "f25c70d9095dcfdad187ebb3b113d157b414aee8",
+      "runtime": "transcribe.cpp-0.4.1",
+      "integration": "candidate",
+      "artifact": {
+        "fileName": "whisper-medium.en-Q8_0.gguf",
+        "downloadURL": "https://huggingface.co/handy-computer/whisper-medium.en-gguf/resolve/f25c70d9095dcfdad187ebb3b113d157b414aee8/whisper-medium.en-Q8_0.gguf",
+        "sizeBytes": 831460928,
+        "sha256": "03d7257fef498750ce272631bc6a34de322fc2b438aab5c268ff49dfd1b64c49"
+      },
+      "license": {
+        "identifier": "apache-2.0",
+        "url": "https://huggingface.co/handy-computer/whisper-medium.en-gguf",
+        "distributionNotes": "Review the publisher model card and license before use or redistribution."
+      },
+      "languages": [
+        "en"
+      ],
+      "modes": [
+        "file"
+      ],
+      "offlineAfterInstall": null,
+      "timing": "App integration and timestamp behavior have not been verified.",
+      "hardware": {
+        "kind": "unknown",
+        "description": "Hardware requirements have not been verified in this app.",
+        "sourceURL": null,
+        "reference": null
+      },
+      "speed": {
+        "kind": "unknown",
+        "description": "Speed has not been measured in this app.",
+        "sourceURL": null,
+        "reference": null
+      },
+      "quality": {
+        "kind": "publisherEstimate",
+        "description": "See the publisher model card for intended use.",
+        "sourceURL": "https://github.com/cjpais/Handy/blob/bd4b02714ec243c5f92b98d8cdcad083a36e3dfe/src-tauri/src/catalog/catalog.json",
+        "reference": null
+      },
+      "handyBenchmark": {
+        "errors": {
+          "en": 4.88
+        },
+        "rtf": 4.405
+      },
+      "catalogRole": "asr",
+      "handyModelID": "whisper-medium.en"
+    },
+    {
+      "id": "whisper-small.en",
+      "name": "Whisper Small English",
+      "version": "41b0f75fd44415ba127a5356c5ba9ed450c1debd",
+      "runtime": "transcribe.cpp-0.4.1",
+      "integration": "candidate",
+      "artifact": {
+        "fileName": "whisper-small.en-Q8_0.gguf",
+        "downloadURL": "https://huggingface.co/handy-computer/whisper-small.en-gguf/resolve/41b0f75fd44415ba127a5356c5ba9ed450c1debd/whisper-small.en-Q8_0.gguf",
+        "sizeBytes": 269674144,
+        "sha256": "9614e6b7fda2d26018e4f268aece8ca25a83296ea0b534169a585b740bfd71ef"
+      },
+      "license": {
+        "identifier": "apache-2.0",
+        "url": "https://huggingface.co/handy-computer/whisper-small.en-gguf",
+        "distributionNotes": "Review the publisher model card and license before use or redistribution."
+      },
+      "languages": [
+        "en"
+      ],
+      "modes": [
+        "file"
+      ],
+      "offlineAfterInstall": null,
+      "timing": "App integration and timestamp behavior have not been verified.",
+      "hardware": {
+        "kind": "unknown",
+        "description": "Hardware requirements have not been verified in this app.",
+        "sourceURL": null,
+        "reference": null
+      },
+      "speed": {
+        "kind": "unknown",
+        "description": "Speed has not been measured in this app.",
+        "sourceURL": null,
+        "reference": null
+      },
+      "quality": {
+        "kind": "publisherEstimate",
+        "description": "See the publisher model card for intended use.",
+        "sourceURL": "https://github.com/cjpais/Handy/blob/bd4b02714ec243c5f92b98d8cdcad083a36e3dfe/src-tauri/src/catalog/catalog.json",
+        "reference": null
+      },
+      "handyBenchmark": {
+        "errors": {
+          "en": 6.14
+        },
+        "rtf": 12.475
+      },
+      "catalogRole": "asr",
+      "handyModelID": "whisper-small.en"
+    },
+    {
+      "id": "whisper-tiny",
+      "name": "Whisper Tiny",
+      "version": "6687f30c99641ee265df421e582354adbc8848fc",
+      "runtime": "transcribe.cpp-0.4.1",
+      "integration": "candidate",
+      "artifact": {
+        "fileName": "whisper-tiny-Q8_0.gguf",
+        "downloadURL": "https://huggingface.co/handy-computer/whisper-tiny-gguf/resolve/6687f30c99641ee265df421e582354adbc8848fc/whisper-tiny-Q8_0.gguf",
+        "sizeBytes": 45981088,
+        "sha256": "325b9c7997cd1eff81ef709d55766565e71be696130cc3a3d444713798706834"
+      },
+      "license": {
+        "identifier": "apache-2.0",
+        "url": "https://huggingface.co/handy-computer/whisper-tiny-gguf",
+        "distributionNotes": "Review the publisher model card and license before use or redistribution."
+      },
+      "languages": [
+        "af",
+        "am",
+        "ar",
+        "as",
+        "az",
+        "ba",
+        "be",
+        "bg",
+        "bn",
+        "bo",
+        "br",
+        "bs",
+        "ca",
+        "cs",
+        "cy",
+        "da",
+        "de",
+        "el",
+        "en",
+        "es",
+        "et",
+        "eu",
+        "fa",
+        "fi",
+        "fo",
+        "fr",
+        "gl",
+        "gu",
+        "haw",
+        "ha",
+        "he",
+        "hi",
+        "hr",
+        "ht",
+        "hu",
+        "hy",
+        "id",
+        "is",
+        "it",
+        "ja",
+        "jw",
+        "ka",
+        "kk",
+        "km",
+        "kn",
+        "ko",
+        "la",
+        "lb",
+        "ln",
+        "lo",
+        "lt",
+        "lv",
+        "mg",
+        "mi",
+        "mk",
+        "ml",
+        "mn",
+        "mr",
+        "ms",
+        "mt",
+        "my",
+        "ne",
+        "nl",
+        "nn",
+        "no",
+        "oc",
+        "pa",
+        "pl",
+        "ps",
+        "pt",
+        "ro",
+        "ru",
+        "sa",
+        "sd",
+        "si",
+        "sk",
+        "sl",
+        "sn",
+        "so",
+        "sq",
+        "sr",
+        "su",
+        "sv",
+        "sw",
+        "ta",
+        "te",
+        "tg",
+        "th",
+        "tk",
+        "tl",
+        "tr",
+        "tt",
+        "uk",
+        "ur",
+        "uz",
+        "vi",
+        "yi",
+        "yo",
+        "zh"
+      ],
+      "modes": [
+        "file"
+      ],
+      "offlineAfterInstall": null,
+      "timing": "App integration and timestamp behavior have not been verified.",
+      "hardware": {
+        "kind": "unknown",
+        "description": "Hardware requirements have not been verified in this app.",
+        "sourceURL": null,
+        "reference": null
+      },
+      "speed": {
+        "kind": "unknown",
+        "description": "Speed has not been measured in this app.",
+        "sourceURL": null,
+        "reference": null
+      },
+      "quality": {
+        "kind": "publisherEstimate",
+        "description": "See the publisher model card for intended use.",
+        "sourceURL": "https://github.com/cjpais/Handy/blob/bd4b02714ec243c5f92b98d8cdcad083a36e3dfe/src-tauri/src/catalog/catalog.json",
+        "reference": null
+      },
+      "handyBenchmark": {
+        "errors": {
+          "af": 95.3,
+          "am": 122.14,
+          "ar": 67.48,
+          "as": 100.56,
+          "az": 94.73,
+          "be": 96.03,
+          "bg": 84.87,
+          "bn": 100.37,
+          "bs": 87.22,
+          "ca": 46.33,
+          "cs": 87.17,
+          "cy": 116.68,
+          "da": 88.42,
+          "de": 31.56,
+          "el": 77.76,
+          "en": 13.84,
+          "es": 18.95,
+          "et": 101.33,
+          "fa": 100.18,
+          "fi": 68.58,
+          "fil": 70.63,
+          "fr": 44.19,
+          "gl": 59.44,
+          "gu": 100.26,
+          "ha": 105.17,
+          "he": 77.35,
+          "hi": 101.52,
+          "hr": 84.36,
+          "hu": 90.54,
+          "hy": 110.5,
+          "id": 60.49,
+          "is": 115.88,
+          "it": 31.24,
+          "ja": 39.38,
+          "jv": 106.07,
+          "ka": 110.34,
+          "kk": 136.56,
+          "km": 111.78,
+          "kn": 100.32,
+          "ko": 19.07,
+          "lb": 99.69,
+          "ln": 103.55,
+          "lo": 105.48,
+          "lt": 105,
+          "lv": 95.98,
+          "mi": 96.27,
+          "mk": 78.61,
+          "ml": 100.03,
+          "mn": 110.21,
+          "mr": 100.82,
+          "ms": 62.17,
+          "mt": 99.85,
+          "my": 108.53,
+          "nb": 67.36,
+          "ne": 101.3,
+          "nl": 54.86,
+          "oc": 96.44,
+          "pa": 100.54,
+          "pl": 54.22,
+          "ps": 101.04,
+          "pt": 24.07,
+          "ro": 82.43,
+          "ru": 35.64,
+          "sd": 105.42,
+          "sk": 82.2,
+          "sl": 91.29,
+          "sn": 118.33,
+          "so": 105.31,
+          "sr": 89.2,
+          "sv": 59.36,
+          "sw": 99.96,
+          "ta": 87.46,
+          "te": 101.18,
+          "tg": 102.39,
+          "th": 54.82,
+          "tr": 47.98,
+          "uk": 57.49,
+          "ur": 71.42,
+          "uz": 103.19,
+          "vi": 64.49,
+          "yo": 102.29,
+          "zh": 41.91
+        },
+        "rtf": 43.09
+      },
+      "catalogRole": "asr",
+      "handyModelID": "whisper-tiny"
+    },
+    {
+      "id": "whisper-tiny.en",
+      "name": "Whisper Tiny English",
+      "version": "becb8bcb804405dc97b380a523d9975888820986",
+      "runtime": "transcribe.cpp-0.4.1",
+      "integration": "candidate",
+      "artifact": {
+        "fileName": "whisper-tiny.en-Q8_0.gguf",
+        "downloadURL": "https://huggingface.co/handy-computer/whisper-tiny.en-gguf/resolve/becb8bcb804405dc97b380a523d9975888820986/whisper-tiny.en-Q8_0.gguf",
+        "sizeBytes": 45904544,
+        "sha256": "e8c9b73c06344307d8b346e07fbe93dd88d894627854bcff31523f1ce44394fa"
+      },
+      "license": {
+        "identifier": "apache-2.0",
+        "url": "https://huggingface.co/handy-computer/whisper-tiny.en-gguf",
+        "distributionNotes": "Review the publisher model card and license before use or redistribution."
+      },
+      "languages": [
+        "en"
+      ],
+      "modes": [
+        "file"
+      ],
+      "offlineAfterInstall": null,
+      "timing": "App integration and timestamp behavior have not been verified.",
+      "hardware": {
+        "kind": "unknown",
+        "description": "Hardware requirements have not been verified in this app.",
+        "sourceURL": null,
+        "reference": null
+      },
+      "speed": {
+        "kind": "unknown",
+        "description": "Speed has not been measured in this app.",
+        "sourceURL": null,
+        "reference": null
+      },
+      "quality": {
+        "kind": "publisherEstimate",
+        "description": "See the publisher model card for intended use.",
+        "sourceURL": "https://github.com/cjpais/Handy/blob/bd4b02714ec243c5f92b98d8cdcad083a36e3dfe/src-tauri/src/catalog/catalog.json",
+        "reference": null
+      },
+      "handyBenchmark": {
+        "errors": {
+          "en": 10.72
+        },
+        "rtf": 47.48
+      },
+      "catalogRole": "asr",
+      "handyModelID": "whisper-tiny.en"
+    }
+  ],
+  "diarizationModels": [
+    {
+      "id": "community-1-coreml",
+      "name": "Community-1 speaker diarization",
+      "version": "a14e6c420d56e8472850649b016a486fd0acbe81",
+      "runtime": "speech-swift-a57702e6",
+      "metadata": {
+        "languages": {
+          "kind": "unknown",
+          "description": "Language coverage is not established; the diarization benchmark used a small English public-speech sample.",
+          "sourceURL": null,
+          "reference": null
+        },
+        "hardware": {
+          "kind": "measured",
+          "description": "Core ML was tested on an Apple M2 Max with 32 GiB RAM and macOS 27.2; other configurations are unverified.",
+          "sourceURL": null,
+          "reference": "docs/speaker-model-evaluation.md"
+        },
+        "speed": {
+          "kind": "measured",
+          "description": "The six-file offline benchmark processed 2,502 seconds of audio in 116.76 seconds; real meeting performance may differ.",
+          "sourceURL": null,
+          "reference": "docs/speaker-model-evaluation.md"
+        },
+        "quality": {
+          "kind": "measured",
+          "description": "Pooled diarization error was 5.62% on six public recordings; this small English sample does not establish meeting accuracy.",
+          "sourceURL": null,
+          "reference": "docs/speaker-model-evaluation.md"
+        }
+      },
+      "license": {
+        "identifier": "CC-BY-4.0",
+        "url": "https://creativecommons.org/licenses/by/4.0/",
+        "distributionNotes": "Community-1 model weights are distributed separately under CC BY 4.0; the adapted speech-swift runtime is Apache-2.0."
+      },
+      "components": [
+        {
+          "id": "part-00",
+          "relativePath": "config.json",
+          "artifact": {
+            "fileName": "config.json",
+            "downloadURL": "https://huggingface.co/aufklarer/Pyannote-Community-1-CoreML/resolve/a14e6c420d56e8472850649b016a486fd0acbe81/config.json",
+            "sizeBytes": 4154,
+            "sha256": "6bf96d3f361ad1b5bcfbcf2bdf70a2072d211fefd875700231e1f3b2fb69e713"
+          }
+        },
+        {
+          "id": "part-01",
+          "relativePath": "embedding.mlmodelc/analytics/coremldata.bin",
+          "artifact": {
+            "fileName": "coremldata.bin",
+            "downloadURL": "https://huggingface.co/aufklarer/Pyannote-Community-1-CoreML/resolve/a14e6c420d56e8472850649b016a486fd0acbe81/embedding.mlmodelc/analytics/coremldata.bin",
+            "sizeBytes": 243,
+            "sha256": "f4b5ad2e2ea815e334acaf162fa42e999ecd9881ecac4166ff43d6bc1d9322d6"
+          }
+        },
+        {
+          "id": "part-02",
+          "relativePath": "embedding.mlmodelc/coremldata.bin",
+          "artifact": {
+            "fileName": "coremldata.bin",
+            "downloadURL": "https://huggingface.co/aufklarer/Pyannote-Community-1-CoreML/resolve/a14e6c420d56e8472850649b016a486fd0acbe81/embedding.mlmodelc/coremldata.bin",
+            "sizeBytes": 345,
+            "sha256": "3ad7a2f309143107fc5394f34592ce80482bf6dbe6831e0588cff44cbaa609e5"
+          }
+        },
+        {
+          "id": "part-03",
+          "relativePath": "embedding.mlmodelc/model.mil",
+          "artifact": {
+            "fileName": "model.mil",
+            "downloadURL": "https://huggingface.co/aufklarer/Pyannote-Community-1-CoreML/resolve/a14e6c420d56e8472850649b016a486fd0acbe81/embedding.mlmodelc/model.mil",
+            "sizeBytes": 76426,
+            "sha256": "66d248aad00b3e103151097a9bbba558402933c0cf31c010f66b086ac94d7aaf"
+          }
+        },
+        {
+          "id": "part-04",
+          "relativePath": "embedding.mlmodelc/weights/weight.bin",
+          "artifact": {
+            "fileName": "weight.bin",
+            "downloadURL": "https://huggingface.co/aufklarer/Pyannote-Community-1-CoreML/resolve/a14e6c420d56e8472850649b016a486fd0acbe81/embedding.mlmodelc/weights/weight.bin",
+            "sizeBytes": 27430272,
+            "sha256": "1019c1bb4472abfe705da19db3b5d0764adcb2d59dabf766fef74f0963f810f2"
+          }
+        },
+        {
+          "id": "part-05",
+          "relativePath": "plda.safetensors",
+          "artifact": {
+            "fileName": "plda.safetensors",
+            "downloadURL": "https://huggingface.co/aufklarer/Pyannote-Community-1-CoreML/resolve/a14e6c420d56e8472850649b016a486fd0acbe81/plda.safetensors",
+            "sizeBytes": 199624,
+            "sha256": "aff6294b68b66adcbc1c2a402b1379ecfdd98d8d759dc2cca62b5380babea359"
+          }
+        },
+        {
+          "id": "part-06",
+          "relativePath": "segmentation.mlmodelc/analytics/coremldata.bin",
+          "artifact": {
+            "fileName": "coremldata.bin",
+            "downloadURL": "https://huggingface.co/aufklarer/Pyannote-Community-1-CoreML/resolve/a14e6c420d56e8472850649b016a486fd0acbe81/segmentation.mlmodelc/analytics/coremldata.bin",
+            "sizeBytes": 243,
+            "sha256": "44d83274cec5ccfe4a959eca359a89e4fd757b1872962449f2206784fb2031e5"
+          }
+        },
+        {
+          "id": "part-07",
+          "relativePath": "segmentation.mlmodelc/coremldata.bin",
+          "artifact": {
+            "fileName": "coremldata.bin",
+            "downloadURL": "https://huggingface.co/aufklarer/Pyannote-Community-1-CoreML/resolve/a14e6c420d56e8472850649b016a486fd0acbe81/segmentation.mlmodelc/coremldata.bin",
+            "sizeBytes": 328,
+            "sha256": "5385e1af87712e3027ac96915d3b85de9450681e73ef355dfadd4b274cc9ba58"
+          }
+        },
+        {
+          "id": "part-08",
+          "relativePath": "segmentation.mlmodelc/model.mil",
+          "artifact": {
+            "fileName": "model.mil",
+            "downloadURL": "https://huggingface.co/aufklarer/Pyannote-Community-1-CoreML/resolve/a14e6c420d56e8472850649b016a486fd0acbe81/segmentation.mlmodelc/model.mil",
+            "sizeBytes": 27100,
+            "sha256": "8c0956cbbce7bac956cb85176fde28353a0d4a1e623f5621b6277b3d256ad0e8"
+          }
+        },
+        {
+          "id": "part-09",
+          "relativePath": "segmentation.mlmodelc/weights/weight.bin",
+          "artifact": {
+            "fileName": "weight.bin",
+            "downloadURL": "https://huggingface.co/aufklarer/Pyannote-Community-1-CoreML/resolve/a14e6c420d56e8472850649b016a486fd0acbe81/segmentation.mlmodelc/weights/weight.bin",
+            "sizeBytes": 5960448,
+            "sha256": "d2c1c75adec19e64ea732808839b6b8da2968a8a26b8aa3e170ef283df44a6ca"
+          }
+        }
+      ]
+    }
+  ],
+  "speakerIdentityModels": [
+    {
+      "id": "wespeaker-resnet34-coreml",
+      "name": "WeSpeaker voice comparison",
+      "version": "b358f33f9e268a15aaf4aae0d4e747b82a8499e6",
+      "runtime": "speech-swift-wespeaker-a57702e6",
+      "metadata": {
+        "languages": {
+          "kind": "unknown",
+          "description": "Language coverage is not established; the voice-comparison pilot used English read speech.",
+          "sourceURL": null,
+          "reference": null
+        },
+        "hardware": {
+          "kind": "measured",
+          "description": "Core ML was tested on an Apple M2 Max with 32 GiB RAM and macOS 27.2; other configurations are unverified.",
+          "sourceURL": null,
+          "reference": "docs/speaker-model-evaluation.md"
+        },
+        "speed": {
+          "kind": "measured",
+          "description": "A warm pilot processed 58 short embeddings in 1.58 seconds; real meeting performance may differ.",
+          "sourceURL": null,
+          "reference": "docs/speaker-model-evaluation.md"
+        },
+        "quality": {
+          "kind": "measured",
+          "description": "Same- and different-speaker scores overlapped in a small read-speech pilot. Matches require user confirmation.",
+          "sourceURL": null,
+          "reference": "docs/speaker-model-evaluation.md"
+        }
+      },
+      "license": {
+        "identifier": "MIT / upstream CC-BY-4.0",
+        "url": "https://huggingface.co/aufklarer/WeSpeaker-ResNet34-LM-CoreML",
+        "distributionNotes": "The conversion card labels the artifact MIT; the identified upstream pyannote WeSpeaker checkpoint states CC BY 4.0. Exact redistribution rights are unresolved. Downloads are obtained directly from the model host."
+      },
+      "components": [
+        {
+          "id": "part-00",
+          "relativePath": "config.json",
+          "artifact": {
+            "fileName": "config.json",
+            "downloadURL": "https://huggingface.co/aufklarer/WeSpeaker-ResNet34-LM-CoreML/resolve/b358f33f9e268a15aaf4aae0d4e747b82a8499e6/config.json",
+            "sizeBytes": 403,
+            "sha256": "04b5537fe5e15ec4511fe88d309c0a651dad1293c8579b9998e3e4727a82015a"
+          }
+        },
+        {
+          "id": "part-01",
+          "relativePath": "wespeaker.mlmodelc/analytics/coremldata.bin",
+          "artifact": {
+            "fileName": "coremldata.bin",
+            "downloadURL": "https://huggingface.co/aufklarer/WeSpeaker-ResNet34-LM-CoreML/resolve/b358f33f9e268a15aaf4aae0d4e747b82a8499e6/wespeaker.mlmodelc/analytics/coremldata.bin",
+            "sizeBytes": 243,
+            "sha256": "f22f984e4419ebc6682dbe6a2ce990c876144eb6e43e9e4843b92917bdcd5ba7"
+          }
+        },
+        {
+          "id": "part-02",
+          "relativePath": "wespeaker.mlmodelc/coremldata.bin",
+          "artifact": {
+            "fileName": "coremldata.bin",
+            "downloadURL": "https://huggingface.co/aufklarer/WeSpeaker-ResNet34-LM-CoreML/resolve/b358f33f9e268a15aaf4aae0d4e747b82a8499e6/wespeaker.mlmodelc/coremldata.bin",
+            "sizeBytes": 452,
+            "sha256": "bf152705e26efe04fac84bc332c395443d4b5c4cc1b2891ffd5e274e53b365b2"
+          }
+        },
+        {
+          "id": "part-03",
+          "relativePath": "wespeaker.mlmodelc/metadata.json",
+          "artifact": {
+            "fileName": "metadata.json",
+            "downloadURL": "https://huggingface.co/aufklarer/WeSpeaker-ResNet34-LM-CoreML/resolve/b358f33f9e268a15aaf4aae0d4e747b82a8499e6/wespeaker.mlmodelc/metadata.json",
+            "sizeBytes": 2402,
+            "sha256": "885d8e956a649e79a099e35acf367021c86091e321ebef26e2ad9d89c3ff757f"
+          }
+        },
+        {
+          "id": "part-04",
+          "relativePath": "wespeaker.mlmodelc/model.mil",
+          "artifact": {
+            "fileName": "model.mil",
+            "downloadURL": "https://huggingface.co/aufklarer/WeSpeaker-ResNet34-LM-CoreML/resolve/b358f33f9e268a15aaf4aae0d4e747b82a8499e6/wespeaker.mlmodelc/model.mil",
+            "sizeBytes": 71134,
+            "sha256": "e1f3d6188067607d5e91aa5004aeffb35c9f367b85628eff2e87c59ac5c379f2"
+          }
+        },
+        {
+          "id": "part-05",
+          "relativePath": "wespeaker.mlmodelc/weights/weight.bin",
+          "artifact": {
+            "fileName": "weight.bin",
+            "downloadURL": "https://huggingface.co/aufklarer/WeSpeaker-ResNet34-LM-CoreML/resolve/b358f33f9e268a15aaf4aae0d4e747b82a8499e6/wespeaker.mlmodelc/weights/weight.bin",
+            "sizeBytes": 13264960,
+            "sha256": "6dba18a57a81b1e872802ca4def29541bb7900ccff430d9b2040092cadd7d688"
+          }
+        }
+      ]
+    }
+  ]
+}
